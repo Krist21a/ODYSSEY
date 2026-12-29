@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASTERIA ｜ 轨道遗迹图册</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#080f16;--panel:#0c141d;--edge:#263440;--soft:#a3b7c3;--dull:#8196a5;--ice:#8fe5f1;--sun:#ffb369;--nav:clamp(68px,5.4vw,98px);--pad:clamp(22px,2.3vw,48px);--sans:"Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;--mono:Consolas,"Courier New",monospace}
+body{background:var(--bg);color:#ecf1f3;margin:0;font:clamp(14px,1vw,18px)/1.6 var(--sans)}
+button,select,a{color:inherit;text-decoration:none;font:inherit;cursor:pointer;background:none;border:0;transition:.18s;color-scheme:dark}
+button{padding:0} button:hover,a:hover{color:var(--ice)}button:focus-visible,a:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+header,.brand,nav,footer,.inline,.coord,.head{display:flex;align-items:center}
+header{height:var(--nav);border-bottom:1px solid var(--edge);padding:0 var(--pad);justify-content:space-between;background:#070e15;position:relative;z-index:3}
+.brand{gap:14px}.brand svg{width:clamp(40px,3.6vw,64px);color:var(--ice)}
+.brand b{font:600 clamp(19px,1.46vw,32px)/1.1 Arial;letter-spacing:.224em}.brand small{display:block;font-size:.7em;color:var(--dull);letter-spacing:.35em;margin-top:6px}
+nav{height:100%;gap:clamp(12px,2.15vw,44px)}nav a{color:#92a6b6;font-weight:600;position:relative;display:flex;align-items:center;height:100%;gap:.65em;letter-spacing:.073em}nav a span{font:normal .84em var(--mono);color:#617784;letter-spacing:.02em}
+nav a.on,nav a.on span{color:var(--ice)}nav a.on:after{display:block;position:absolute;content:'';bottom:-1px;left:0;right:0;height:3px;background:var(--ice)}
+.date{font-family:var(--mono);letter-spacing:.13em;color:var(--soft);font-size:.88em;text-align:right}
+.date b{color:var(--sun);font:normal .888em var(--sans);letter-spacing:.13em}.date i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sun);box-shadow:0 0 9px #ff9d58b3;vertical-align:2px;margin-right:8px}
+main{min-height:calc(100svh - var(--nav) - 47px);display:grid;grid-template-columns:minmax(0,1fr) clamp(310px,24vw,465px)}
+#canvas{display:grid;align-content:center;position:relative;background:radial-gradient(ellipse at 51% 39%,#11232f,#080f16 80%);overflow:hidden}
+#sheet{width:100%;height:auto;display:block;max-height:max(825px,calc(100svh - var(--nav) - 47px));margin:auto}
+svg text{font-family:var(--sans)}svg .en{font-family:var(--mono)}
+svg [data-key]{cursor:pointer;outline:0}svg [data-key]:hover .pin,svg [data-key]:focus .pin{stroke:#fff;stroke-width:.62}
+svg [data-key]:hover .cn,svg [data-key]:focus .cn{fill:#fff}
+aside{background:var(--panel);border-left:1px solid var(--edge);display:flex;flex-direction:column;justify-content:center}
+section{padding:clamp(16px,1.55vw,32px) clamp(19px,1.9vw,40px)}
+section+section{border-top:1px solid var(--edge)}
+.inline{justify-content:space-between;gap:.5em}.secname{font-size:.86em;letter-spacing:.14em;font-weight:600}
+.kicker,.coord,.micro{font: .81em/1.4 var(--mono);letter-spacing:.125em;color:var(--dull)}
+.kicker{color:var(--ice)}.coord{gap:9px;letter-spacing:.02em}
+h1,h2,h3,p{margin:0;font-weight:400}h2{font-size:1.59em;letter-spacing:.06em;font-weight:600;line-height:1.35;margin:.42em 0 .26em}
+p{color:#b3c4cf;line-height:1.84;font-size:.92em}.task{margin-top:.94em;padding-left:.91em;border-left:2px solid #6ac4d6;color:#cde6e9;font-size:.86em}
+#routeModes{display:flex;border-bottom:1px solid var(--edge);gap:1.25em}
+#routeModes button{font-size:.91em;color:var(--dull);padding:.55em 0 .68em;font-weight:500;position:relative}
+#routeModes button.active{color:var(--sun)}#routeModes button.active:after{content:'';height:2px;background:var(--sun);left:0;right:0;bottom:-1px;position:absolute}
+.dist{font:500 2.64em/1.08 var(--mono);color:var(--sun);margin:.33em 0 .17em}.dist small{font-size:.48em}
+#walk{margin-top:.62em;line-height:1.92;font-size:.864em;color:#c7d8df}
+#walk span{font-family:var(--mono);color:#738795;margin:0 .46em}#walk button{font-size:inherit}
+#walk button.chosen{color:var(--ice)}
+.toggle{flex:none;display:flex;align-items:center;gap:.7em;color:#ff806d;padding:6px 0;font-size:.89em}
+.toggle i{width:35px;height:19px;background:#633d3d;border-radius:10px;position:relative}
+.toggle i:after{content:'';position:absolute;top:3px;left:3px;width:13px;height:13px;border-radius:50%;background:currentColor}
+.toggle.on{color:#8ee9c6}.toggle.on i{background:#244b49}.toggle.on i:after{left:19px}
+.hint{font-size:.817em;color:var(--dull);line-height:1.68;margin-top:.6em}
+.gatebar{padding-top:1.15em;padding-bottom:1.15em;background:#0b121a}
+.btn{padding:.65em 1em;border:1px solid #3f6874;background:#112a32;color:var(--ice);display:flex;justify-content:space-between;align-items:center;gap:1em;font-size:.86em;margin-top:1.35em}
+.btn:hover{background:#17343e}.btn:after{content:'↗';font:1.33em var(--mono)}
+#chooser{display:flex;align-items:center;gap:.4em;margin-top:.83em;color:var(--soft)}
+select{max-width:46%;border:1px solid #3c4c55;border-radius:1px;background:#101c25;font-size:.81em;padding:5px;width:100%}
+footer{border-top:1px solid var(--edge);padding:0 var(--pad);justify-content:space-between;min-height:47px;color:var(--dull);font-size:.76em;letter-spacing:.06em}
+footer a{color:#b1c7d2}
+#actions{display:flex;gap:1.6em}
+#station #canvas,#wake #canvas{background:#03070d}
+body#station main,body#wake main{display:block}body#station aside,body#wake aside{display:none}
+body#station #sheet,body#wake #sheet{max-height:none}
+#station #canvas,#wake #canvas{min-height:calc(100svh - var(--nav) - 47px)}
+.focusText{margin-top:1.08em}
+.legend{display:flex;gap:1.2em;flex-wrap:wrap;color:#91aab8;font-size:.81em;line-height:1.6}
+.legend i{display:inline-block;height:2px;vertical-align:middle;width:1.5em;margin-right:.5em}
+.imgNote{display:flex;align-items:center;gap:.5em;color:var(--soft);margin-top:.96em;font-size:.89em}
+.index{display:grid;grid-template-columns:1fr 1fr;gap:10px 6px;margin-top:1.13em}
+.index button{text-align:left;font-size:.86em;color:var(--soft)}.index button.selected,.index button:hover{color:var(--ice)}
+.index span{font:.91em var(--mono);margin-right:.59em;color:#72909e}
+@media (min-width:1500px){#deck aside{justify-content:space-evenly}#deck section{display:flex;flex-direction:column;justify-content:center;flex:1 0 auto}}
+@media (max-width:1080px){.date{display:none}main{grid-template-columns:minmax(0,1fr) 304px}section{padding:17px}nav a span{display:none}#sheet{max-height:none}}
+@media (max-width:880px){
+header{height:auto;flex-direction:column;gap:9px;padding:15px 10px 0}.brand small{display:none}.brand svg{width:36px}.brand b{font-size:18px}
+nav{gap:3.1vw;height:44px}nav a{font-size:min(.91em,3.33vw);letter-spacing:0}main{display:block;min-height:auto}aside{border-left:0;border-top:1px solid var(--edge)}
+#canvas{min-height:auto!important;overflow:auto;justify-content:start;grid-template-columns:100%}
+#station #sheet,#wake #sheet{min-width:780px}#deck #sheet,#iso #sheet{min-width:615px}section{padding:21px}
+footer{flex-wrap:wrap;padding:12px 18px;gap:6px}#walk{font-size:1em}#actions{gap:1em}
+}
+@media print{body{print-color-adjust:exact;-webkit-print-color-adjust:exact}footer{display:none}main{min-height:auto}}
+#overlook #canvas{background:#03070d;min-height:calc(100svh - var(--nav) - 47px)}
+#overlook main{display:block}#overlook aside{display:none}#overlook #sheet{max-height:none}
+@media(max-width:880px){#overlook #sheet{min-width:100%}#overlook #canvas{min-height:auto}}
+#overlook #canvas{display:block;min-height:auto;background:#030608}
+#cinema{display:flex;flex-direction:column}
+.viewbar,.subtitle,.shotrow,.shotrow button{display:flex;align-items:center}
+.viewbar,.subtitle{justify-content:space-between;padding:0 var(--pad);gap:12px}
+.viewbar{background:#0d151e;min-height:64px;font-size:.92em}
+.viewbar strong{font-weight:500;letter-spacing:.17em}.viewbar strong span{color:#a3b5bf;letter-spacing:.09em}
+.shotrow{gap:2.45vw}.shotrow button{gap:.7em;color:#abbdc9;letter-spacing:.066em;height:64px;border-bottom:2px solid transparent}
+.shotrow button[aria-pressed=true]{color:#ffc484;border-color:#eaab68}
+.shotrow button:hover{color:#fff}.shotrow small,.subtitle small{font: .922em var(--mono);letter-spacing:.07em;opacity:.81}
+.negative{display:block;width:100%;height:44.44444vw}
+.negative img{width:100%;height:100%;object-fit:contain;display:block}
+.subtitle{background:#080f16;min-height:73px}.subtitle b{font-weight:500;font-size:1.23em;letter-spacing:.11em;margin-right:1.21em}
+.subtitle span{color:#b8c8d0;font-size:.91em}.subtitle small{color:#93b2c2;white-space:nowrap}
+@media(max-width:960px){.viewbar strong,.subtitle small{display:none}.viewbar{justify-content:center}.shotrow{width:100%;justify-content:space-between}.negative{height:60vw;min-height:0}.subtitle{padding:1.1em 1.4em}.subtitle span{display:block}.shotrow button small{display:none}.shotrow button{font-size:clamp(10px,2.4vw,14px);height:50px}.viewbar{min-height:50px}.shotrow{gap:0}}
+</style></head>
+<body>
+<header>
+<a href="#station" class="brand" aria-label="ASTERIA 全站">
+<svg viewBox="0 0 62 50" fill="none" stroke="currentColor" stroke-width="1.9"><g transform="rotate(-29 31 25)"><path d="M0 25H62"/><ellipse cx="17" cy="25" rx="8" ry="18.6"/><ellipse cx="31" cy="25" rx="8" ry="18.6"/><ellipse cx="45" cy="25" rx="8" ry="18.6"/></g></svg>
+<div><b>ASTERIA</b><small>轨道遗迹图册</small></div></a>
+<nav><a href="#station"><span>01</span>全站总图</a><a href="#deck"><span>02</span>首区平面</a><a href="#iso"><span>03</span>空间剖视</a><a href="#wake"><span>04</span>苏醒现场</a><a href="#overlook"><span>05</span>倒悬之城</a></nav>
+<div class="date">EARTH ORBIT · 2087<br><b><i></i>人类失联第 12 年</b></div></header>
+<main><div id="canvas"></div><aside id="info"></aside></main>
+<footer><span id="caption"></span><div id="actions"></div></footer>
+<script>
+const DATA=__PLAN__, STATION=__STATION__, ISO=__ISO__;
+__JS__
+</script>
+</body></html>

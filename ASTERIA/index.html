@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASTERIA ｜ 轨道遗迹图册</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#080f16;--panel:#0c141d;--edge:#263440;--soft:#a3b7c3;--dull:#8196a5;--ice:#8fe5f1;--sun:#ffb369;--nav:clamp(68px,5.4vw,98px);--pad:clamp(22px,2.3vw,48px);--sans:"Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;--mono:Consolas,"Courier New",monospace}
+body{background:var(--bg);color:#ecf1f3;margin:0;font:clamp(14px,1vw,18px)/1.6 var(--sans)}
+button,select,a{color:inherit;text-decoration:none;font:inherit;cursor:pointer;background:none;border:0;transition:.18s;color-scheme:dark}
+button{padding:0} button:hover,a:hover{color:var(--ice)}button:focus-visible,a:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+header,.brand,nav,footer,.inline,.coord,.head{display:flex;align-items:center}
+header{height:var(--nav);border-bottom:1px solid var(--edge);padding:0 var(--pad);justify-content:space-between;background:#070e15;position:relative;z-index:3}
+.brand{gap:14px}.brand svg{width:clamp(40px,3.6vw,64px);color:var(--ice)}
+.brand b{font:600 clamp(19px,1.46vw,32px)/1.1 Arial;letter-spacing:.224em}.brand small{display:block;font-size:.7em;color:var(--dull);letter-spacing:.35em;margin-top:6px}
+nav{height:100%;gap:clamp(12px,2.15vw,44px)}nav a{color:#92a6b6;font-weight:600;position:relative;display:flex;align-items:center;height:100%;gap:.65em;letter-spacing:.073em}nav a span{font:normal .84em var(--mono);color:#617784;letter-spacing:.02em}
+nav a.on,nav a.on span{color:var(--ice)}nav a.on:after{display:block;position:absolute;content:'';bottom:-1px;left:0;right:0;height:3px;background:var(--ice)}
+.date{font-family:var(--mono);letter-spacing:.13em;color:var(--soft);font-size:.88em;text-align:right}
+.date b{color:var(--sun);font:normal .888em var(--sans);letter-spacing:.13em}.date i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sun);box-shadow:0 0 9px #ff9d58b3;vertical-align:2px;margin-right:8px}
+main{min-height:calc(100svh - var(--nav) - 47px);display:grid;grid-template-columns:minmax(0,1fr) clamp(310px,24vw,465px)}
+#canvas{display:grid;align-content:center;position:relative;background:radial-gradient(ellipse at 51% 39%,#11232f,#080f16 80%);overflow:hidden}
+#sheet{width:100%;height:auto;display:block;max-height:max(825px,calc(100svh - var(--nav) - 47px));margin:auto}
+svg text{font-family:var(--sans)}svg .en{font-family:var(--mono)}
+svg [data-key]{cursor:pointer;outline:0}svg [data-key]:hover .pin,svg [data-key]:focus .pin{stroke:#fff;stroke-width:.62}
+svg [data-key]:hover .cn,svg [data-key]:focus .cn{fill:#fff}
+aside{background:var(--panel);border-left:1px solid var(--edge);display:flex;flex-direction:column;justify-content:center}
+section{padding:clamp(16px,1.55vw,32px) clamp(19px,1.9vw,40px)}
+section+section{border-top:1px solid var(--edge)}
+.inline{justify-content:space-between;gap:.5em}.secname{font-size:.86em;letter-spacing:.14em;font-weight:600}
+.kicker,.coord,.micro{font: .81em/1.4 var(--mono);letter-spacing:.125em;color:var(--dull)}
+.kicker{color:var(--ice)}.coord{gap:9px;letter-spacing:.02em}
+h1,h2,h3,p{margin:0;font-weight:400}h2{font-size:1.59em;letter-spacing:.06em;font-weight:600;line-height:1.35;margin:.42em 0 .26em}
+p{color:#b3c4cf;line-height:1.84;font-size:.92em}.task{margin-top:.94em;padding-left:.91em;border-left:2px solid #6ac4d6;color:#cde6e9;font-size:.86em}
+#routeModes{display:flex;border-bottom:1px solid var(--edge);gap:1.25em}
+#routeModes button{font-size:.91em;color:var(--dull);padding:.55em 0 .68em;font-weight:500;position:relative}
+#routeModes button.active{color:var(--sun)}#routeModes button.active:after{content:'';height:2px;background:var(--sun);left:0;right:0;bottom:-1px;position:absolute}
+.dist{font:500 2.64em/1.08 var(--mono);color:var(--sun);margin:.33em 0 .17em}.dist small{font-size:.48em}
+#walk{margin-top:.62em;line-height:1.92;font-size:.864em;color:#c7d8df}
+#walk span{font-family:var(--mono);color:#738795;margin:0 .46em}#walk button{font-size:inherit}
+#walk button.chosen{color:var(--ice)}
+.toggle{flex:none;display:flex;align-items:center;gap:.7em;color:#ff806d;padding:6px 0;font-size:.89em}
+.toggle i{width:35px;height:19px;background:#633d3d;border-radius:10px;position:relative}
+.toggle i:after{content:'';position:absolute;top:3px;left:3px;width:13px;height:13px;border-radius:50%;background:currentColor}
+.toggle.on{color:#8ee9c6}.toggle.on i{background:#244b49}.toggle.on i:after{left:19px}
+.hint{font-size:.817em;color:var(--dull);line-height:1.68;margin-top:.6em}
+.gatebar{padding-top:1.15em;padding-bottom:1.15em;background:#0b121a}
+.btn{padding:.65em 1em;border:1px solid #3f6874;background:#112a32;color:var(--ice);display:flex;justify-content:space-between;align-items:center;gap:1em;font-size:.86em;margin-top:1.35em}
+.btn:hover{background:#17343e}.btn:after{content:'↗';font:1.33em var(--mono)}
+#chooser{display:flex;align-items:center;gap:.4em;margin-top:.83em;color:var(--soft)}
+select{max-width:46%;border:1px solid #3c4c55;border-radius:1px;background:#101c25;font-size:.81em;padding:5px;width:100%}
+footer{border-top:1px solid var(--edge);padding:0 var(--pad);justify-content:space-between;min-height:47px;color:var(--dull);font-size:.76em;letter-spacing:.06em}
+footer a{color:#b1c7d2}
+#actions{display:flex;gap:1.6em}
+#station #canvas,#wake #canvas{background:#03070d}
+body#station main,body#wake main{display:block}body#station aside,body#wake aside{display:none}
+body#station #sheet,body#wake #sheet{max-height:none}
+#station #canvas,#wake #canvas{min-height:calc(100svh - var(--nav) - 47px)}
+.focusText{margin-top:1.08em}
+.legend{display:flex;gap:1.2em;flex-wrap:wrap;color:#91aab8;font-size:.81em;line-height:1.6}
+.legend i{display:inline-block;height:2px;vertical-align:middle;width:1.5em;margin-right:.5em}
+.imgNote{display:flex;align-items:center;gap:.5em;color:var(--soft);margin-top:.96em;font-size:.89em}
+.index{display:grid;grid-template-columns:1fr 1fr;gap:10px 6px;margin-top:1.13em}
+.index button{text-align:left;font-size:.86em;color:var(--soft)}.index button.selected,.index button:hover{color:var(--ice)}
+.index span{font:.91em var(--mono);margin-right:.59em;color:#72909e}
+@media (min-width:1500px){#deck aside{justify-content:space-evenly}#deck section{display:flex;flex-direction:column;justify-content:center;flex:1 0 auto}}
+@media (max-width:1080px){.date{display:none}main{grid-template-columns:minmax(0,1fr) 304px}section{padding:17px}nav a span{display:none}#sheet{max-height:none}}
+@media (max-width:880px){
+header{height:auto;flex-direction:column;gap:9px;padding:15px 10px 0}.brand small{display:none}.brand svg{width:36px}.brand b{font-size:18px}
+nav{gap:3.1vw;height:44px}nav a{font-size:min(.91em,3.33vw);letter-spacing:0}main{display:block;min-height:auto}aside{border-left:0;border-top:1px solid var(--edge)}
+#canvas{min-height:auto!important;overflow:auto;justify-content:start;grid-template-columns:100%}
+#station #sheet,#wake #sheet{min-width:780px}#deck #sheet,#iso #sheet{min-width:615px}section{padding:21px}
+footer{flex-wrap:wrap;padding:12px 18px;gap:6px}#walk{font-size:1em}#actions{gap:1em}
+}
+@media print{body{print-color-adjust:exact;-webkit-print-color-adjust:exact}footer{display:none}main{min-height:auto}}
+#overlook #canvas{background:#03070d;min-height:calc(100svh - var(--nav) - 47px)}
+#overlook main{display:block}#overlook aside{display:none}#overlook #sheet{max-height:none}
+@media(max-width:880px){#overlook #sheet{min-width:100%}#overlook #canvas{min-height:auto}}
+#overlook #canvas{display:block;min-height:auto;background:#030608}
+#cinema{display:flex;flex-direction:column}
+.viewbar,.subtitle,.shotrow,.shotrow button{display:flex;align-items:center}
+.viewbar,.subtitle{justify-content:space-between;padding:0 var(--pad);gap:12px}
+.viewbar{background:#0d151e;min-height:64px;font-size:.92em}
+.viewbar strong{font-weight:500;letter-spacing:.17em}.viewbar strong span{color:#a3b5bf;letter-spacing:.09em}
+.shotrow{gap:2.45vw}.shotrow button{gap:.7em;color:#abbdc9;letter-spacing:.066em;height:64px;border-bottom:2px solid transparent}
+.shotrow button[aria-pressed=true]{color:#ffc484;border-color:#eaab68}
+.shotrow button:hover{color:#fff}.shotrow small,.subtitle small{font: .922em var(--mono);letter-spacing:.07em;opacity:.81}
+.negative{display:block;width:100%;height:44.44444vw}
+.negative img{width:100%;height:100%;object-fit:contain;display:block}
+.subtitle{background:#080f16;min-height:73px}.subtitle b{font-weight:500;font-size:1.23em;letter-spacing:.11em;margin-right:1.21em}
+.subtitle span{color:#b8c8d0;font-size:.91em}.subtitle small{color:#93b2c2;white-space:nowrap}
+@media(max-width:960px){.viewbar strong,.subtitle small{display:none}.viewbar{justify-content:center}.shotrow{width:100%;justify-content:space-between}.negative{height:60vw;min-height:0}.subtitle{padding:1.1em 1.4em}.subtitle span{display:block}.shotrow button small{display:none}.shotrow button{font-size:clamp(10px,2.4vw,14px);height:50px}.viewbar{min-height:50px}.shotrow{gap:0}}
+</style></head>
+<body>
+<header>
+<a href="#station" class="brand" aria-label="ASTERIA 全站">
+<svg viewBox="0 0 62 50" fill="none" stroke="currentColor" stroke-width="1.9"><g transform="rotate(-29 31 25)"><path d="M0 25H62"/><ellipse cx="17" cy="25" rx="8" ry="18.6"/><ellipse cx="31" cy="25" rx="8" ry="18.6"/><ellipse cx="45" cy="25" rx="8" ry="18.6"/></g></svg>
+<div><b>ASTERIA</b><small>轨道遗迹图册</small></div></a>
+<nav><a href="#station"><span>01</span>全站总图</a><a href="#deck"><span>02</span>首区平面</a><a href="#iso"><span>03</span>空间剖视</a><a href="#wake"><span>04</span>苏醒现场</a><a href="#overlook"><span>05</span>倒悬之城</a></nav>
+<div class="date">EARTH ORBIT · 2087<br><b><i></i>人类失联第 12 年</b></div></header>
+<main><div id="canvas"></div><aside id="info"></aside></main>
+<footer><span id="caption"></span><div id="actions"></div></footer>
+<script>
+const DATA={"rooms":{"W":{"id":"W","n":"01","name":"苏醒大厅","en":"ROBOT CARE","note":"十二座维护舱里，十一座已经冷却。最后一座刚刚解锁，一台 G1 收到来自地球的维护指令。","task":"记录起点，沿两道白色导光线向东。"},"C":{"id":"C","n":"02","name":"中央大厅","en":"FORUM","note":"主屏熄灭了，通往货运港的防火闸停在半次自检中。十二年前的广播仍在柱间回响。","task":"向上经观察廊寻找信号源，或向西折返工具仓。"},"O":{"id":"O","n":"03","name":"全景观察廊","en":"GALLERY","note":"廊桥越过冷却管渠。窗边的微弱白光来自环城另一侧，透过格栅在地板上缓慢移动。","task":"在明暗交界处重新定位，保持在廊桥中线。"},"V":{"id":"V","n":"04","name":"倒悬城观景台","en":"OVERLOOK","note":"透过弧形长窗，城市沿内壁翻上头顶。上方三公里外，一整片住宅按时亮起了灯。","task":"锁定对面街区的脉冲，沿外侧连廊向东折返。"},"T":{"id":"T","n":"05","name":"无人交通站","en":"TRANSIT","note":"末班车仍停在东侧站台。车厢空无一人，地面留着引导乘客排队的箭头。","task":"沿站台向下，进入维修车间。"},"R":{"id":"R","n":"06","name":"维修车间","en":"WORKSHOP","note":"工具臂悬停在拆下的配电柜旁。应急回路可跨过烧毁的母线，为南闸供电。","task":"在此设定复电事件，再从西侧进入货运港。"},"F":{"id":"F","n":"07","name":"无人货运港","en":"CARGO","note":"起重机下还悬着一只密封箱。箱体上的轨道编号指向下一座环，发运时间却是今天。","task":"核对货单，验证复电后是否能直达中央大厅。"},"S":{"id":"S","n":"08","name":"工具仓库","en":"STORES","note":"一条窄巷穿过四排备件架。即使整片区断电，仍能从这里到达货运港。","task":"作为西线对照，测量绕行里程与通行净空。"}},"cells":[{"k":"W","poly":[[-74,-13],[-48,-13],[-44,-9],[-44,9],[-48,13],[-74,13],[-78,9],[-78,-9]],"box":[-78,-13,-44,13],"cut":4},{"k":"C","poly":[[-10,-17],[10,-17],[17,-10],[17,10],[10,17],[-10,17],[-17,10],[-17,-10]],"box":[-17,-17,17,17],"cut":7},{"k":"O","poly":[[-7,24],[7,24],[9,26],[9,44],[7,46],[-7,46],[-9,44],[-9,26]],"box":[-9,24,9,46],"cut":2},{"k":"V","poly":[[-25,51],[25,51],[29,55],[29,61],[25,65],[-25,65],[-29,61],[-29,55]],"box":[-29,51,29,65],"cut":4},{"k":"T","poly":[[49,-14],[76,-14],[80,-10],[80,12],[76,16],[49,16],[45,12],[45,-10]],"box":[45,-14,80,16],"cut":4},{"k":"R","poly":[[48,-59],[72,-59],[76,-55],[76,-35],[72,-31],[48,-31],[44,-35],[44,-55]],"box":[44,-59,76,-31],"cut":4},{"k":"F","poly":[[-22,-64],[22,-64],[27,-59],[27,-33],[22,-28],[-22,-28],[-27,-33],[-27,-59]],"box":[-27,-64,27,-28],"cut":5},{"k":"S","poly":[[-70,-57],[-47,-57],[-43,-53],[-43,-37],[-47,-33],[-70,-33],[-74,-37],[-74,-53]],"box":[-74,-57,-43,-33],"cut":4},{"k":"WC","poly":[[-44,-4],[-17,-4],[-17,4],[-44,4]],"box":[-44,-4,-17,4],"cut":0},{"k":"CT","poly":[[17,-4],[45,-4],[45,4],[17,4]],"box":[17,-4,45,4],"cut":0},{"k":"CO","poly":[[-5,17],[5,17],[5,24],[-5,24]],"box":[-5,17,5,24],"cut":0},{"k":"OV","poly":[[-5,46],[5,46],[5,51],[-5,51]],"box":[-5,46,5,51],"cut":0},{"k":"WS","poly":[[-63,-33],[-57,-33],[-57,-13],[-63,-13]],"box":[-63,-33,-57,-13],"cut":0},{"k":"SF","poly":[[-43,-48],[-27,-48],[-27,-42],[-43,-42]],"box":[-43,-48,-27,-42],"cut":0},{"k":"FR","poly":[[27,-48],[44,-48],[44,-42],[27,-42]],"box":[27,-48,44,-42],"cut":0},{"k":"RT","poly":[[57,-31],[63,-31],[63,-14],[57,-14]],"box":[57,-31,63,-14],"cut":0},{"k":"CF","poly":[[-5,-28],[5,-28],[5,-17],[-5,-17]],"box":[-5,-28,5,-17],"cut":0},{"k":"VK","poly":[[29,55],[63,55],[63,61],[29,61]],"box":[29,55,63,61],"cut":0},{"k":"KT","poly":[[57,16],[63,16],[63,55],[57,55]],"box":[57,16,63,55],"cut":0}],"edges":["WC","CT","CO","OV","WS","SF","FR","RT","CF","VK","KT"],"points":{"W":[-60,0],"C":[0,0],"O":[0,35],"V":[0,58],"T":[60,0],"R":[60,-45],"F":[0,-45],"S":[-60,-45],"K":[60,58]},"props":[{"k":"W","t":"bay","x":-72,"y":-9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-67.8,"y":-9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-63.6,"y":-9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-56.4,"y":-9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-52.2,"y":-9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-48,"y":-9,"w":3.1,"d":4.8,"h":3.65},{"k":"C","t":"pier","x":-10,"y":-10,"w":2.8,"d":2.8,"h":5.5},{"k":"C","t":"seat","x":-8,"y":-6.6,"w":4,"d":1,"h":1},{"k":"O","t":"scope","x":-6.7,"y":29,"w":1.8,"d":5.1,"h":1.3},{"k":"V","t":"seat","x":-17,"y":53.9,"w":8,"d":1,"h":1},{"k":"R","t":"desk","x":50,"y":-53.5,"w":7,"d":3.8,"h":2.2},{"k":"T","t":"seat","x":54,"y":-8,"w":2.4,"d":6,"h":1},{"k":"F","t":"crate","x":-10,"y":-54.7,"w":7.25,"d":4.9,"h":3.3},{"k":"F","t":"crate","x":-19,"y":-54.7,"w":7.25,"d":4.9,"h":3.3},{"k":"C","t":"pier","x":10,"y":-10,"w":2.8,"d":2.8,"h":5.5},{"k":"C","t":"seat","x":8,"y":-6.6,"w":4,"d":1,"h":1},{"k":"O","t":"scope","x":6.7,"y":29,"w":1.8,"d":5.1,"h":1.3},{"k":"V","t":"seat","x":17,"y":53.9,"w":8,"d":1,"h":1},{"k":"R","t":"desk","x":70,"y":-53.5,"w":7,"d":3.8,"h":2.2},{"k":"T","t":"seat","x":66,"y":-8,"w":2.4,"d":6,"h":1},{"k":"F","t":"crate","x":10,"y":-54.7,"w":7.25,"d":4.9,"h":3.3},{"k":"F","t":"crate","x":19,"y":-54.7,"w":7.25,"d":4.9,"h":3.3},{"k":"S","t":"rack","x":-69,"y":-51.5,"w":2.9,"d":6.8,"h":3.1},{"k":"S","t":"rack","x":-64,"y":-51.5,"w":2.9,"d":6.8,"h":3.1},{"k":"S","t":"rack","x":-54,"y":-51.5,"w":2.9,"d":6.8,"h":3.1},{"k":"S","t":"rack","x":-48,"y":-51.5,"w":2.9,"d":6.8,"h":3.1},{"k":"R","t":"arm","x":54.4,"y":-49.4,"w":3.5,"d":3.5,"h":3.8},{"k":"F","t":"crane","x":-24.3,"y":-53.8,"w":2.8,"d":5.1,"h":5.9},{"k":"W","t":"bay","x":-72,"y":9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-67.8,"y":9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-63.6,"y":9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-56.4,"y":9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-52.2,"y":9,"w":3.1,"d":4.8,"h":3.65},{"k":"W","t":"bay","x":-48,"y":9,"w":3.1,"d":4.8,"h":3.65},{"k":"C","t":"pier","x":-10,"y":10,"w":2.8,"d":2.8,"h":5.5},{"k":"C","t":"seat","x":-8,"y":6.6,"w":4,"d":1,"h":1},{"k":"O","t":"scope","x":-6.7,"y":41,"w":1.8,"d":5.1,"h":1.3},{"k":"V","t":"seat","x":-17,"y":62.1,"w":8,"d":1,"h":1},{"k":"R","t":"desk","x":50,"y":-36.5,"w":7,"d":3.8,"h":2.2},{"k":"T","t":"seat","x":54,"y":8,"w":2.4,"d":6,"h":1},{"k":"F","t":"crate","x":-10,"y":-35.3,"w":7.25,"d":4.9,"h":3.3},{"k":"F","t":"crate","x":-19,"y":-35.3,"w":7.25,"d":4.9,"h":6.6},{"k":"C","t":"pier","x":10,"y":10,"w":2.8,"d":2.8,"h":5.5},{"k":"C","t":"seat","x":8,"y":6.6,"w":4,"d":1,"h":1},{"k":"O","t":"scope","x":6.7,"y":41,"w":1.8,"d":5.1,"h":1.3},{"k":"V","t":"seat","x":17,"y":62.1,"w":8,"d":1,"h":1},{"k":"R","t":"desk","x":70,"y":-36.5,"w":7,"d":3.8,"h":2.2},{"k":"T","t":"seat","x":66,"y":8,"w":2.4,"d":6,"h":1},{"k":"F","t":"crate","x":10,"y":-35.3,"w":7.25,"d":4.9,"h":3.3},{"k":"F","t":"crate","x":19,"y":-35.3,"w":7.25,"d":4.9,"h":6.6},{"k":"S","t":"rack","x":-69,"y":-38.5,"w":2.9,"d":6.8,"h":3.1},{"k":"S","t":"rack","x":-64,"y":-38.5,"w":2.9,"d":6.8,"h":3.1},{"k":"S","t":"rack","x":-54,"y":-38.5,"w":2.9,"d":6.8,"h":3.1},{"k":"S","t":"rack","x":-48,"y":-38.5,"w":2.9,"d":6.8,"h":3.1},{"k":"R","t":"arm","x":65.6,"y":-40.6,"w":3.5,"d":3.5,"h":3.8},{"k":"F","t":"crane","x":24.3,"y":-53.8,"w":2.8,"d":5.1,"h":5.9},{"k":"T","t":"train","x":74,"y":1,"w":5,"d":23.5,"h":3.65}],"walls":[{"a":[-74,-13],"b":[-63,-13],"k":"W"},{"a":[-57,-13],"b":[-48,-13],"k":"W"},{"a":[-48,-13],"b":[-44,-9],"k":"W"},{"a":[-44,-9],"b":[-44,-4],"k":"W"},{"a":[-44,4],"b":[-44,9],"k":"W"},{"a":[-44,9],"b":[-48,13],"k":"W"},{"a":[-48,13],"b":[-74,13],"k":"W"},{"a":[-74,13],"b":[-78,9],"k":"W"},{"a":[-78,9],"b":[-78,-9],"k":"W"},{"a":[-78,-9],"b":[-74,-13],"k":"W"},{"a":[-10,-17],"b":[-5,-17],"k":"C"},{"a":[5,-17],"b":[10,-17],"k":"C"},{"a":[10,-17],"b":[17,-10],"k":"C"},{"a":[17,-10],"b":[17,-4],"k":"C"},{"a":[17,4],"b":[17,10],"k":"C"},{"a":[17,10],"b":[10,17],"k":"C"},{"a":[10,17],"b":[5,17],"k":"C"},{"a":[-5,17],"b":[-10,17],"k":"C"},{"a":[-10,17],"b":[-17,10],"k":"C"},{"a":[-17,10],"b":[-17,4],"k":"C"},{"a":[-17,-4],"b":[-17,-10],"k":"C"},{"a":[-17,-10],"b":[-10,-17],"k":"C"},{"a":[-7,24],"b":[-5,24],"k":"O"},{"a":[5,24],"b":[7,24],"k":"O"},{"a":[7,24],"b":[9,26],"k":"O"},{"a":[9,26],"b":[9,44],"k":"O"},{"a":[9,44],"b":[7,46],"k":"O"},{"a":[7,46],"b":[5,46],"k":"O"},{"a":[-5,46],"b":[-7,46],"k":"O"},{"a":[-7,46],"b":[-9,44],"k":"O"},{"a":[-9,44],"b":[-9,26],"k":"O"},{"a":[-9,26],"b":[-7,24],"k":"O"},{"a":[-25,51],"b":[-5,51],"k":"V"},{"a":[5,51],"b":[25,51],"k":"V"},{"a":[25,51],"b":[29,55],"k":"V"},{"a":[29,61],"b":[25,65],"k":"V"},{"a":[25,65],"b":[-25,65],"k":"V"},{"a":[-25,65],"b":[-29,61],"k":"V"},{"a":[-29,61],"b":[-29,55],"k":"V"},{"a":[-29,55],"b":[-25,51],"k":"V"},{"a":[49,-14],"b":[57,-14],"k":"T"},{"a":[63,-14],"b":[76,-14],"k":"T"},{"a":[76,-14],"b":[80,-10],"k":"T"},{"a":[80,-10],"b":[80,12],"k":"T"},{"a":[80,12],"b":[76,16],"k":"T"},{"a":[76,16],"b":[63,16],"k":"T"},{"a":[57,16],"b":[49,16],"k":"T"},{"a":[49,16],"b":[45,12],"k":"T"},{"a":[45,12],"b":[45,4],"k":"T"},{"a":[45,-4],"b":[45,-10],"k":"T"},{"a":[45,-10],"b":[49,-14],"k":"T"},{"a":[48,-59],"b":[72,-59],"k":"R"},{"a":[72,-59],"b":[76,-55],"k":"R"},{"a":[76,-55],"b":[76,-35],"k":"R"},{"a":[76,-35],"b":[72,-31],"k":"R"},{"a":[72,-31],"b":[63,-31],"k":"R"},{"a":[57,-31],"b":[48,-31],"k":"R"},{"a":[48,-31],"b":[44,-35],"k":"R"},{"a":[44,-35],"b":[44,-42],"k":"R"},{"a":[44,-48],"b":[44,-55],"k":"R"},{"a":[44,-55],"b":[48,-59],"k":"R"},{"a":[-22,-64],"b":[22,-64],"k":"F"},{"a":[22,-64],"b":[27,-59],"k":"F"},{"a":[27,-59],"b":[27,-48],"k":"F"},{"a":[27,-42],"b":[27,-33],"k":"F"},{"a":[27,-33],"b":[22,-28],"k":"F"},{"a":[22,-28],"b":[5,-28],"k":"F"},{"a":[-5,-28],"b":[-22,-28],"k":"F"},{"a":[-22,-28],"b":[-27,-33],"k":"F"},{"a":[-27,-33],"b":[-27,-42],"k":"F"},{"a":[-27,-48],"b":[-27,-59],"k":"F"},{"a":[-27,-59],"b":[-22,-64],"k":"F"},{"a":[-70,-57],"b":[-47,-57],"k":"S"},{"a":[-47,-57],"b":[-43,-53],"k":"S"},{"a":[-43,-53],"b":[-43,-48],"k":"S"},{"a":[-43,-42],"b":[-43,-37],"k":"S"},{"a":[-43,-37],"b":[-47,-33],"k":"S"},{"a":[-47,-33],"b":[-57,-33],"k":"S"},{"a":[-63,-33],"b":[-70,-33],"k":"S"},{"a":[-70,-33],"b":[-74,-37],"k":"S"},{"a":[-74,-37],"b":[-74,-53],"k":"S"},{"a":[-74,-53],"b":[-70,-57],"k":"S"},{"a":[-44,-4],"b":[-17,-4],"k":"WC"},{"a":[-17,4],"b":[-44,4],"k":"WC"},{"a":[17,-4],"b":[45,-4],"k":"CT"},{"a":[45,4],"b":[17,4],"k":"CT"},{"a":[5,17],"b":[5,24],"k":"CO"},{"a":[-5,24],"b":[-5,17],"k":"CO"},{"a":[5,46],"b":[5,51],"k":"OV"},{"a":[-5,51],"b":[-5,46],"k":"OV"},{"a":[-57,-33],"b":[-57,-13],"k":"WS"},{"a":[-63,-13],"b":[-63,-33],"k":"WS"},{"a":[-43,-48],"b":[-27,-48],"k":"SF"},{"a":[-27,-42],"b":[-43,-42],"k":"SF"},{"a":[27,-48],"b":[44,-48],"k":"FR"},{"a":[44,-42],"b":[27,-42],"k":"FR"},{"a":[63,-31],"b":[63,-14],"k":"RT"},{"a":[57,-14],"b":[57,-31],"k":"RT"},{"a":[5,-28],"b":[5,-17],"k":"CF"},{"a":[-5,-17],"b":[-5,-28],"k":"CF"},{"a":[29,55],"b":[57,55],"k":"VK"},{"a":[63,55],"b":[63,61],"k":"VK"},{"a":[63,61],"b":[29,61],"k":"VK"},{"a":[63,16],"b":[63,55],"k":"KT"},{"a":[57,55],"b":[57,16],"k":"KT"}],"gate":{"x":0,"y":-22.5,"w":10,"d":1,"h":4.5,"edge":"CF"},"mission":"WCOVKTRF","wallwidth":0.56,"area":9094}, STATION={"A":[0.376454,0.823008],"B":[0.300923,0.364727],"C":[0.455396,0.249121],"D":[0.699137,0.208441],"E":[0.584167,0.451916],"F":[0.69358,0.653122]}, ISO={"W":[0.236025,0.365335],"C":[0.502229,0.472817],"O":[0.560552,0.305883],"V":[0.598879,0.196184],"T":[0.768432,0.5803],"R":[0.693445,0.794929],"F":[0.427242,0.687447],"S":[0.161039,0.579964],"K":[0.865082,0.303667]};
+const $=id=>document.getElementById(id), entries=Object.entries, rooms=DATA.rooms, pts=DATA.points;
+const ice='#93e6f0',amber='#ffb563',pale='#e7f0f6',muted='#8fa7b6',mint='#87e8b8',red='#ff816f';
+let mode='mission',start='C',goal='F',gate=false,selected='W',tab='',tags=true;
+const points=p=>p.map(([x,y])=>x+','+(-y)).join(' ');
+const line=(ps,c,w=.2,add='')=>`<polyline points="${ps.join(' ')}" fill="none" stroke="${c}" stroke-width="${w}" ${add}/>`;
+const label=(x,y,s,f=2.5,c=pale,anchor='start',add='')=>`<text x="${x}" y="${y}" fill="${c}" font-size="${f}" text-anchor="${anchor}" ${add}>${s}</text>`;
+const mono=(x,y,s,f=2.2,c=muted,a='start',extra='')=>label(x,y,s,f,c,a,`class="en" ${extra}`);
+const circle=(x,y,r,fill='none',col='none',width=.2,add='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${col}" stroke-width="${width}" ${add}/>`;
+const rect=(x,y,w,h,c,add='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" ${add}/>`;
+const svg=(v,s,name)=>`<svg id="sheet" xmlns="http://www.w3.org/2000/svg" viewBox="${v}" role="group" aria-label="${name}">${s}</svg>`;
+const jump=k=>`data-key="${k}" tabindex="0" role="button" aria-label="${rooms[k]?.name||'查看首区'}"`;
+const spot=(p)=>[p[0],-p[1]];
+const dist=(a,b)=>Math.hypot(pts[a][0]-pts[b][0],pts[a][1]-pts[b][1]);
+function shortest(a,b,on){
+  const queue=[[0,a]],seen=new Set();
+  while(queue.length){
+    queue.sort((a,b)=>a[0]-b[0]);
+    let [len,seq]=queue.shift(),k=seq.slice(-1);
+    if(k===b)return seq;
+    if(seen.has(k))continue;
+    seen.add(k);
+    for(const e of DATA.edges){
+      if((e==='CF'&&!on)||!e.includes(k))continue;
+      let j=e.replace(k,'');
+      if(!seen.has(j))queue.push([len+dist(k,j),seq+j]);
+    }
+  }
+  throw Error('请检查地图连通性');
+}
+function route(){
+  let seq=mode==='mission'?DATA.mission:mode==='store'?'WSF':shortest(start,goal,gate);
+  let length=0;
+  for(let i=1;i<seq.length;i++)length+=dist(seq[i-1],seq[i]);
+  return {seq,length,visible:[...seq].filter(k=>rooms[k])};
+}
+function deck(){
+  let {seq}=route(), u=seq[0],v=seq.at(-1);
+  let s=`<defs>
+  <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+  <path d="M10 0H0V10" stroke="#293d4d" fill="none" stroke-width=".135"/><path d="M.66 0H0V.66M9.33 0H10V.66M0 9.33V10H.66M9.33 10H10V9.33" stroke="#435866" stroke-width=".18" fill="none"/></pattern>
+  <pattern id="plate" width="2.5" height="2.5" patternUnits="userSpaceOnUse"><path d="M2.5 0H0V2.5" stroke="#7fa2b6" opacity=".25" fill="none" stroke-width=".146"/></pattern>
+  <pattern id="stripe" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V1.2" stroke="#adc2c8" stroke-width=".35"/></pattern>
+  <radialGradient id="sea"><stop stop-color="#142631"/><stop offset="1" stop-color="#080f16"/></radialGradient>
+  <filter id="light" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation=".87"/></filter>
+  </defs>`;
+  s+=rect(-104,-80,208,160,'url(#sea)')+rect(-104,-80,208,160,'url(#grid)');
+  for(const x of [-94,94])for(const y of [-73,73]){
+    s+=line([[x-Math.sign(x)*3,y],[x,y],[x,y-Math.sign(y)*3]],'#7693a3',.21);
+  }
+  s+=mono(-89,-64,'RING  01    /    HABITAT',2.15,ice,'start','letter-spacing=".36"');
+  s+=label(-89.4,-54.5,'苏醒区',7,pale,'start','font-weight="600" letter-spacing=".75"');
+  s+=mono(-89,-49.2,'158 × 129 m    /    '+DATA.area.toLocaleString('en-US')+' m²',2.25,muted);
+  s+=line([[-89,-41.6],[-82,-41.6]],amber,.62)+label(-80,-40.73,'当前路线',2.34,'#bbccda');
+  s+=line([[-89,-36],[-82,-36]],'#95b3c3',.39,'stroke-dasharray="1 .65"')+label(-80,-35.13,'可选通道',2.34,'#bbccda');
+  s+=rect(-88.9,-31.2,6.87,1.24,'url(#stripe)')+label(-80,-29.78,'固定设备',2.34,'#bbccda');
+  // The arrow indicates the actual station axes, not geographic north.
+  s+=`<g transform="translate(82 -56)">${circle(0,0,6,'none','#456575',.2)}<path d="M0 -7.5L1.9 2 0 .5 -1.9 2Z" fill="${ice}"/>`+
+    line([[0,4.6],[0,0],[7.5,0]],'#6c8998',.21)+mono(0,-9,'+Y',2.2,pale,'middle')+mono(9,.6,'+X',2.12,pale)+label(0,10,'环向',2.25,muted,'middle')+`</g>`;
+  // Scale reference is in metres along either local axis.
+  
+  for(let j=0;j<4;j++)s+=rect(69+j*5,69,5,.79,j%2===0?pale:'#45606f');
+  s+=mono(69,67.8,'0',2,muted)+mono(79,67.8,'10',2,muted,'middle')+mono(89,67.8,'20 m',2,muted,'end');
+  s+=mono(-89,70,'G1   /   ORIGIN   −60, 0',1.91,muted);
+  for(const c of DATA.cells){
+    const isService='SRF'.includes(c.k),hot=c.k===selected;
+    const base=hot?'#284d58':isService?'#28323b':c.k.length===2?'#172934':'#203949';
+    s+=`<polygon points="${points(c.poly)}" fill="${base}" stroke="${base}" stroke-width=".08"/>`;
+    s+=`<polygon points="${points(c.poly)}" fill="url(#plate)"/>`;
+  }
+  for(const {a,b,k} of DATA.walls){
+    const p=[spot(a),spot(b)],c=selected===k?ice:'SRF'.includes(k)?'#ad987f':'#7faabc';
+    s+=line(p,'#0b151e',1.39,'stroke-linecap="round"')+line(p,c,selected===k?.664:.411,'stroke-linecap="square"');
+    let [x,y]=p[0],[j,h]=p[1],n=Math.floor(Math.hypot(x-j,y-h)/4);
+    for(let i=0;i<n;i++)s+=rect(x+(j-x)*(i+.5)/n-.26,y+(h-y)*(i+.5)/n-.26,.52,.52,c);
+  }
+  for(const r of [2.9,5.6,6.3,8.15,13.4])s+=circle(0,0,r,'none','#5a8399',r===5.6?.39:.147);
+  for(let j=0;j<48;j++){
+    let a=j*Math.PI/24;
+    s+=line([[6.68*Math.cos(a),6.68*Math.sin(a)],[(j%6?7.1:7.84)*Math.cos(a),(j%6?7.1:7.84)*Math.sin(a)]],'#688fa0',.155);
+  }
+  for(const p of DATA.props){
+    let {x,y,w,d,t,k}=p;y*=-1;
+    let warm='SFR'.includes(k),color=warm?'#b29a7a':'#84abbd';
+    let b=x-w/2,a=y-d/2;
+    if(['arm','pier'].includes(t)){
+      s+=circle(x,y,w/2,'#152330',color,.25)+circle(x,y,w*.29,color);continue;
+    }
+    s+=rect(b,a,w,d,'#101e29',`stroke="${color}" stroke-width=".154"`);
+    s+=rect(b+.28,a+.28,w-.56,d-.56,color,'opacity=".33"');
+    if(['crate','bay','rack','train'].includes(t)){
+      s+=rect(b+.44,a+.5,w-.88,d-1,'url(#stripe)','opacity=".55"');
+      if(t==='train')for(let i=0;i<5;i++)s+=rect(b+.12,a+4*i+3,w-.24,.69,'#121e2a');
+    }
+  }
+  s+=rect(-24,53.26,48,1.09,'#ae8a60','opacity=".57"')+rect(-2.54,52.1,5.08,3.42,'#b48752')+line([[-24,-64.3],[24,-64.3]],ice,.357);
+  for(const edge of DATA.edges){
+    if(edge==='CF'&&!gate)continue;
+    s+=line([...edge].map(i=>spot(pts[i])),'#94adbd',.354,'stroke-dasharray="1.04 .87"');
+  }
+  let g=gate?mint:red;
+  s+=rect(-5,21.42,10,2.16,g,'opacity=".12"');
+  if(!gate)s+=line([[-5,22.5],[5,22.5]],red,.82)+circle(0,22.5,1.63,'#301d23',red,.3)+line([[-.68,21.82],[.68,23.18]],red,.31)+line([[.68,21.82],[-.68,23.18]],red,.31);
+  else for(const q of [-1,1])s+=rect(q*4.41-.62,22.03,1.24,.94,mint);
+  s+=`<g data-gate="1" tabindex="0" role="button" style="cursor:pointer" aria-label="切换南闸">`+line([[5,22.5],[8,22.5]],g,.17)+rect(8,19.923,17.37,5.21,gate?'#11322f':'#321f26',`stroke="${g}" stroke-width=".135" rx=".55"`)+label(16.68,23.38,gate?'南闸 · 已开':'南闸 · 断电',2.415,g,'middle')+`</g>`;
+  let trail=[...seq].map(k=>spot(pts[k]));
+  if(trail.length>1){
+    s+=line(trail,amber,1.33,'filter="url(#light)" opacity=".43"')+line(trail,'#161e26',1.131)+line(trail,amber,.61);
+    for(let j=1;j<trail.length;j++){
+      let [a,b]=trail[j-1],[x,y]=trail[j],ang=Math.atan2(y-b,x-a)*180/Math.PI;
+      for(const f of (Math.hypot(x-a,y-b)>50?[.34,.72]:[.5])){
+        if(gate&&x===a&&x===0&&(b+y)===45)continue;
+        s+=`<path transform="translate(${a+(x-a)*f},${b+(y-b)*f}) rotate(${ang})" d="M-1.28 -1.08 L1.22 0 -1.28 1.08" stroke="${amber}" fill="#273241" stroke-width=".45"/>`;
+      }
+    }
+  }
+  let L={W:[-61,-19.37,-61,-13],C:[-28,-14,-14,-9],O:[-26.4,-36,-9,-35],V:[0,-71.1,0,-65],T:[42,-20.6,51,-16],R:[50,65.4,54,59],F:[0,70.47,0,64],S:[-58,63.17,-58,57]};
+  for(const [k,r] of entries(rooms)){
+    let [x,y]=spot(pts[k]),[tx,ty,ax,ay]=L[k],sel=k===selected,c=sel?ice:seq.includes(k)?amber:'#9abbcb';
+    let wid=r.name.length*3.07+8.01,b=tx-wid/2;
+    s+=`<g ${jump(k)}><polygon fill="transparent" points="${points(DATA.cells.find(q=>q.k===k).poly)}"/>`;
+    if(k===u||k===v){
+      s+=circle(x,y,2.81,'#392e24',amber,.24)+circle(x,y,1.738,amber);
+      if(k===v)s+=rect(x-.817,y-.817,1.634,1.634,'#402913');
+      else s+=`<path d="M${x-.667} ${y-1.02} l1.77 1.02 -1.77 1.02Z" fill="#5c3316"/>`;
+    }else s+=circle(x,y,1.04,'#162837',c,.345)+circle(x,y,.367,c);
+    if(k==='W')s+=mono(-73,-2.24,'G1',2.446,ice,'start','font-weight="bold"');
+    s+=line([[ax,ay],[tx,ty]],'#627f90',.18)+circle(ax,ay,.346,c);
+    s+=rect(b,ty-2.98,wid,5.96,sel?'#14313e':'#0b151f',`class="pin" stroke="${sel?ice:'#375262'}" stroke-width=".176" rx=".68"`);
+    s+=mono(b+1.035,ty+.875,r.n,2.53,c,'start','font-weight="bold"')+label(b+5.88,ty+1.04,r.name,3.03,sel?ice:pale,'start','class="cn" font-weight="600"');
+    s+='</g>';
+  }
+  return svg('-101 -78 202 156',s,'首区可交互路线图');
+}
+function picture(file,w,h){
+  return `<image href="media/${file}.png" x="0" y="0" width="${w}" height="${h}"/>`;
+}
+function station(){
+  let s=picture('Station',1600,900);
+  s+=`<defs><linearGradient id="fade" x2="0%" y2="100%"><stop stop-color="#031019" stop-opacity="0"/><stop offset="1" stop-color="#020910" stop-opacity=".93"/></linearGradient></defs>`;
+  s+=rect(0,607,1600,293,'url(#fade)');
+  s+=mono(62,65,'ORBITAL   ATLAS      /      01',15,ice,'start','letter-spacing="2"');
+  s+=label(58,132,'三环之城',52,pale,'start','font-weight="600" letter-spacing="8"');
+  s+=label(62,172,'地球轨道上的无人栖息地',18,'#b2c4ce','start','letter-spacing="2.4"');
+  const names={
+    A:[691,738,'苏醒区','首区入口   /   查看平面图  →'],
+    B:[319,243,'居住环','倒悬之城 · 无人交通站'],
+    C:[683,91,'生态环','失控的生态穹顶'],
+    D:[1295,145,'工业环','黑暗能源核心'],
+    E:[1334,358,'失重中央轴','对接港 · 轴向转运'],
+    F:[1308,619,'外壁','世界尽头 · 舱外检修道']
+  };
+  if(tags)for(const [k,[a,b,t,sub]] of entries(names)){
+    const x=STATION[k][0]*1600,y=STATION[k][1]*900,ac=k==='A',color=ac?amber:ice,w=ac?276:241;
+    let q=a>x?a:a+w;
+    let path=k==='B'?[[x,y],[x-35,b+32],[a+112,b+32]]:k==='C'?[[x,y],[a+56,b+34]]:k==='D'?[[x,y],[x+66,b],[a,b]]:[[x,y],[q+(q<x?24:-34),b],[q,b]];
+    let block=line(path,'#07121a',3.6)+line(path,color,1.22);
+    block+=circle(x,y,ac?11.5:7.61,'#081720',color,1.64)+circle(x,y,ac?5.7:3.55,color);
+    block+=rect(a,b-34,w,73,'#06121bee',`rx="4" stroke="${ac?'#d48e4e':'#365260'}" class="pin"`);
+    block+=rect(a,b-33,3,71,color)+label(a+17,b-3,t,22.2,ac?amber:pale,'start','font-weight="600" letter-spacing="2"');
+    block+=label(a+17,b+24,sub,15.9,ac?'#f5cfac':'#abc1d0','start','letter-spacing="1"');
+    s+=ac?`<g ${jump('A')}>${block}</g>`:block;
+  }
+  s+=label(63,792,'人类失联十二年后，地球发来一条新的维护指令。',20,pale,'start','font-weight="500" letter-spacing="1.2"');
+  s+=label(63,829,'接收者只有一台刚从休眠中醒来的 Unitree G1。',17,'#abc7d8','start','letter-spacing="1"');
+  let stats=[['8.0','km','轴向全长'],['3.0','km','环城参考直径'],['120,000','','设计人口'],['0','','在站人类']];
+  stats.forEach(([n,unit,t],j)=>{
+    let x=[866,1031,1236,1466][j];
+    s+=line([[x-25,787],[x-25,856]],'#334958',1)+mono(x,822,n,35.5,j===3?amber:pale)+mono(x+72,822,unit,19,muted)+label(x,853,t,16.2,'#9eb6c3','start','letter-spacing="1.6"');
+  });
+  return svg('0 0 1600 900',s,'ASTERIA 空间站轨道总图');
+}
+function cutaway(){
+  let s=picture('Sector',1500,1010);
+  const dest={W:[218,214],C:[518,416],O:[620,286],V:[1050,92],S:[206,831],F:[538,919],R:[1206,885],T:[1285,447]};
+  if(tags){
+    s+=mono(45,65,'RING 01    /    CUTAWAY',17,ice,'start','letter-spacing="2.2"')+
+       label(42,125,'首区剖视',43,pale,'start','font-weight="600" letter-spacing="5"');
+    for(const [k,r] of entries(rooms)){
+      let x=ISO[k][0]*1500,y=ISO[k][1]*1010,[a,b]=dest[k],sel=selected===k,c=sel?amber:ice,w=74+r.name.length*22;
+      s+=`<g ${jump(k)}>`+line([[x,y],[a,b]],'#07121b',4)+line([[x,y],[a,b]],c,1.4)+circle(x,y,9,'#0b1a22',c,2)+circle(x,y,4,c);
+      s+=rect(a-w/2,b-23,w,46,'#0a151ff5',`stroke="${sel?amber:'#587781'}" class="pin" rx="5"`);
+      s+=mono(a-w/2+13,b+7,r.n,20,c)+label(a-w/2+47,b+8,r.name,21.4,sel?amber:pale,'start','font-weight="600"')+'</g>';
+    }
+  }
+  return svg('0 0 1500 1010',s,'居住环首区三维剖视图');
+}
+let shot=0;
+const views=[
+  ['Solitude','末班车','列车停在断口前。十二年过去了，三节车厢还在那里。','BLENDER  /  24 mm'],
+  ['Scarf','空座','水渍漫到了椅脚，一条褪色的围巾还搭在靠背上。','BLENDER  /  32 mm'],
+  ['Gravity','悬城','从这里仰望，头顶的街区和对岸的塔楼几乎连在一起。','BLENDER  /  19.5 mm'],
+  ['TwelveYears_Study','气氛设定图','设计参考，画面由图像模型生成。其余镜头来自可编辑的 Blender 工程。','CONCEPT ART  /  AI'],
+  ['Overlook','初版对照','初版观景台保留了较低的窗梁、连续的光轨和通电状态的住宅。','BLENDER  /  V1']
+];
+function overlook(){
+  const v=views[shot],t=views.map((a,i)=>'<button data-frame="'+i+'" aria-pressed="'+(i===shot)+'"><small>0'+(i+1)+'</small>'+a[1]+'</button>').join('');
+  return '<div id="cinema"><div class="viewbar"><strong>倒悬之城 <span>／ 第十二年</span></strong><div class="shotrow">'+t+
+    '</div></div><a class="negative" href="media/'+v[0]+'.png" target="_blank" title="打开原图">'+
+    '<img src="media/'+v[0]+'.png" alt="'+v[1]+'。'+v[2]+'"></a>'+
+    '<div class="subtitle"><div><b>'+v[1]+'</b><span>'+v[2]+'</span></div><small>'+v[3]+'</small></div></div>';
+}
+function wake(){
+  let s=picture('Receiver',1600,800);
+  if(tags){
+    s+=`<defs><linearGradient id="fog"><stop stop-color="#040b10" stop-opacity="0"/><stop offset="1" stop-color="#03090f" stop-opacity=".98"/></linearGradient></defs>`+
+      rect(786,0,815,800,'url(#fog)');
+    s+=mono(1112,264,'HABITAT    /    01',17,ice,'start','letter-spacing="2.1"')+label(1109,350,'苏醒大厅',54,pale,'start','font-weight="600" letter-spacing="6"');
+    s+=line([[1112,389],[1509,389]],'#698392',1);
+    ['十二座维护舱，只有一座亮着。','到了傍晚，空无一人的街道上，','路灯依旧一盏接一盏地亮起。'].forEach((t,i)=>s+=label(1112,449+i*46,t,22,'#d5e1e9','start','letter-spacing="1.4"'));
+    s+=`<g ${jump('A')}>`+rect(1112,609,266,59,'#0c1a24ce',`class="pin" stroke="${ice}" rx="3"`)+label(1149,646,'查看 G1 出发点   →',20,ice)+'</g>';
+    s+=mono(1112,752,'UNITREE  G1     /     −60, 0 m',16,muted);
+  }
+  return svg('0 0 1600 800',s,'G1 在机器人维护厅的苏醒位置，场景静帧');
+}
+function details(k){
+  let r=rooms[k],p=pts[k],idx=Object.keys(rooms).indexOf(k);
+  return `<section><div class="inline"><span class="kicker">${r.n} &nbsp;/&nbsp; ${r.en}</span><div class="coord">
+    <button id="prev" aria-label="上一个空间" data-key="${Object.keys(rooms)[(idx+7)%8]}">◁</button>
+    <button id="next" aria-label="下一个空间" data-key="${Object.keys(rooms)[(idx+1)%8]}">▷</button></div></div>
+    <div class="inline"><h2>${r.name}</h2><span class="coord">${p.join(', ')} m</span></div>
+    <p class="focusText">${r.note}</p><p class="task">${r.task}</p>${k==='V'?'<a class="btn" href="#overlook">站到观景台上</a>':''}</section>`;
+}
+function aside(){
+  if(tab==='iso')return `<section><div class="kicker">SECTOR &nbsp; / &nbsp; 01</div><h2>居住环内壁</h2><p>移去顶盖，沿轴向展开八个空间。红色南闸将中央大厅和货运港分开。</p><div class="index">${entries(rooms).map(([k,r])=>`<button data-key="${k}" class="${k===selected?'selected':''}"><span>${r.n}</span>${r.name}</button>`).join('')}</div></section>`+details(selected)+`<section><p class="hint">剖视图固定展示初始断电状态。选择图中任意舱室，即可在平面图中继续查看。</p><a class="btn" href="#deck">定位到首区平面</a><a class="btn" href="media/Sector.png" target="_blank">打开无标注原图</a></section>`;
+  if(tab!=='deck')return '';
+  const {seq,length,visible}=route();
+  let choices=[['mission','线索调查'],['store','工具仓西线'],['custom','最短路径']];
+  let opts=sel=>entries(rooms).map(([k,r])=>`<option value="${k}" ${sel===k?'selected':''}>${r.name}</option>`).join('');
+  let walk=visible.map(k=>`<button data-key="${k}" class="${k===selected?'chosen':''}">${rooms[k].name}</button>`).join('<span>→</span>');
+  return `<section>
+    <div class="inline"><span class="secname">探索路线</span><span class="micro">ROUTE</span></div>
+    <div id="routeModes">${choices.map(([k,name])=>`<button data-mode="${k}" class="${mode===k?'active':''}">${name}</button>`).join('')}</div>
+    ${mode==='custom'?`<div id="chooser"><select aria-label="起点" id="start">${opts(start)}</select>→<select aria-label="终点" id="goal">${opts(goal)}</select></div>`:''}
+    <div class="inline"><div class="dist">${length}<small> m</small></div><span class="coord">${visible.length} 个空间</span></div>
+    <div id="walk">${walk}</div>
+    <p class="hint">${mode==='mission'?'先到观景台寻找信号，再经东侧连廊和维修车间前往货运港。':mode==='store'?'从维护厅沿西侧通道进入工具仓。这条路不经过南闸。':start===goal?'起点和终点相同。请选择另一个空间。':'按通道中心线计算，等长路径仅展示一条。'}</p></section>
+    <section class="gatebar"><div class="inline"><span class="secname">南闸供电</span>
+    <button data-gate="1" role="switch" aria-checked="${gate}" class="toggle ${gate?'on':''}">${gate?'复电 · 已开':'断电 · 关闭'}<i></i></button></div>
+    <p class="hint">中央大厅 → 货运港　<b style="color:${gate?mint:amber}">${gate?'45':'165'} m</b><br>切换开关可比较绕行与直达路线。</p></section>`+details(selected);
+}
+function render(){
+  document.body.id=tab;
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+tab));
+  $('canvas').innerHTML=({deck,station,iso:cutaway,wake,overlook})[tab]();
+  $('info').innerHTML=aside();
+  $('caption').innerHTML=({deck:'点选舱室查看线索　 /　格网 10 m　 /　距离按通道中心线计算',station:'三环空间站　 /　概念总图　 /　地球底图 NASA · GSFC',iso:'首区固定剖视　 /　初始断电状态　 /　点选标注查看舱室',wake:'Unitree G1　 /　Blender 场景静帧　 /　非策略运行画面',overlook:'04 观景台　 /　居住环内壁　 /　G1 手工摆位静帧'})[tab];
+  if(tab==='overlook'){
+    $('caption').textContent='观景台　 /　← → 切换镜头　 /　单击画面查看原图';
+    $('actions').innerHTML='<a href="media/'+views[shot][0]+'.png" target="_blank">打开原图 ↗</a><a href="#deck">返回平面图 ↗</a>';
+    return;
+  }
+  const file=({station:'Station',iso:'Sector',wake:'Receiver',overlook:'Overlook'})[tab];
+  $('actions').innerHTML=tab==='deck'?`<button id="reset">重置路线</button><a href="maps/Deck.svg" target="_blank">矢量地图 ↗</a><a href="#iso">查看剖视 ↗</a>`:`<button id="toggle">${tags?'隐藏标注':'显示标注'}</button><a href="media/${file}.png" target="_blank">打开原图 ↗</a><a href="#deck">首区平面 ↗</a>`;
+}
+function reset(){mode='mission';gate=false;selected='W';start='C';goal='F';tags=true;}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,[data-key],[data-gate]');
+  if(!t)return;
+  const d=t.dataset;
+  if(d.frame!==undefined){shot=Number(d.frame);render();return;}
+  if(d.gate){
+    gate=!gate;
+    if(mode!=='custom'){mode='custom';start='C';goal='F';selected='C';}
+    
+  }else if(d.key){
+    if(d.key==='A'){selected='W';location.hash='deck';return;}
+    selected=d.key;
+  }else if(d.mode){mode=d.mode;selected=mode==='custom'?start:'W';}
+  else if(t.id==='reset')reset();
+  else if(t.id==='toggle')tags=!tags;
+  else return;
+  render();
+});
+document.addEventListener('keydown',e=>{
+  if(tab==='overlook'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){
+    e.preventDefault();shot=(shot+(e.key==='ArrowRight'?1:views.length-1))%views.length;render();return;
+  }
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches('svg [tabindex]')){
+    e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));
+  }
+});
+document.addEventListener('change',e=>{
+  if(!['start','goal'].includes(e.target.id))return;
+  start=$('start').value;goal=$('goal').value;selected=goal;render();
+});
+function switchTab(){
+  let id=location.hash.slice(1);
+  const target=['last-train','seats','gravity','concept','first'].indexOf(id);
+  if(target>=0){shot=target;id='overlook';}
+  tab=['deck','station','iso','wake','overlook'].includes(id)?id:'deck';
+  tags=true;render();
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',switchTab);
+switchTab();
+
+</script>
+</body></html>

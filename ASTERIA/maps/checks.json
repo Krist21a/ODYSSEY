@@ -1,0 +1,78 @@
+{
+  "mujoco": "3.3.7",
+  "gravity": 4,
+  "closed": {
+    "xml": "simulation/closed.xml",
+    "geometry_count": 235,
+    "checked_clearance_m": {
+      "WC": 3.72,
+      "CT": 3.72,
+      "CO": 4.72,
+      "OV": 4.72,
+      "WS": 2.05,
+      "SF": 2.72,
+      "FR": 2.65,
+      "RT": 2.72,
+      "CF": 0.0,
+      "VK": 2.72,
+      "KT": 2.72
+    },
+    "waypoints": 9,
+    "central_cargo": [
+      165.0,
+      "CTRF"
+    ],
+    "wake_cargo": [
+      105.0,
+      "WSF"
+    ],
+    "standing": {
+      "seconds": 2.0000000000000013,
+      "minimum_pelvis_z": 0.7900184457435491,
+      "final_pelvis": [
+        -60.0000717602288,
+        2.997263581926237e-07,
+        0.7917540310401182
+      ],
+      "drift": 7.176085474128764e-05,
+      "contacts": 8
+    }
+  },
+  "open": {
+    "xml": "simulation/open.xml",
+    "geometry_count": 234,
+    "checked_clearance_m": {
+      "WC": 3.72,
+      "CT": 3.72,
+      "CO": 4.72,
+      "OV": 4.72,
+      "WS": 2.05,
+      "SF": 2.72,
+      "FR": 2.65,
+      "RT": 2.72,
+      "CF": 4.72,
+      "VK": 2.72,
+      "KT": 2.72
+    },
+    "waypoints": 9,
+    "central_cargo": [
+      45.0,
+      "CF"
+    ],
+    "wake_cargo": [
+      105.0,
+      "WCF"
+    ],
+    "standing": {
+      "seconds": 2.0000000000000013,
+      "minimum_pelvis_z": 0.7900184457435491,
+      "final_pelvis": [
+        -60.0000717602288,
+        2.997263581926237e-07,
+        0.7917540310401182
+      ],
+      "drift": 7.176085474128764e-05,
+      "contacts": 8
+    }
+  }
+}
