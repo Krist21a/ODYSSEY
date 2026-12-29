@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="134" viewBox="0 0 1200 134" role="img" aria-label="ODYSSEY — Humanoid Robotics / ASTERIA">
+  <rect width="1200" height="134" fill="#081421"/>
+  <g transform="translate(83 67) rotate(-24)" fill="none">
+    <circle r="38" stroke="#98b0c5" stroke-width="1.8"/>
+    <ellipse rx="61" ry="15" stroke="#87ead9" stroke-width="2"/>
+    <path d="M-38 0a38 38 0 0 1 76 0" stroke="#eff6fa" stroke-width="5"/>
+    <circle cx="53" cy="-7.4" r="4.5" fill="#87ead9"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="172" y="86" fill="#f0f6fc" font-weight="700" font-size="56" letter-spacing="13">ODYSSEY</text>
+    <path d="M601 38v58" stroke="#395168"/>
+    <text x="642" y="61" fill="#8ce9d9" font-size="21" font-weight="bold" letter-spacing="3.8">HUMANOID ROBOTICS</text>
+    <text x="642" y="91" fill="#b1c3d4" font-size="18" letter-spacing="2">ASTERIA  /  UNITREE G1</text>
+    <path d="M1135 45h22v22m-44 22h-22V67" fill="none" stroke="#668599" stroke-width="2"/>
+    <circle cx="1124" cy="67" r="5" fill="#87ead9"/>
+  </g>
+</svg>
