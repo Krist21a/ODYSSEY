@@ -1,0 +1,26 @@
+{
+  "scene": "ODY01_VESPER.blend",
+  "blender": "4.5.18 LTS",
+  "frames": 251,
+  "objects": 4549,
+  "packed": [
+    "earth.png"
+  ],
+  "cameras": [
+    "01  /  CARGO-03",
+    "02  /  OPTICS",
+    "03  /  ODY-01",
+    "04  /  ASTERIA",
+    "05  /  REACH",
+    "06  /  TERMINATOR",
+    "07  /  HELMET",
+    "08  /  LIFTOFF",
+    "09  /  BODY",
+    "10  /  SIGNAL"
+  ],
+  "transforms": 7530,
+  "max_position_delta_m": 5.97645848520592e-08,
+  "max_orientation_delta_rad": 4.172325134277351e-07,
+  "visual_only": true,
+  "simulation": "P1 / p1/motion.npz"
+}

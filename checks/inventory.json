@@ -1,0 +1,117 @@
+{
+  "links_checked": 79,
+  "images": {
+    "FirstLight": [
+      3840,
+      2160
+    ],
+    "Cargo03": [
+      3840,
+      2160
+    ],
+    "Asteria": [
+      3200,
+      1800
+    ],
+    "Optics": [
+      2560,
+      1440
+    ],
+    "Inspection": [
+      2560,
+      1440
+    ],
+    "Readiness": [
+      2560,
+      1440
+    ]
+  },
+  "video": {
+    "frames": 250,
+    "fps": 25.0,
+    "codec": "h264",
+    "size": [
+      1280,
+      720
+    ],
+    "seconds": 10
+  },
+  "sha256": {
+    "assets/earth.png": "ae6214b078ed0864c96f74bcb10ae3021f6eb116f8059797efe0fa9ea8b89d35",
+    "assets/earth_source.txt": "56ff7065ff7c01407c3eaea9a093e15bfe73b6d8df178b2976c582bbe79d7a0f",
+    "assets/sources.json": "c787c596ea0602841f99675acf179bd911a27a51755aa3299721384725b79e06",
+    "assets/unitree_g1/assets/head_link.STL": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+    "assets/unitree_g1/assets/left_ankle_pitch_link.STL": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+    "assets/unitree_g1/assets/left_ankle_roll_link.STL": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+    "assets/unitree_g1/assets/left_elbow_link.STL": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+    "assets/unitree_g1/assets/left_hip_pitch_link.STL": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+    "assets/unitree_g1/assets/left_hip_roll_link.STL": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+    "assets/unitree_g1/assets/left_hip_yaw_link.STL": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+    "assets/unitree_g1/assets/left_knee_link.STL": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+    "assets/unitree_g1/assets/left_rubber_hand.STL": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+    "assets/unitree_g1/assets/left_shoulder_pitch_link.STL": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+    "assets/unitree_g1/assets/left_shoulder_roll_link.STL": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+    "assets/unitree_g1/assets/left_shoulder_yaw_link.STL": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+    "assets/unitree_g1/assets/left_wrist_pitch_link.STL": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+    "assets/unitree_g1/assets/left_wrist_roll_link.STL": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+    "assets/unitree_g1/assets/left_wrist_yaw_link.STL": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+    "assets/unitree_g1/assets/logo_link.STL": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+    "assets/unitree_g1/assets/pelvis.STL": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+    "assets/unitree_g1/assets/pelvis_contour_link.STL": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+    "assets/unitree_g1/assets/right_ankle_pitch_link.STL": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+    "assets/unitree_g1/assets/right_ankle_roll_link.STL": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+    "assets/unitree_g1/assets/right_elbow_link.STL": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+    "assets/unitree_g1/assets/right_hip_pitch_link.STL": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+    "assets/unitree_g1/assets/right_hip_roll_link.STL": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+    "assets/unitree_g1/assets/right_hip_yaw_link.STL": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+    "assets/unitree_g1/assets/right_knee_link.STL": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+    "assets/unitree_g1/assets/right_rubber_hand.STL": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+    "assets/unitree_g1/assets/right_shoulder_pitch_link.STL": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+    "assets/unitree_g1/assets/right_shoulder_roll_link.STL": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+    "assets/unitree_g1/assets/right_shoulder_yaw_link.STL": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+    "assets/unitree_g1/assets/right_wrist_pitch_link.STL": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+    "assets/unitree_g1/assets/right_wrist_roll_link.STL": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+    "assets/unitree_g1/assets/right_wrist_yaw_link.STL": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+    "assets/unitree_g1/assets/torso_link_rev_1_0.STL": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723",
+    "assets/unitree_g1/assets/waist_roll_link_rev_1_0.STL": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97",
+    "assets/unitree_g1/assets/waist_yaw_link_rev_1_0.STL": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c",
+    "assets/unitree_g1/CHANGELOG.md": "6988f6caccbc0152af5136a8a2aaf5bb5bd84fea3293661202162f2f8aa92408",
+    "assets/unitree_g1/g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489",
+    "assets/unitree_g1/LICENSE": "98335465f43a20b5850e4651db6e74c4aa1e9fc8e8813d38f345178045c0da50",
+    "assets/unitree_g1/README.md": "e0ca5e85f68ff9554631c3ea6ac624b469d6018a37e273daa1234e43e3ad4395",
+    "assets/unitree_g1/scene.xml": "eee015f65b1049bb1ff55eb971cda22c260b9da7fd57c0bd7f63d85141c9db17",
+    "blender/ASTERIA_ODY01.blend": "14f514c7b04d14974dfed5827d627e6d99d5f974829e33329c2509ee5d5f9720",
+    "blender/bay.py": "37c503f88d8aa8b2fb7e4cf306bc05bd201bf94839c8628d40fd49dcae7ac978",
+    "blender/build.py": "e629134bba591d0abb3f43c973ac50b257ea4f7e6b6097b1e6119a41589b759d",
+    "blender/dock.py": "78e11cb91c77d4640880b40b6ed76e0c85fc46d40a6743f0c9bd3f3184312d1e",
+    "blender/encode.py": "4f70c885e29bf2b7e5475a48bc6e8c9730dbadeb8d7769af2f199f2615532ace",
+    "blender/finish.py": "f391b9e0b41e8a9f3972455da9662d52bf2ec8dbaf8ba78e3f6eccc910fd8e94",
+    "blender/foundry.py": "2abd152dba33ac43560bc22a85593b967ed145a5cde71a7c398f11fb59e61a29",
+    "blender/ody.py": "69575795d6ece5685ce9295ea45c4644915959bae0f29530e6d276e340ceb4bd",
+    "checks/audit.py": "d4387702525092ccb23e6809ccdd0c4e650ac6842525b531b8a689d92d8c4105",
+    "checks/blender.json": "9b39c8260f63accd5dc77148c94e79ca56fdbe5e5e19026caa997490168dbfa7",
+    "checks/bundle.py": "289379c4af2d8438713714747038faee88e2e317beadd9be3e9b7100e5d65641",
+    "checks/portal.html.in": "620285b9b974239f7b63091b1c7e7ed72d27d5a55ed87c2129b8e82412f555b5",
+    "checks/publish_local.py": "df91065c299b2d4a7d981f177e684c6481ea857ab8aca753357723b2596eb977",
+    "index.html": "397c2f6844301f6767fa8512b9bd4f5fd98d2df41c6a0dd9c36c0a0c3e9e2d2e",
+    "media/Asteria.png": "97476200e70d0ed92cc7a76c38fdbbf581107a360dbc21141e0be6ca1383927d",
+    "media/Cargo03.png": "64fe1dd2ce30fa3ed67d42698cae641f7bd631c64ffcef0efa6edf02c879281a",
+    "media/FirstLight.png": "d5fc9c2c19f9afb08eac20c582520b5272d864a99dd34be09886bfad27ecd359",
+    "media/Inspection.png": "103852c9b1df944e575a9993421b4cf11d7a39836b99691bfbe33e4db618567a",
+    "media/ODY01.mp4": "9fbce4096da5b4a6bc060690bba10f6821ebf15c0451664fc377698332928d93",
+    "media/Optics.png": "662a772b5b1491f6f216262895db60e4687d4b08337b35fe3186780fa81851ca",
+    "media/Readiness.png": "217359bff91c22c548662f37764a6b9a1728ef2d59b41e38ec5c4e09be9b2df6",
+    "p0/plan.html": "b83411addce82ae559b6a1f931d31060b41e11d75a897e467d9415d0f44145a5",
+    "p0/plan.md": "8b98128eb838332843555a55f735cf77ebf45858ec5f13b8221397fec724258e",
+    "p0/protocol.csv": "e6de09098ee28c27447d4a1d1854a3780467f597b189ee6c03c5fb2468e0356f",
+    "p1/commands.csv": "514868020871ca30be26c20319cbfbb138e83043548278970aa37e093b230274",
+    "p1/commission.py": "a3212ba5d01b4aa27ca0c8eaa63c3aeff2128623780b2b38af3dc543db822ed8",
+    "p1/motion.npz": "54bf484f9fb2ac3584bf3709edd8be085b8074a3249eaa3014e93fe8dda1674c",
+    "p1/replay.py": "83a9eaa819e1b133966f5eb2dc1f991b0635ca3637df11e88665e55e22ac7eb1",
+    "p1/telemetry.csv": "f8669fd9ec712e535c5b47e2c5503731e78f1ba7a30983a7888dd14d4c3804ef",
+    "p1/validation.json": "19ead6e127dbe1efa6b76c8077eb0a6300c03f8ef6d2753b6beab2b5b0d521aa",
+    "README.md": "3d02def857d233b8dc95589dd85df4535b7143b5a16a03eb088274ae827db0ed",
+    "复核物理.cmd": "bc90aecb46ed24541431e9739fd6834f500f86f47579055dec0fa0264797e9a4",
+    "打开原型.cmd": "2019d2b2831037ace87616f6c6dff7404b6a2532461ddd22df1bcfcefd0ec0cf"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "4.5.18 LTS",
+  "frames": 251,
+  "fps": 25,
+  "transforms_checked": 7530,
+  "max_position_error_m": 5.97645848520592e-08,
+  "max_orientation_error_rad": 4.172325134277351e-07,
+  "packed_images": [
+    "earth.png"
+  ],
+  "collections": [
+    "01   /   ODY-01    •    MuJoCo body transforms",
+    "02   /   G1    •    drives and chassis",
+    "03   /   ODY-01    •    narrow field optical head",
+    "04   /   ODY-01    •    pressure jacket and systems",
+    "05   /   ODY-01    •    plating and actuators",
+    "06   /   CARGO-03    •    deck, channels and hard points",
+    "07   /   CARGO-03    •    Earthside observation blister",
+    "08   /   CARGO-03    •    power and life support",
+    "09   /   Transfer rail    •    witness load C-07",
+    "10   /   Photography   •   lighting",
+    "11   /   Photography   •   cameras",
+    "12   /   Earth    •    NASA Blue Marble + atmospheric limb"
+  ],
+  "objects": 4423,
+  "cameras": [
+    "01  /  CARGO-03",
+    "02  /  OPTICS",
+    "03  /  ODY-01",
+    "04  /  ASTERIA",
+    "05  /  REACH",
+    "06  /  TERMINATOR"
+  ]
+}

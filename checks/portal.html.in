@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ODY-01 · ASTERIA 交接舱</title>
+<style>
+:root{color-scheme:dark;--bg:#090e14;--t:#e9f1f6;--s:#a3b5c3;--blue:#71d8e8;--orange:#ff9553;--line:#283746}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.8 "Segoe UI","Microsoft YaHei UI",sans-serif;font-variant-numeric:tabular-nums}
+a{color:inherit;text-decoration-color:#567181;text-underline-offset:5px}a:hover,button:hover{color:var(--blue)}a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
+header{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:20px 5%;border-bottom:1px solid var(--line)}
+.brand,.k,figcaption,small{font:600 12px/1.65 Consolas,"Microsoft YaHei",monospace;letter-spacing:.13em}
+.brand:before,.k:before{content:'';display:inline-block;background:var(--orange);width:18px;height:4px;margin:0 10px 3px 0}
+nav,.links{display:flex;align-items:center;gap:1.6em;font-size:14px;flex-wrap:wrap}nav a{text-decoration:none}
+main,.bound{width:90%;max-width:1380px;margin:0 auto}.hero{position:relative;isolation:isolate;background:#040608;overflow:hidden}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;position:absolute;z-index:-2}
+.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,9,15,.96),rgba(4,9,13,.73) 24%,transparent 58%),linear-gradient(0deg,#050b12a6,transparent 25%);z-index:-1}
+.hero article{padding:clamp(66px,11vw,185px) 0;max-width:43%}.k{color:var(--orange);margin:0 0 1em}.hero .k:before{display:none}
+h1{margin:.06em 0 .18em;font:650 clamp(64px,8vw,139px)/1 "Segoe UI",sans-serif;letter-spacing:-.06em}
+h2{margin:8px 0 20px;font-size:clamp(25px,3vw,44px);font-weight:600;line-height:1.4;letter-spacing:-.03em}h3{margin:0 0 10px;font-size:22px}p{color:var(--s);margin:0 0 1.2em}article>p{max-width:28em;color:#dce8f0}article h2{font-size:clamp(20px,1.9vw,32px);margin:0 0 .75em}
+.action{background:#ebf3f6;color:#09131a;text-decoration:none;padding:11px 22px;font-weight:600}.action:hover{background:var(--blue);color:var(--bg)}
+section{padding:clamp(40px,6vw,94px) 0;border-bottom:1px solid var(--line)}.two{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(285px,1fr);align-items:start;gap:clamp(22px,4.3vw,76px)}
+.side{display:grid;gap:14px;padding:20px 24px;background:#101b26;border-top:2px solid #384c5a}
+video{width:100%;display:block;aspect-ratio:16/9;background:black}small{color:var(--s);font-weight:400;letter-spacing:.045em}
+.chapters{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.3em;margin:10px 0}
+button{border:none;background:transparent;font-family:inherit;font-size:14px;padding:8px 0;color:var(--s);cursor:pointer}button span{color:var(--orange);font:13px Consolas,monospace;padding-right:5px}
+.row{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}.row b{font:500 20px "Segoe UI",sans-serif}.cold{color:var(--blue)}.warm{color:var(--orange)}
+#clock{font:500 26px Consolas,monospace}.side small{font-size:12px}.side p{font-size:14px;margin:0}#plot{display:block;width:100%;height:152px}
+details{margin:24px 0 0;padding:16px 0;border-block:1px solid var(--line)}summary{cursor:pointer;color:#dce9f3;font-weight:500}
+.overflow{overflow:auto}table{width:100%;font-size:14px;text-align:right;border-collapse:collapse;margin:16px auto;white-space:nowrap}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{font-weight:500;color:var(--s)}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}figure{grid-column:span 3;margin:0}figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:filter .25s}figure img:hover{filter:brightness(1.13)}
+figure a{text-decoration:none}figcaption{margin-top:10px;letter-spacing:.05em;color:#c5d3df}
+.exp{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw}input[type=range]{width:100%;accent-color:var(--blue);margin:6px 0 1px}
+.measure{height:9px;background:#233344;margin:8px 0}.measure div{height:100%;background:currentColor}footer{padding:32px 0 75px;color:var(--s);font-size:14px}
+@media(max-width:940px){.hero article{max-width:48%}.two,.exp{grid-template-columns:1fr}.hero article>p{font-size:14px}.gallery{gap:12px}.side{padding:18px}.links{gap:1em}}
+@media(max-width:680px){header{padding:16px 5%}nav{gap:.9em;font-size:12px}.brand{letter-spacing:.04em}.hero>img{height:auto;object-fit:contain}.hero:before{background:linear-gradient(0deg,var(--bg) 0%,var(--bg) calc(100% - 56vw),transparent calc(100% - 29vw))}.hero article{padding:45vw 0 18px;max-width:100%}.hero .k{font-size:10px}figure,figure:nth-child(-n+2){grid-column:span 6}h1{font-size:72px}.gallery{gap:24px}.chapters{justify-content:flex-start;column-gap:16px}.links{row-gap:16px}.row b{font-size:18px}}
+</style></head><body>
+<header><div class="brand">ODYSSEY</div><nav><a href="#motion">动作</a><a href="#gallery">镜头</a><a href="#research">实验</a><a href="p0/plan.html">研究计划 ↗</a></nav></header>
+<div class="hero"><img src="media/FirstLight.png" alt="ODY-01 转腰抬臂，身后是地球弧面"><div class="bound"><article>
+<div class="k">ASTERIA　 /　 CARGO 03　　 2087</div><h1>ODY-01</h1><h2>交接前的最后一秒</h2>
+<p>两只货箱，手上的力完全一样。吊钩松开的瞬间，一只会重得多。机器人能否在此之前发现区别？</p>
+<div class="links"><a class="action" id="playFromStart" href="#motion">播放空手预演 ↓</a><a href="blender/ASTERIA_ODY01.blend" download>Blender 源文件 ↗</a></div></article></div></div>
+<main><section id="motion">
+<div class="k">P1　 /　 MOTION STUDY</div><h2>从站立到双臂前伸</h2>
+<div class="two"><div>
+<video playsinline controls preload="metadata" poster="media/Asteria.png" id="film" src="media/ODY01.mp4" aria-label="ODY-01 站立、屈膝转腰、试探前伸、收臂回位，十秒无声预演"></video>
+<div class="chapters"><button data-t="0"><span>0.00</span>站立</button><button data-t="1.80"><span>1.80</span>屈膝</button><button data-t="3.48"><span>3.48</span>检查</button><button data-t="5.68"><span>5.68</span>前伸</button><button data-t="7.88"><span>7.88</span>收臂</button><button data-t="9.60"><span>9.60</span>回位</button></div>
+<p>短片呈现 9.81 m/s² 下的空手动作。选择时间点逐帧核对姿势和足端受力。吊具与货箱属于布景，机器人还没有承接载荷。</p>
+<div class="links"><a href="media/ODY01.mp4">打开短片</a><a href="p1/telemetry.csv">500 Hz 数据</a><a href="checks/blender.json">位姿复核</a></div></div>
+<div class="side"><div class="row"><small>MUJOCO　/　标准工况</small><b id="clock"></b></div>
+<div class="row"><span class="cold">左足 <b id="left"></b></span><span class="warm">右足 <b id="right"></b></span></div>
+<canvas id="plot" aria-label="左右足法向力随时间变化，纵轴 155 至 172 牛，横轴 0 至 10 秒"></canvas>
+<div class="row"><span>骨盆倾角</span><b id="tilt"></b></div><div class="row"><span>骨盆高度</span><b id="height"></b></div>
+<div class="row"><span>踝参考点位移</span><b id="ankle"></b></div>
+<small>按视频帧取样，25 Hz　 /　力为足底法向力之和</small></div></div>
+<details><summary>9 项基础控制自检　 /　展开完整结果</summary><div class="overflow"><table>
+<thead><tr><th>工况</th><th>重力 m/s²</th><th>冲量 N·s</th><th>峰值倾角 °</th><th>踝位移 mm</th><th>驱动力峰值占比</th><th>末态漂移 mm</th><th>判定</th></tr></thead><tbody>@@ROWS@@</tbody></table></div>
+<p>扰动在 4.00–4.10 s 施加到自由基座的水平广义坐标。每个工况只做确定性检验。4.0 m/s² 为均匀重力近似。详见<a href="p0/plan.html#s8">判定标准</a>和<a href="p1/validation.json">原始结果</a>。</p></details></section>
+<section id="gallery"><div class="k">P1　 /　 CARGO 03</div><h2>看清机器人的结构和工作空间</h2><p>陶瓷白护甲、外露关节、琥珀色识别环和双目面罩组成 ODY-01 的外观。点击查看 Cycles 原图。</p>
+<div class="gallery">@@GALLERY@@</div>
+<p style="margin:24px 0 0">外壳随 G1 刚体运动，尚未加入物理质量、惯量与碰撞包络。观察窗外地球使用 NASA 地表纹理，云层、大气与远景为美术表现。</p></section>
+<section id="research"><div class="exp"><div>
+<div class="k">P0　 /　 EXPERIMENT DESIGN</div><h2>同样的 6 牛，<br>松钩后差多少？</h2>
+<p>外环等效重力取 4.0 m/s²。2 kg 箱由吊索分担 2 N，5 kg 箱分担 14 N。静止时两者对手的压力恰好相同。</p>
+<p>向上轻提时，若吊索张力不变，重箱会产生更大的力增量。若吊具主动抵消全部惯性差，试探就失效了。松钩后静托两箱分别需要 8 N 和 20 N。</p>
+<div class="links"><a class="action" href="p0/plan.html">阅读研究计划 ↗</a><a href="p0/protocol.csv">实验矩阵 CSV</a></div></div>
+<div class="side"><small>解析算例　 /　未进行货箱仿真</small>
+<div><label class="row" for="acc">上提加速度 <b id="aval"></b></label><input type="range" id="acc" min="0" max="0.4" step=".01" value=".4"></div>
+<div><label class="row" for="support">吊具补偿惯性力的比例 <b id="cval"></b></label><input type="range" id="support" min="0" max="100" step="5" value="0"></div>
+<div class="cold"><div class="row">轻箱　2 kg <b id="loadL"></b></div><div class="measure"><div id="barL"></div></div></div>
+<div class="warm"><div class="row">重箱　5 kg <b id="loadH"></b></div><div class="measure"><div id="barH"></div></div></div>
+<div class="row">试探时手部负载差 <b aria-live="polite" id="gap"></b></div>
+<small>两条刻度均为 0–8 N　 /　假定箱子随手运动</small>
+</div></div></section>
+<footer><div class="links"><a href="README.md">操作说明</a><a href="p0/plan.md">研究计划源稿</a><a href="p1/commission.py">控制脚本</a><a href="assets/unitree_g1/LICENSE">Unitree 许可</a><a href="https://science.nasa.gov/svs/blue-marble-a-seamless-image-mosaic-of-the-earth-wms/">NASA Blue Marble</a></div>
+<div style="padding-top:22px">PROJECT ODYSSEY　 /　 P0 + P1　　 本机仿真与离线渲染，未训练策略。</div></footer></main>
+<script>
+const el=id=>document.getElementById(id);
+const samples=@@DATA@@, film=el('film'), plot=el('plot'), ctx=plot.getContext('2d');
+const colors=getComputedStyle(document.documentElement);
+let width=0, height=0;
+function resize(){
+ const rect=plot.getBoundingClientRect(),d=window.devicePixelRatio||1;
+ width=rect.width; height=rect.height;
+ plot.width=Math.round(width*d);plot.height=Math.round(height*d);
+ ctx.setTransform(d,0,0,d,0,0);update();
+}
+function graph(cursor){
+ const x=i=>32+(width-44)*i/250,y=n=>10+(height-33)*(172-n)/17;
+ ctx.clearRect(0,0,width,height);
+ ctx.lineWidth=1;ctx.font="11px Consolas, monospace";ctx.fillStyle='#a3b5c3';ctx.strokeStyle='#2d4152';ctx.textAlign='left';
+ for(const n of [155,160,165,170]){
+  ctx.fillText(n,0,y(n)+3);ctx.beginPath();ctx.moveTo(x(0),y(n));ctx.lineTo(x(250),y(n));ctx.stroke();
+ }
+ ctx.textAlign='center';
+ for (const i of [0,50,100,150,200,250]) ctx.fillText(i/25+'s',x(i),height-3);
+ ctx.beginPath();ctx.moveTo(x(cursor),6);ctx.lineTo(x(cursor),y(155));ctx.strokeStyle='#d7e3ed';ctx.stroke();
+ for(const col of [0,1]){
+  ctx.strokeStyle=ctx.fillStyle=colors.getPropertyValue(col?'--orange':'--blue').trim();
+  ctx.lineWidth=1.8;ctx.beginPath();samples.forEach((pt,i)=>i?ctx.lineTo(x(i),y(pt[col])):ctx.moveTo(x(0),y(pt[col])));ctx.stroke();
+  ctx.beginPath();ctx.arc(x(cursor),y(samples[cursor][col]),3.2,0,2*Math.PI);ctx.fill();
+ }
+}
+function update(time){
+ const t=typeof time==="number"?time:film.currentTime;
+ const i=Math.max(0,Math.min(250,Math.floor(t*25+.00001))),r=samples[i];
+ el('clock').textContent=(i/25).toFixed(2)+' s';el('left').textContent=r[0].toFixed(1)+' N';
+ el('right').textContent=r[1].toFixed(1)+' N';el('tilt').textContent=r[2].toFixed(2)+'°';
+ el('height').textContent=r[3].toFixed(4)+' m';el('ankle').textContent=r[4].toFixed(3)+' mm';graph(i);
+}
+function onFrame(_,info){update(info.mediaTime);film.requestVideoFrameCallback(onFrame)}
+function clock(){update();if(!film.paused)requestAnimationFrame(clock)}
+if('requestVideoFrameCallback' in film) film.requestVideoFrameCallback(onFrame);
+else film.addEventListener('play',clock);
+for(const name of ['pause','seeked','loadedmetadata','ended'])film.addEventListener(name,()=>update());
+document.querySelectorAll('[data-t]').forEach(button=>button.addEventListener('click',()=>{
+ film.pause();film.currentTime=Number(button.dataset.t);update(film.currentTime);
+}));
+el('playFromStart').addEventListener('click',()=>{film.currentTime=0;film.play().catch(()=>{film.focus()})});
+window.addEventListener('resize',resize);resize();
+function calculate(){
+ const a=Number(el('acc').value),c=Number(el('support').value)/100;
+ const delta=a*(1-c),light=6+2*delta,heavy=6+5*delta;
+ el('aval').textContent=a.toFixed(2)+' m/s²';el('cval').textContent=Math.round(100*c)+'%';
+ el('loadL').textContent=light.toFixed(2)+' N';el('loadH').textContent=heavy.toFixed(2)+' N';
+ el('barL').style.width=100*light/8+'%';el('barH').style.width=100*heavy/8+'%';el('gap').textContent=(3*delta).toFixed(2)+' N';
+}
+el('acc').addEventListener('input',calculate);el('support').addEventListener('input',calculate);calculate();
+</script></body></html>

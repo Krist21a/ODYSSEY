@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.blend binary
+*.stl binary
+*.STL binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.pt binary
+*.npz binary
+# Preserve vendor hashes and the exact bytes used for checkpoint validation.
+assets/unitree_g1/** -text
+ASTERIA/assets/** -text
+training/g1_env.py -text
+training/rollout_worker.py -text
+training/ppo.py -text

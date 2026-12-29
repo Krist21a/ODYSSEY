@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>夜隼　｜　第三版视觉设计</title>
+<style>
+:root{color-scheme:dark;--ink:#eff0fa;--soft:#afb0c1;--p:#c2a1ff;--bd:#2b2b3b;--bg:#090910}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Segoe UI","Microsoft YaHei UI",sans-serif;font-variant-numeric:tabular-nums}
+a{color:inherit;text-underline-offset:5px;text-decoration-color:#64647c}a:hover,button:hover{color:var(--p)}
+img{width:100%;height:auto;display:block}small,.label,.code{font:600 12px/1.6 Consolas,"Microsoft YaHei",monospace;letter-spacing:.14em}
+small{font-weight:400;color:var(--soft);letter-spacing:.035em}.label{color:var(--p);padding-bottom:9px}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8em;padding:19px 5%;border-bottom:1px solid var(--bd)}
+header a{font-size:14px;text-decoration:none}nav,.links{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.word{display:flex;gap:10px;align-items:center}.word svg{width:23px;height:26px;color:#c9acff}
+.wrap{width:90%;max-width:1470px;margin:auto}.hero{isolation:isolate;position:relative;overflow:hidden;border-bottom:1px solid var(--bd)}
+.hero img,.hero:before{content:"";position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 20%;z-index:-2}
+.hero:before{background:linear-gradient(90deg,#05050cef,#06060cbc 20%,#08081000 49%),linear-gradient(0deg,#0a091356,transparent 38%);z-index:-1}
+.hero .words{padding:clamp(78px,14.3vw,222px) 0;width:39%}
+h1{font-size:clamp(60px,6.4vw,96px);letter-spacing:-.065em;margin:0;font-weight:600;line-height:1.03}
+h2{margin:0 0 16px;font-size:clamp(24px,3vw,44px);letter-spacing:-.025em;line-height:1.32}
+p{font-size:16px;color:var(--soft);margin:0 0 23px}.words p{color:#ddd9ea;max-width:21em;margin:23px 0}
+.button{display:inline-block;background:var(--ink);color:#11101b;font-size:14px;text-decoration:none;padding:9px 21px;font-weight:600}.button:hover{background:#e0caff;color:black}
+.links{font-size:14px}section{padding:clamp(46px,6vw,95px) 0;border-bottom:1px solid var(--bd)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6vw}
+.spin{display:block;background:#181923;position:relative;user-select:none}
+#obj{object-fit:cover;object-position:center;max-height:79vh;aspect-ratio:840/1200;touch-action:pan-y;cursor:grab;object-fit:contain}
+#obj:active{cursor:grabbing}.readout{position:absolute;top:14px;left:19px;display:flex;align-items:baseline;gap:10px;color:var(--ink);pointer-events:none}
+#az{font:19px Consolas,monospace}.tools{display:flex;gap:1em;justify-content:space-between;align-items:center;flex-wrap:wrap}
+input{width:100%;margin:20px 0 6px;accent-color:#ae7afe}
+button{cursor:pointer;padding:10px 0;color:var(--soft);background:none;border:none;font-size:14px;font-family:inherit}button.on{color:var(--ink);text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--p)}
+ol{list-style:none;margin:0;padding:0}li{display:grid;grid-template-columns:27px 1fr;column-gap:14px;margin-top:21px;border-top:1px solid var(--bd);padding-top:18px}
+li:before{content:attr(data-n);color:var(--p);font:14px/2 Consolas,monospace}li p{grid-column:2;margin:.35em 0 0}li strong{font-size:19px;font-weight:600}
+.swatches{display:flex;margin:30px 0 9px;gap:7px}.swatches>div{flex:1;min-width:0}.swatches i{display:block;height:50px;background:var(--swatch);margin-bottom:9px}
+.swatches small{display:block}.swatches b{font:14px/1.7 'Microsoft YaHei UI',sans-serif}
+.wide{margin-top:24px}.wide img,.gallery img{background:#141521}.caption{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 28px;gap:10px}
+.gallery{display:grid;grid-template-columns:1.04fr 1.66fr;gap:22px;align-items:start}.gallery img{object-fit:cover}
+.gallery .tall{grid-row:span 2;align-self:stretch}.tall img{height:100%;object-position:50% 38%}
+.candidates{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:20px 0 0}
+.candidates h3{font-weight:600;margin:0 0 5px;font-size:18px}
+.candidates p{font-size:15px}.candidates .pref{color:var(--p)}
+footer{padding:40px 0 58px}footer p{font-size:14px;margin-top:20px}
+@media(max-width:890px){.two{grid-template-columns:1fr}#obj{max-height:70vh}h1{font-size:8vw}.words p{font-size:14px}.hero .words{width:40%}.links{gap:16px}}
+@media(max-width:690px){header{gap:15px}nav{gap:14px}header a{font-size:13px}.hero img{height:auto}.hero:before{background:linear-gradient(0deg,var(--bg) calc(100% - 56vw),transparent calc(100% - 27vw))}.hero .words{padding:43vw 0 32px;width:100%}h1{font-size:18vw}.words p{margin:18px 0}.gallery,.candidates{grid-template-columns:1fr}.candidates{gap:8px}.caption{flex-wrap:wrap}.swatches b,.swatches small{font-size:11px}.gallery img,.tall img{height:auto}.swatches{gap:4px}.swatches small{letter-spacing:0}#obj{max-height:none}.tools{gap:8px}}
+</style></head><body>
+<header><div class="word code">ODYSSEY　/　夜隼</div><nav><a href="#profile">头部</a><a href="#turn">360° 环视</a><a href="#views">三视图</a><a href="ODY01_V03.blend" download>Blender 工程</a></nav></header>
+<div class="hero"><img src="V03_Cover.png" alt="紫白黑配色的夜隼在地球舷窗前抬臂"><div class="wrap"><div class="words">
+<div class="label">ASTERIA　 /　 第三版</div><h1>夜隼</h1>
+<p>白色头壳沿后脑收向下颌。深色曲面玻璃上，只留一道紫光。</p>
+<div class="links"><a class="button" href="#turn">旋转查看 ↓</a><a href="V03_Cover.png">4K 原图 ↗</a></div></div></div></div>
+<main class="wrap">
+<section id="profile"><h2>头部轮廓</h2>
+<div class="wide"><a href="Profile.png"><img src="Profile.png" alt="同一个头壳的正面、斜前方与侧视轮廓"></a></div>
+<div class="caption"><small>正面　 /　 斜前方　 /　 右侧</small><a href="V03_Face.png">舱内特写 ↗</a></div>
+<p>头壳高度 214 毫米，最宽处约 164 毫米，前后约 198 毫米。尺寸按白色外壳测量，不含镜片、侧盖和颈部。</p></section>
+<section id="turn" class="two"><div>
+<div class="spin"><img draggable="false" id="obj" src="spin/azimuth_0007.jpg" width="840" height="1200" alt="夜隼机身，横向拖动改变查看角度"><div class="readout"><span id="az">030°</span><small>V.03</small></div></div>
+<input type="range" id="range" min="0" max="71" step="1" value="6" aria-label="机身查看角度，每格五度">
+<div class="tools"><button id="play" type="button">自动旋转</button><button data-i="0">正面</button><button data-i="18">右侧</button><button data-i="36">背面</button><button data-i="54">左侧</button></div>
+<small>横向拖动或使用滑块　 /　 72 个实渲角度</small>
+</div>
+<div><h2>整机环视</h2><p>转动模型，检查面罩与颈部的衔接，以及背包、手腕和小腿的表面。</p>
+<ol><li data-n="—"><strong>陶瓷白</strong><p>头顶、胸壳与四肢护板使用连续曲面。机身不印文字、编号或徽标。</p></li>
+<li data-n="—"><strong>深紫</strong><p>肩部和膝部保留两组色块。细紫色边缘沿胸甲下缘、腕箍和耳侧收口。</p></li>
+<li data-n="—"><strong>石墨黑</strong><p>曲面面罩、躯干与关节通过反光强弱区分玻璃、金属和弹性护套。</p></li></ol>
+</div></section>
+<section id="views"><h2>全身三视图</h2><div class="wide"><a href="V03_Ortho.png"><img src="V03_Ortho.png" alt="正面，右侧，背面" loading="lazy"></a></div>
+<div class="caption"><small>同一站姿　 /　 正交投影</small><a href="V03_Ortho.png">查看原图 ↗</a></div>
+<div class="gallery"><a class="tall" href="V03_Tower.png"><img src="V03_Tower.png" alt="舱内全身照" loading="lazy"></a>
+<a href="V03_Face.png"><img src="V03_Face.png" alt="舱内头部特写" loading="lazy"></a>
+<a href="V03_Near.png"><img src="V03_Near.png" alt="夜隼肩部与面罩" loading="lazy"></a></div></section>
+<footer><div class="links"><a href="ODY01_V03.blend" download>Blender 源文件</a><a href="README.md">制作说明</a><a href="ODY01_V03_check.json">模型与动画核验</a></div><p>环视为定姿转台实渲。舱内工程保留原 P1 的空手动作，新增外壳仅用于外观展示。未训练模型。</p></footer></main>
+<script>
+const byId=id=>document.getElementById(id);
+const obj=byId("obj"),slider=byId("range"),angle=byId("az"),play=byId("play");
+const buttons=document.querySelectorAll("[data-i]");
+let current=6,pointer=null,x0=0,start=0,timer=null;
+const src=i=>"spin/azimuth_"+String(i+1).padStart(4,"0")+".jpg";
+function show(n){
+ current=(Math.round(n)%72+72)%72;
+ obj.src=src(current);
+ angle.textContent=String(current*5).padStart(3,"0")+"°";
+ slider.value=current;slider.setAttribute("aria-valuetext",current*5+" 度");
+ buttons.forEach(btn=>btn.classList.toggle('on',Number(btn.dataset.i)===current));
+}
+function stop(){
+ if(timer!==null){clearInterval(timer);timer=null}
+ play.textContent="自动旋转";play.setAttribute("aria-pressed","false");
+}
+function toggle(){
+ if(timer!==null){stop();return}
+ play.textContent="暂停旋转";play.setAttribute("aria-pressed","true");
+ timer=setInterval(()=>show(current+1),85)
+}
+obj.addEventListener("pointerdown",e=>{
+ if(e.button!==0||pointer!==null)return;
+ stop();pointer=e.pointerId;obj.setPointerCapture(pointer);x0=e.clientX;start=current;
+});
+obj.addEventListener("pointermove",e=>{
+ if(pointer===e.pointerId)show(start+Math.round((e.clientX-x0)*72/obj.clientWidth));
+});
+for(const ev of ["pointerup","pointercancel","lostpointercapture"])obj.addEventListener(ev,e=>{
+ if(e.pointerId===pointer)pointer=null
+});
+slider.addEventListener("input",()=>{stop();show(Number(slider.value))});
+play.addEventListener("click",toggle);
+buttons.forEach(b=>b.addEventListener("click",()=>{stop();show(Number(b.dataset.i))}));
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
+const cache=[];
+const preload=()=>{if(cache.length)return;for(let i=0;i<72;i++){let pic=new Image();pic.src=src(i);cache.push(pic)}};
+obj.addEventListener("pointerenter",preload,{once:true});
+play.addEventListener("click",preload,{once:true});
+stop();show(6);
+</script></body></html>
