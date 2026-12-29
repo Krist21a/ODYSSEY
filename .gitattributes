@@ -14,3 +14,6 @@ ASTERIA/assets/** -text
 training/g1_env.py -text
 training/rollout_worker.py -text
 training/ppo.py -text
+*.npy binary
+training/p16/**/*.py -text
+training/p16/run/** -text

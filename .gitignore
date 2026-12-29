@@ -17,3 +17,5 @@ Thumbs.db
 .DS_Store
 /training/runs/*
 !/training/runs/trial/
+/training/p16/run/draft.png
+/training/p16/run/stage.png

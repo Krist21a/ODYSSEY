@@ -1,0 +1,20 @@
+{
+  "task": "turn",
+  "mod": "move",
+  "pop": 14,
+  "batch": 3,
+  "valid": 8,
+  "interval": 4,
+  "sigma": 0.56,
+  "seed": 623705,
+  "mask": "",
+  "base": "",
+  "id": "turn",
+  "hashes": {
+    "fit.py": "3280c953cacfef4bf8751eff41bb4cddb6f3dab43ceb7925ac5a632a91abcaa1",
+    "engine.py": "47daa9503c18ac2bab103fc2a6844e1242a4d54dd14c8958851ad2e8121d34dc",
+    "move.py": "791558893d26e10f376840ce3db03e3b5cc6805031f5410bc240cb2250498450",
+    "g1_env.py": "c8261c97f7d0db1463942b00c8f77b9464c37544b0e350a47add0394e1c1f149",
+    "g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489"
+  }
+}

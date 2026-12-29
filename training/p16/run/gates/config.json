@@ -1,0 +1,20 @@
+{
+  "task": "gates",
+  "mod": "selector",
+  "pop": 16,
+  "batch": 5,
+  "valid": 16,
+  "interval": 4,
+  "sigma": 0.74,
+  "seed": 623724,
+  "mask": "",
+  "base": "",
+  "id": "gates",
+  "hashes": {
+    "fit.py": "3280c953cacfef4bf8751eff41bb4cddb6f3dab43ceb7925ac5a632a91abcaa1",
+    "engine.py": "47daa9503c18ac2bab103fc2a6844e1242a4d54dd14c8958851ad2e8121d34dc",
+    "selector.py": "e6b3f1fb99f1e6715d832472894700beadc93ee50dd0f6e477034aecac2d890c",
+    "g1_env.py": "c8261c97f7d0db1463942b00c8f77b9464c37544b0e350a47add0394e1c1f149",
+    "g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489"
+  }
+}
