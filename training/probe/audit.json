@@ -1,0 +1,199 @@
+{
+  "independent_test_flip_seed": 917203,
+  "label_only_negative": {
+    "wrist": {
+      "balanced_accuracy": 0.515625,
+      "p_above_chance": 0.390869140625,
+      "mean_abs_margin": 0.42519569396972656
+    },
+    "kinematics": {
+      "balanced_accuracy": 0.5,
+      "p_above_chance": 1.0,
+      "mean_abs_margin": 0.0009905382758006454
+    },
+    "scrambled_audit": {
+      "balanced_accuracy": 0.51953125,
+      "p_above_chance": 0.323974609375,
+      "mean_abs_margin": 0.006790300831198692
+    }
+  },
+  "baseline_duplicate_sensor_negative": {
+    "wrist": {
+      "balanced_accuracy": 0.5,
+      "p_above_chance": 1.0,
+      "brier": 0.43765827047015377,
+      "binary_posterior_mae_kg": 1.5
+    },
+    "kinematics": {
+      "balanced_accuracy": 0.5,
+      "p_above_chance": 1.0,
+      "brier": 0.25000099673512366,
+      "binary_posterior_mae_kg": 1.5
+    },
+    "scrambled_audit": {
+      "balanced_accuracy": 0.5,
+      "p_above_chance": 1.0,
+      "brier": 0.25007154660901987,
+      "binary_posterior_mae_kg": 1.5
+    }
+  },
+  "refits": [
+    {
+      "seed": 1903,
+      "complement": false,
+      "fit_label_agreement": 0.52734375,
+      "true_label_BA": 0.79296875,
+      "true_label_brier": 0.24385309526983695,
+      "independent_target_BA": 0.51953125,
+      "mean_abs_margin": 0.006790300831198692
+    },
+    {
+      "seed": 1903,
+      "complement": true,
+      "fit_label_agreement": 0.47265625,
+      "true_label_BA": 0.234375,
+      "true_label_brier": 0.25600389821580727,
+      "independent_target_BA": 0.5,
+      "mean_abs_margin": 0.008227537386119366
+    },
+    {
+      "seed": 1904,
+      "complement": false,
+      "fit_label_agreement": 0.4921875,
+      "true_label_BA": 0.5,
+      "true_label_brier": 0.2509367403567617,
+      "independent_target_BA": 0.5,
+      "mean_abs_margin": 0.0059506772086024284
+    },
+    {
+      "seed": 1904,
+      "complement": true,
+      "fit_label_agreement": 0.5078125,
+      "true_label_BA": 0.546875,
+      "true_label_brier": 0.248808057835137,
+      "independent_target_BA": 0.5234375,
+      "mean_abs_margin": 0.006964242551475763
+    },
+    {
+      "seed": 1905,
+      "complement": false,
+      "fit_label_agreement": 0.48828125,
+      "true_label_BA": 0.3203125,
+      "true_label_brier": 0.2524568093394175,
+      "independent_target_BA": 0.484375,
+      "mean_abs_margin": 0.004628466442227364
+    },
+    {
+      "seed": 1905,
+      "complement": true,
+      "fit_label_agreement": 0.51171875,
+      "true_label_BA": 0.75390625,
+      "true_label_brier": 0.24843024487708595,
+      "independent_target_BA": 0.49609375,
+      "mean_abs_margin": 0.0032414577435702085
+    },
+    {
+      "seed": 1906,
+      "complement": false,
+      "fit_label_agreement": 0.51171875,
+      "true_label_BA": 0.625,
+      "true_label_brier": 0.2482591293250448,
+      "independent_target_BA": 0.4921875,
+      "mean_abs_margin": 0.005736037157475948
+    },
+    {
+      "seed": 1906,
+      "complement": true,
+      "fit_label_agreement": 0.48828125,
+      "true_label_BA": 0.34765625,
+      "true_label_brier": 0.25463127498132787,
+      "independent_target_BA": 0.50390625,
+      "mean_abs_margin": 0.011091017164289951
+    },
+    {
+      "seed": 1907,
+      "complement": false,
+      "fit_label_agreement": 0.5078125,
+      "true_label_BA": 0.5,
+      "true_label_brier": 0.24970548636105985,
+      "independent_target_BA": 0.4765625,
+      "mean_abs_margin": 0.008268909528851509
+    },
+    {
+      "seed": 1907,
+      "complement": true,
+      "fit_label_agreement": 0.4921875,
+      "true_label_BA": 0.46484375,
+      "true_label_brier": 0.25102295330510715,
+      "independent_target_BA": 0.51171875,
+      "mean_abs_margin": 0.006353792268782854
+    },
+    {
+      "seed": 1908,
+      "complement": false,
+      "fit_label_agreement": 0.4765625,
+      "true_label_BA": 0.14453125,
+      "true_label_brier": 0.2520918731859537,
+      "independent_target_BA": 0.50390625,
+      "mean_abs_margin": 0.002187012229114771
+    },
+    {
+      "seed": 1908,
+      "complement": true,
+      "fit_label_agreement": 0.5234375,
+      "true_label_BA": 0.75,
+      "true_label_brier": 0.24478038523598308,
+      "independent_target_BA": 0.5234375,
+      "mean_abs_margin": 0.008197066374123096
+    },
+    {
+      "seed": 1909,
+      "complement": false,
+      "fit_label_agreement": 0.4453125,
+      "true_label_BA": 0.07421875,
+      "true_label_brier": 0.2970398145763473,
+      "independent_target_BA": 0.49609375,
+      "mean_abs_margin": 0.046395447105169296
+    },
+    {
+      "seed": 1909,
+      "complement": true,
+      "fit_label_agreement": 0.5546875,
+      "true_label_BA": 0.97265625,
+      "true_label_brier": 0.2246604372266774,
+      "independent_target_BA": 0.51953125,
+      "mean_abs_margin": 0.026647940278053284
+    },
+    {
+      "seed": 1910,
+      "complement": false,
+      "fit_label_agreement": 0.48828125,
+      "true_label_BA": 0.3671875,
+      "true_label_brier": 0.2512665108269212,
+      "independent_target_BA": 0.484375,
+      "mean_abs_margin": 0.0022442983463406563
+    },
+    {
+      "seed": 1910,
+      "complement": true,
+      "fit_label_agreement": 0.51171875,
+      "true_label_BA": 0.6171875,
+      "true_label_brier": 0.24777268852034579,
+      "independent_target_BA": 0.5078125,
+      "mean_abs_margin": 0.005937131121754646
+    }
+  ],
+  "summary": {
+    "conditions": 16,
+    "seeds": 8,
+    "updates_per_fit": 64,
+    "true_BA_range": [
+      0.07421875,
+      0.97265625
+    ],
+    "mean_true_BA": 0.500732421875,
+    "mean_independent_target_BA": 0.502685546875,
+    "correlation_train_agreement_true_BA": 0.9606357480088336,
+    "mean_abs_probability_margin": 0.009928833358571865
+  }
+}

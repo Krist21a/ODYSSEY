@@ -1,0 +1,509 @@
+{
+  "groups": [
+    {
+      "gravity": 9.81,
+      "push": false,
+      "policy": "fixed",
+      "n": 4,
+      "survived": 4,
+      "falls": 0,
+      "survival_rate": 1,
+      "fall_reasons": {},
+      "recovery_counts": {
+        "unperturbed": 4
+      },
+      "recovered": 0,
+      "recovery_median_s": null,
+      "mean_slip_mm": 1.11654375,
+      "mean_slip_mm_s": 0.2791359375,
+      "mean_peak_tilt_deg": 0.365075
+    },
+    {
+      "gravity": 9.81,
+      "push": false,
+      "policy": "initial",
+      "n": 4,
+      "survived": 4,
+      "falls": 0,
+      "survival_rate": 1,
+      "fall_reasons": {},
+      "recovery_counts": {
+        "unperturbed": 4
+      },
+      "recovered": 0,
+      "recovery_median_s": null,
+      "mean_slip_mm": 1.10918125,
+      "mean_slip_mm_s": 0.2772953125,
+      "mean_peak_tilt_deg": 0.379325
+    },
+    {
+      "gravity": 9.81,
+      "push": false,
+      "policy": "trained",
+      "n": 4,
+      "survived": 4,
+      "falls": 0,
+      "survival_rate": 1,
+      "fall_reasons": {},
+      "recovery_counts": {
+        "unperturbed": 4
+      },
+      "recovered": 0,
+      "recovery_median_s": null,
+      "mean_slip_mm": 1.15761325,
+      "mean_slip_mm_s": 0.2894033125,
+      "mean_peak_tilt_deg": 0.379325
+    },
+    {
+      "gravity": 9.81,
+      "push": true,
+      "policy": "fixed",
+      "n": 24,
+      "survived": 8,
+      "falls": 16,
+      "survival_rate": 0.3333333333333333,
+      "fall_reasons": {
+        "倾角": 12,
+        "骨盆高度、倾角": 4
+      },
+      "recovery_counts": {
+        "fall": 16,
+        "recovered": 8
+      },
+      "recovered": 8,
+      "recovery_median_s": 0.2,
+      "mean_slip_mm": 10.389877666666667,
+      "mean_slip_mm_s": 3.5279720430107524,
+      "mean_peak_tilt_deg": 31.565341666666665
+    },
+    {
+      "gravity": 9.81,
+      "push": true,
+      "policy": "initial",
+      "n": 24,
+      "survived": 9,
+      "falls": 15,
+      "survival_rate": 0.375,
+      "fall_reasons": {
+        "骨盆高度、倾角": 5,
+        "倾角": 10
+      },
+      "recovery_counts": {
+        "fall": 15,
+        "right_censored": 1,
+        "recovered": 8
+      },
+      "recovered": 8,
+      "recovery_median_s": 0.2,
+      "mean_slip_mm": 10.301786083333333,
+      "mean_slip_mm_s": 3.494104946297343,
+      "mean_peak_tilt_deg": 30.157516666666666
+    },
+    {
+      "gravity": 9.81,
+      "push": true,
+      "policy": "trained",
+      "n": 24,
+      "survived": 8,
+      "falls": 16,
+      "survival_rate": 0.3333333333333333,
+      "fall_reasons": {
+        "倾角": 11,
+        "骨盆高度、倾角": 5
+      },
+      "recovery_counts": {
+        "fall": 16,
+        "recovered": 8
+      },
+      "recovered": 8,
+      "recovery_median_s": 0.2,
+      "mean_slip_mm": 10.026848958333334,
+      "mean_slip_mm_s": 3.4018147441334468,
+      "mean_peak_tilt_deg": 31.231925
+    },
+    {
+      "gravity": 4.0,
+      "push": false,
+      "policy": "fixed",
+      "n": 4,
+      "survived": 4,
+      "falls": 0,
+      "survival_rate": 1,
+      "fall_reasons": {},
+      "recovery_counts": {
+        "unperturbed": 4
+      },
+      "recovered": 0,
+      "recovery_median_s": null,
+      "mean_slip_mm": 1.2960075,
+      "mean_slip_mm_s": 0.324001875,
+      "mean_peak_tilt_deg": 0.362975
+    },
+    {
+      "gravity": 4.0,
+      "push": false,
+      "policy": "initial",
+      "n": 4,
+      "survived": 4,
+      "falls": 0,
+      "survival_rate": 1,
+      "fall_reasons": {},
+      "recovery_counts": {
+        "unperturbed": 4
+      },
+      "recovered": 0,
+      "recovery_median_s": null,
+      "mean_slip_mm": 1.1609845,
+      "mean_slip_mm_s": 0.290246125,
+      "mean_peak_tilt_deg": 0.367825
+    },
+    {
+      "gravity": 4.0,
+      "push": false,
+      "policy": "trained",
+      "n": 4,
+      "survived": 4,
+      "falls": 0,
+      "survival_rate": 1,
+      "fall_reasons": {},
+      "recovery_counts": {
+        "unperturbed": 4
+      },
+      "recovered": 0,
+      "recovery_median_s": null,
+      "mean_slip_mm": 1.2515687500000001,
+      "mean_slip_mm_s": 0.31289218750000003,
+      "mean_peak_tilt_deg": 0.3771
+    },
+    {
+      "gravity": 4.0,
+      "push": true,
+      "policy": "fixed",
+      "n": 24,
+      "survived": 4,
+      "falls": 20,
+      "survival_rate": 0.16666666666666666,
+      "fall_reasons": {
+        "倾角": 20
+      },
+      "recovery_counts": {
+        "fall": 20,
+        "recovered": 4
+      },
+      "recovered": 4,
+      "recovery_median_s": 0.51,
+      "mean_slip_mm": 8.591181416666666,
+      "mean_slip_mm_s": 3.021517497069168,
+      "mean_peak_tilt_deg": 38.491125
+    },
+    {
+      "gravity": 4.0,
+      "push": true,
+      "policy": "initial",
+      "n": 24,
+      "survived": 4,
+      "falls": 20,
+      "survival_rate": 0.16666666666666666,
+      "fall_reasons": {
+        "倾角": 20
+      },
+      "recovery_counts": {
+        "fall": 20,
+        "recovered": 4
+      },
+      "recovered": 4,
+      "recovery_median_s": 0.52,
+      "mean_slip_mm": 8.543878833333332,
+      "mean_slip_mm_s": 3.0022414641288435,
+      "mean_peak_tilt_deg": 38.5200625
+    },
+    {
+      "gravity": 4.0,
+      "push": true,
+      "policy": "trained",
+      "n": 24,
+      "survived": 6,
+      "falls": 18,
+      "survival_rate": 0.25,
+      "fall_reasons": {
+        "倾角": 17,
+        "骨盆高度、倾角": 1
+      },
+      "recovery_counts": {
+        "fall": 18,
+        "right_censored": 2,
+        "recovered": 4
+      },
+      "recovered": 4,
+      "recovery_median_s": 0.51,
+      "mean_slip_mm": 8.378829333333334,
+      "mean_slip_mm_s": 2.930514485572719,
+      "mean_peak_tilt_deg": 37.93010833333334
+    }
+  ],
+  "paired": [
+    {
+      "gravity": 9.81,
+      "push": false,
+      "baseline": "fixed",
+      "n": 4,
+      "trained_only": 0,
+      "baseline_only": 0,
+      "ties": 4,
+      "survival_delta_pp": 0
+    },
+    {
+      "gravity": 9.81,
+      "push": false,
+      "baseline": "initial",
+      "n": 4,
+      "trained_only": 0,
+      "baseline_only": 0,
+      "ties": 4,
+      "survival_delta_pp": 0
+    },
+    {
+      "gravity": 9.81,
+      "push": true,
+      "baseline": "fixed",
+      "n": 24,
+      "trained_only": 0,
+      "baseline_only": 0,
+      "ties": 24,
+      "survival_delta_pp": 0
+    },
+    {
+      "gravity": 9.81,
+      "push": true,
+      "baseline": "initial",
+      "n": 24,
+      "trained_only": 0,
+      "baseline_only": 1,
+      "ties": 23,
+      "survival_delta_pp": -4.166666666666666
+    },
+    {
+      "gravity": 4.0,
+      "push": false,
+      "baseline": "fixed",
+      "n": 4,
+      "trained_only": 0,
+      "baseline_only": 0,
+      "ties": 4,
+      "survival_delta_pp": 0
+    },
+    {
+      "gravity": 4.0,
+      "push": false,
+      "baseline": "initial",
+      "n": 4,
+      "trained_only": 0,
+      "baseline_only": 0,
+      "ties": 4,
+      "survival_delta_pp": 0
+    },
+    {
+      "gravity": 4.0,
+      "push": true,
+      "baseline": "fixed",
+      "n": 24,
+      "trained_only": 2,
+      "baseline_only": 0,
+      "ties": 22,
+      "survival_delta_pp": 8.333333333333332
+    },
+    {
+      "gravity": 4.0,
+      "push": true,
+      "baseline": "initial",
+      "n": 24,
+      "trained_only": 2,
+      "baseline_only": 0,
+      "ties": 22,
+      "survival_delta_pp": 8.333333333333332
+    }
+  ],
+  "first_failures": [
+    {
+      "policy": "fixed",
+      "gravity": 9.81,
+      "push": true,
+      "seed": 900000,
+      "survived": 0,
+      "terminated": true,
+      "truncated": false,
+      "reason": "fall",
+      "duration_s": 2.38,
+      "steps": 119,
+      "recovery_status": "fall",
+      "recovery_s": null,
+      "slip_mm": 6.381568,
+      "peak_tilt_deg": 46.2098,
+      "push_frames": 5,
+      "impulse_ns": 5.044625786926416,
+      "angle_rad": -2.803379828971088,
+      "scheduled_start": 38,
+      "scheduled_steps": 5,
+      "initial_sha256": "3f7f9f4a1bfed13fa425eb20e45af9d0ae5b1f20ee5c8c8c4655df64d6bf16d6",
+      "trace": "traces/g9.81_900000_fixed.npz",
+      "end_height_m": 0.584308,
+      "trigger": "倾角"
+    },
+    {
+      "policy": "initial",
+      "gravity": 9.81,
+      "push": true,
+      "seed": 900000,
+      "survived": 0,
+      "terminated": true,
+      "truncated": false,
+      "reason": "fall",
+      "duration_s": 2.4,
+      "steps": 120,
+      "recovery_status": "fall",
+      "recovery_s": null,
+      "slip_mm": 6.10619,
+      "peak_tilt_deg": 47.33,
+      "push_frames": 5,
+      "impulse_ns": 5.044625786926416,
+      "angle_rad": -2.803379828971088,
+      "scheduled_start": 38,
+      "scheduled_steps": 5,
+      "initial_sha256": "3f7f9f4a1bfed13fa425eb20e45af9d0ae5b1f20ee5c8c8c4655df64d6bf16d6",
+      "trace": "traces/g9.81_900000_initial.npz",
+      "end_height_m": 0.57353,
+      "trigger": "骨盆高度、倾角"
+    },
+    {
+      "policy": "trained",
+      "gravity": 9.81,
+      "push": true,
+      "seed": 900000,
+      "survived": 0,
+      "terminated": true,
+      "truncated": false,
+      "reason": "fall",
+      "duration_s": 2.46,
+      "steps": 123,
+      "recovery_status": "fall",
+      "recovery_s": null,
+      "slip_mm": 6.313563,
+      "peak_tilt_deg": 45.3649,
+      "push_frames": 5,
+      "impulse_ns": 5.044625786926416,
+      "angle_rad": -2.803379828971088,
+      "scheduled_start": 38,
+      "scheduled_steps": 5,
+      "initial_sha256": "3f7f9f4a1bfed13fa425eb20e45af9d0ae5b1f20ee5c8c8c4655df64d6bf16d6",
+      "trace": "traces/g9.81_900000_trained.npz",
+      "end_height_m": 0.588566,
+      "trigger": "倾角"
+    },
+    {
+      "policy": "fixed",
+      "gravity": 4.0,
+      "push": true,
+      "seed": 900000,
+      "survived": 0,
+      "terminated": true,
+      "truncated": false,
+      "reason": "fall",
+      "duration_s": 2.42,
+      "steps": 121,
+      "recovery_status": "fall",
+      "recovery_s": null,
+      "slip_mm": 3.797376,
+      "peak_tilt_deg": 44.983,
+      "push_frames": 5,
+      "impulse_ns": 5.044625786926416,
+      "angle_rad": -2.803379828971088,
+      "scheduled_start": 38,
+      "scheduled_steps": 5,
+      "initial_sha256": "a63dc4dc739ad76e15e20e379fdf06bf65e426fdba52ba2b3e9ed6e81dc8cc54",
+      "trace": "traces/g4_900000_fixed.npz",
+      "end_height_m": 0.596416,
+      "trigger": "倾角"
+    },
+    {
+      "policy": "initial",
+      "gravity": 4.0,
+      "push": true,
+      "seed": 900000,
+      "survived": 0,
+      "terminated": true,
+      "truncated": false,
+      "reason": "fall",
+      "duration_s": 2.44,
+      "steps": 122,
+      "recovery_status": "fall",
+      "recovery_s": null,
+      "slip_mm": 4.262016,
+      "peak_tilt_deg": 46.3033,
+      "push_frames": 5,
+      "impulse_ns": 5.044625786926416,
+      "angle_rad": -2.803379828971088,
+      "scheduled_start": 38,
+      "scheduled_steps": 5,
+      "initial_sha256": "a63dc4dc739ad76e15e20e379fdf06bf65e426fdba52ba2b3e9ed6e81dc8cc54",
+      "trace": "traces/g4_900000_initial.npz",
+      "end_height_m": 0.584143,
+      "trigger": "倾角"
+    },
+    {
+      "policy": "trained",
+      "gravity": 4.0,
+      "push": true,
+      "seed": 900000,
+      "survived": 0,
+      "terminated": true,
+      "truncated": false,
+      "reason": "fall",
+      "duration_s": 2.46,
+      "steps": 123,
+      "recovery_status": "fall",
+      "recovery_s": null,
+      "slip_mm": 4.081539,
+      "peak_tilt_deg": 45.3467,
+      "push_frames": 5,
+      "impulse_ns": 5.044625786926416,
+      "angle_rad": -2.803379828971088,
+      "scheduled_start": 38,
+      "scheduled_steps": 5,
+      "initial_sha256": "a63dc4dc739ad76e15e20e379fdf06bf65e426fdba52ba2b3e9ed6e81dc8cc54",
+      "trace": "traces/g4_900000_trained.npz",
+      "end_height_m": 0.589638,
+      "trigger": "倾角"
+    }
+  ],
+  "n_push": 24,
+  "n_quiet": 4,
+  "seed_start": 900000,
+  "seed_end": 900027,
+  "horizon": 200,
+  "dt_s": 0.02,
+  "sim_dt_s": 0.002,
+  "recovery_rule": {
+    "tilt_deg": 5.0,
+    "rotation_rad_s": 0.5,
+    "continuous_s": 0.2,
+    "contact": "both"
+  },
+  "mujoco": "3.3.7",
+  "provenance": {
+    "sha256": {
+      "initial.pt": "f9b166527c653e1ec3c3181637251f038d608a02a9beee9fba9209802d6b0054",
+      "latest.pt": "e9e69895abf53f72e238ea8ef27720b140f32384fcb56d0f1d1a2f9314943e6e",
+      "g1_env.py": "c8261c97f7d0db1463942b00c8f77b9464c37544b0e350a47add0394e1c1f149",
+      "ppo.py": "c39c7b783364c370c5f13efb34732bfa80d7a63add932c7777b7699886cbf3d6",
+      "g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489",
+      "evaluate.py": "242ca538c6b90a36b04e3c8a670eff311d2694a9ff5bc3f83b8b356ac881d8d0",
+      "replay.py": "6e08cb94deae7938d054a1dc1db65bb2419c05a1a8fdcb93d875a70cdf7ec0a2",
+      "initial.npz": "fedfd1361bd8618bb5167a519faca963079635327efa9362107ccccf30a63052",
+      "latest.npz": "52a489c25ab6f6ae9ab3a9278b186e262f3b21b544e5129bbb53a8510e5e9a3c"
+    },
+    "numpy": "2.2.6"
+  },
+  "paired_initial_states_verified": true,
+  "episodes": 168,
+  "evaluation_steps": 25667
+}

@@ -1,0 +1,186 @@
+{
+  "episodes": 168,
+  "steps": 25667,
+  "max_absolute_error": {
+    "qpos": 0.0,
+    "qvel": 0.0,
+    "ctrl": 0.0,
+    "action": 0.0
+  },
+  "status_changes": [
+    {
+      "gravity": 9.81,
+      "seed": 900004,
+      "fixed": [
+        0,
+        "fall",
+        ""
+      ],
+      "initial": [
+        1,
+        "right_censored",
+        ""
+      ],
+      "trained": [
+        0,
+        "fall",
+        ""
+      ]
+    },
+    {
+      "gravity": 4.0,
+      "seed": 900008,
+      "fixed": [
+        0,
+        "fall",
+        ""
+      ],
+      "initial": [
+        0,
+        "fall",
+        ""
+      ],
+      "trained": [
+        1,
+        "right_censored",
+        ""
+      ]
+    },
+    {
+      "gravity": 4.0,
+      "seed": 900016,
+      "fixed": [
+        0,
+        "fall",
+        ""
+      ],
+      "initial": [
+        0,
+        "fall",
+        ""
+      ],
+      "trained": [
+        1,
+        "recovered",
+        "0.76"
+      ]
+    },
+    {
+      "gravity": 4.0,
+      "seed": 900020,
+      "fixed": [
+        1,
+        "recovered",
+        "1.38"
+      ],
+      "initial": [
+        1,
+        "recovered",
+        "1.36"
+      ],
+      "trained": [
+        1,
+        "right_censored",
+        ""
+      ]
+    }
+  ],
+  "directional_survival_n_over_total": {
+    "9.81/fixed/-X": [
+      0,
+      7
+    ],
+    "9.81/initial/-X": [
+      0,
+      7
+    ],
+    "9.81/trained/-X": [
+      0,
+      7
+    ],
+    "9.81/fixed/-Y": [
+      4,
+      8
+    ],
+    "9.81/initial/-Y": [
+      4,
+      8
+    ],
+    "9.81/trained/-Y": [
+      4,
+      8
+    ],
+    "9.81/fixed/+Y": [
+      3,
+      7
+    ],
+    "9.81/initial/+Y": [
+      3,
+      7
+    ],
+    "9.81/trained/+Y": [
+      3,
+      7
+    ],
+    "9.81/fixed/+X": [
+      1,
+      2
+    ],
+    "9.81/initial/+X": [
+      2,
+      2
+    ],
+    "9.81/trained/+X": [
+      1,
+      2
+    ],
+    "4.0/fixed/-X": [
+      0,
+      7
+    ],
+    "4.0/initial/-X": [
+      0,
+      7
+    ],
+    "4.0/trained/-X": [
+      0,
+      7
+    ],
+    "4.0/fixed/-Y": [
+      2,
+      8
+    ],
+    "4.0/initial/-Y": [
+      2,
+      8
+    ],
+    "4.0/trained/-Y": [
+      3,
+      8
+    ],
+    "4.0/fixed/+Y": [
+      2,
+      7
+    ],
+    "4.0/initial/+Y": [
+      2,
+      7
+    ],
+    "4.0/trained/+Y": [
+      3,
+      7
+    ],
+    "4.0/fixed/+X": [
+      0,
+      2
+    ],
+    "4.0/initial/+X": [
+      0,
+      2
+    ],
+    "4.0/trained/+X": [
+      0,
+      2
+    ]
+  }
+}

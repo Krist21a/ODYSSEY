@@ -1,4 +1,22 @@
-# ODYSSEY　｜　P0＋P1
+# ODYSSEY ｜ ASTERIA 与 Unitree G1
+
+本仓库记录人形机器人在大型遗迹中的运动控制与主动物理认知研究。当前基线为本机 MuJoCo 仿真，未接入实机。
+
+| 入口 | 内容 |
+|---|---|
+| [ASTERIA](ASTERIA/README.md) | 倒悬之城、交互地图、Blender 场景 |
+| [研究路线](training/PLAN.md) | 实验假设、对照、阶段目标与判据 |
+| [P1.5 复现](training/README.md) | 环境配置、站立训练、断点续训、回放 |
+| [评测报告](training/runs/trial/eval/report.md) | 168 个回合，常重力下训练策略和固定站姿均恢复 8/24 次 |
+| [P2a 台架](training/probe/README.md) | 一维载荷试探、GRU 与负对照 |
+
+克隆后在本机浏览器打开 `training/runs/trial/eval/replay.html` 查看三策略同步回放。Python 环境需单独配置。
+
+### 版本管理
+
+`main` 保存已验证的阶段成果，`v0.1.5` 固定首轮训练基线。后续开发建议按任务使用短期分支，例如 `feat/p16-recovery`。新实验使用独立运行目录，默认忽略临时结果。提交里程碑时保留脚本、配置、种子、评测、精选检查点和回放，并用带说明的标签标记。保留原始基线以便配对比较。
+
+## 早期原型 ｜ P0＋P1
 
 **先看效果**　双击 [index.html](index.html)，用本机 Edge 或 Chrome 打开。项目不需要联网，原文论文链接除外。压缩包请完整解压后打开。浏览器如果只显示文本，可以直接打开 [10 秒静音短片](media/ODY01.mp4)、[4K 全身镜头](media/Cargo03.png)、[4K 近景](media/FirstLight.png) 和 [P0 研究计划](p0/plan.html)。
 

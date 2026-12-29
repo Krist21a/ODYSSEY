@@ -1,0 +1,1 @@
+{"start": 23, "steps": 47104, "optimizer_steps": 728, "obs_exact": true, "cmd": ["ppo.py", "--run", "runs/trial", "--resume", "--updates", "1"]}

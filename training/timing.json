@@ -1,0 +1,19 @@
+{
+  "packages": {
+    "numpy": "2.2.6",
+    "torch": null,
+    "mujoco": "3.3.7",
+    "gymnasium": null
+  },
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "system": "Windows-11-10.0.26300-SP0",
+  "logical_cpu": 20,
+  "ctrl_dt": 0.02,
+  "synchronous_floor_steps_per_second": {
+    "1": 1393.4185744144888,
+    "2": 1376.7509595348927,
+    "4": 2226.867715720778,
+    "8": 3963.587839779392,
+    "12": 4671.799590197322
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "device": "cpu",
+  "threads": 1,
+  "torch": "2.8.0+cu126",
+  "n_pairs": {
+    "train": 256,
+    "dev": 64,
+    "test": 128
+  },
+  "seeds": {
+    "train": 4712087,
+    "dev": 5732087,
+    "test": 6812087,
+    "permutations": 7312087
+  },
+  "epochs": 8,
+  "hidden": 12,
+  "initialization_seeds": [
+    1703
+  ],
+  "lr": 0.009,
+  "batch": 64,
+  "training_sigma_N": 0.25,
+  "training_lag_ms": 20,
+  "models": {
+    "wrist": {
+      "seed": 1703,
+      "trained_case": "pulse_04",
+      "shuffled_labels": false,
+      "inputs": [
+        "position_m",
+        "velocity_m_s",
+        "synthetic_wrist_N"
+      ],
+      "derived_channel": "backward difference of guide velocity",
+      "n_parameters": 661,
+      "state_file": "wrist.pt",
+      "updates": 64,
+      "parameter_l2_change": 7.5981035232543945,
+      "mean_train_loss": [
+        0.6926091089844704,
+        0.6704558804631233,
+        0.6095590069890022,
+        0.4156697541475296,
+        0.16970295924693346,
+        0.4290673565119505,
+        0.4635354485362768,
+        0.3572441637516022
+      ],
+      "validation": {
+        "balanced_accuracy": 0.9609375,
+        "p_above_chance": 0.000244140625,
+        "brier": 0.04351894554108797,
+        "binary_posterior_mae_kg": 0.3473845962435007
+      },
+      "test": [
+        {
+          "case": "static",
+          "balanced_accuracy": 0.53515625,
+          "p_above_chance": 0.0712890625,
+          "brier": 0.4228797660498786,
+          "binary_posterior_mae_kg": 1.4022075897082686
+        },
+        {
+          "case": "pulse_02",
+          "balanced_accuracy": 0.5625,
+          "p_above_chance": 0.005859375,
+          "brier": 0.379760922715914,
+          "binary_posterior_mae_kg": 1.309560145251453
+        },
+        {
+          "case": "pulse_04",
+          "balanced_accuracy": 0.9609375,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.0423514553045103,
+          "binary_posterior_mae_kg": 0.33040125761181116
+        },
+        {
+          "case": "compensated",
+          "balanced_accuracy": 0.53515625,
+          "p_above_chance": 0.0712890625,
+          "brier": 0.42462157489426094,
+          "binary_posterior_mae_kg": 1.4041294986382127
+        },
+        {
+          "case": "partial_50",
+          "balanced_accuracy": 0.5390625,
+          "p_above_chance": 0.05078125,
+          "brier": 0.41031458408294164,
+          "binary_posterior_mae_kg": 1.3761271378025413
+        }
+      ],
+      "test_sweep": [
+        {
+          "sigma_N": 0.0,
+          "lag_ms": 0,
+          "balanced_accuracy": 1.0,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.005417887041519529,
+          "binary_posterior_mae_kg": 0.20138838235288858
+        },
+        {
+          "sigma_N": 0.0,
+          "lag_ms": 20,
+          "balanced_accuracy": 1.0,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.007795001691050731,
+          "binary_posterior_mae_kg": 0.23521686904132366
+        },
+        {
+          "sigma_N": 0.0,
+          "lag_ms": 60,
+          "balanced_accuracy": 1.0,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.018917730012124406,
+          "binary_posterior_mae_kg": 0.34410486463457346
+        },
+        {
+          "sigma_N": 0.25,
+          "lag_ms": 0,
+          "balanced_accuracy": 0.9609375,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.04042702613492068,
+          "binary_posterior_mae_kg": 0.3028737949207425
+        },
+        {
+          "sigma_N": 0.25,
+          "lag_ms": 20,
+          "balanced_accuracy": 0.9609375,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.0423514553045103,
+          "binary_posterior_mae_kg": 0.33040125761181116
+        },
+        {
+          "sigma_N": 0.25,
+          "lag_ms": 60,
+          "balanced_accuracy": 0.9609375,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.05130300692422226,
+          "binary_posterior_mae_kg": 0.41947583109140396
+        },
+        {
+          "sigma_N": 0.75,
+          "lag_ms": 0,
+          "balanced_accuracy": 0.71875,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.25623999388143326,
+          "binary_posterior_mae_kg": 0.9785128040239215
+        },
+        {
+          "sigma_N": 0.75,
+          "lag_ms": 20,
+          "balanced_accuracy": 0.70703125,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.2659344597338068,
+          "binary_posterior_mae_kg": 1.0252545895054936
+        },
+        {
+          "sigma_N": 0.75,
+          "lag_ms": 60,
+          "balanced_accuracy": 0.71484375,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.2640684045575733,
+          "binary_posterior_mae_kg": 1.0533787542954087
+        },
+        {
+          "sigma_N": 1.5,
+          "lag_ms": 0,
+          "balanced_accuracy": 0.53125,
+          "p_above_chance": 0.037841796875,
+          "brier": 0.4183968638454305,
+          "binary_posterior_mae_kg": 1.4498845748603344
+        },
+        {
+          "sigma_N": 1.5,
+          "lag_ms": 20,
+          "balanced_accuracy": 0.53125,
+          "p_above_chance": 0.048095703125,
+          "brier": 0.41573628942247576,
+          "binary_posterior_mae_kg": 1.446725396439433
+        },
+        {
+          "sigma_N": 1.5,
+          "lag_ms": 60,
+          "balanced_accuracy": 0.53515625,
+          "p_above_chance": 0.048095703125,
+          "brier": 0.4077450219158425,
+          "binary_posterior_mae_kg": 1.4353155605494976
+        }
+      ],
+      "reload_identical": true
+    },
+    "kinematics": {
+      "seed": 1703,
+      "trained_case": "pulse_04",
+      "shuffled_labels": false,
+      "inputs": [
+        "position_m",
+        "velocity_m_s"
+      ],
+      "derived_channel": "backward difference of guide velocity",
+      "n_parameters": 625,
+      "state_file": "kinematics.pt",
+      "updates": 64,
+      "parameter_l2_change": 1.15404212474823,
+      "mean_train_loss": [
+        0.6972329989075661,
+        0.6936693340539932,
+        0.6951942294836044,
+        0.6932536885142326,
+        0.6936096176505089,
+        0.6943113505840302,
+        0.6932741850614548,
+        0.6933517083525658
+      ],
+      "validation": {
+        "balanced_accuracy": 0.5,
+        "p_above_chance": 1.0,
+        "brier": 0.2500011327320697,
+        "binary_posterior_mae_kg": 1.500000474974513
+      },
+      "test": [
+        {
+          "case": "static",
+          "balanced_accuracy": 0.5,
+          "p_above_chance": 1.0,
+          "brier": 0.24999992067953808,
+          "binary_posterior_mae_kg": 1.4999993769451976
+        },
+        {
+          "case": "pulse_02",
+          "balanced_accuracy": 0.5,
+          "p_above_chance": 1.0,
+          "brier": 0.25000005830546373,
+          "binary_posterior_mae_kg": 1.4999993024393916
+        },
+        {
+          "case": "pulse_04",
+          "balanced_accuracy": 0.5,
+          "p_above_chance": 1.0,
+          "brier": 0.25000078873814474,
+          "binary_posterior_mae_kg": 1.4999993676319718
+        },
+        {
+          "case": "compensated",
+          "balanced_accuracy": 0.5,
+          "p_above_chance": 1.0,
+          "brier": 0.25000078873814474,
+          "binary_posterior_mae_kg": 1.4999993676319718
+        },
+        {
+          "case": "partial_50",
+          "balanced_accuracy": 0.5,
+          "p_above_chance": 1.0,
+          "brier": 0.25000078873814474,
+          "binary_posterior_mae_kg": 1.4999993676319718
+        }
+      ],
+      "test_sweep": [],
+      "reload_identical": true
+    },
+    "static_audit": {
+      "seed": 1703,
+      "trained_case": "static",
+      "shuffled_labels": false,
+      "inputs": [
+        "position_m",
+        "velocity_m_s",
+        "synthetic_wrist_N"
+      ],
+      "derived_channel": "backward difference of guide velocity",
+      "n_parameters": 661,
+      "state_file": "static_audit.pt",
+      "updates": 64,
+      "parameter_l2_change": 2.1661324501037598,
+      "mean_train_loss": [
+        0.6976473778486252,
+        0.6937364935874939,
+        0.6947426497936249,
+        0.693197101354599,
+        0.6936157271265984,
+        0.694446824491024,
+        0.6932827457785606,
+        0.6931985542178154
+      ],
+      "validation": {
+        "balanced_accuracy": 0.4296875,
+        "p_above_chance": 0.998046875,
+        "brier": 0.25040839466129394,
+        "binary_posterior_mae_kg": 1.5012105125933886
+      },
+      "test": [
+        {
+          "case": "static",
+          "balanced_accuracy": 0.5234375,
+          "p_above_chance": 0.228271484375,
+          "brier": 0.25007637824614376,
+          "binary_posterior_mae_kg": 1.5002124644815922
+        }
+      ],
+      "test_sweep": [],
+      "reload_identical": true
+    },
+    "compensated_audit": {
+      "seed": 1703,
+      "trained_case": "compensated",
+      "shuffled_labels": false,
+      "inputs": [
+        "position_m",
+        "velocity_m_s",
+        "synthetic_wrist_N"
+      ],
+      "derived_channel": "backward difference of guide velocity",
+      "n_parameters": 661,
+      "state_file": "compensated_audit.pt",
+      "updates": 64,
+      "parameter_l2_change": 1.3312801122665405,
+      "mean_train_loss": [
+        0.6981866732239723,
+        0.6937063112854958,
+        0.6952035203576088,
+        0.6931936964392662,
+        0.6936986744403839,
+        0.6944819912314415,
+        0.6933168470859528,
+        0.693308986723423
+      ],
+      "validation": {
+        "balanced_accuracy": 0.390625,
+        "p_above_chance": 0.999267578125,
+        "brier": 0.25054927901536883,
+        "binary_posterior_mae_kg": 1.5016330443322659
+      },
+      "test": [
+        {
+          "case": "compensated",
+          "balanced_accuracy": 0.48828125,
+          "p_above_chance": 0.6943359375,
+          "brier": 0.25009597989751003,
+          "binary_posterior_mae_kg": 1.500269670970738
+        }
+      ],
+      "test_sweep": [],
+      "reload_identical": true
+    },
+    "scrambled_audit": {
+      "seed": 1703,
+      "trained_case": "pulse_04",
+      "shuffled_labels": true,
+      "inputs": [
+        "position_m",
+        "velocity_m_s",
+        "synthetic_wrist_N"
+      ],
+      "derived_channel": "backward difference of guide velocity",
+      "n_parameters": 661,
+      "state_file": "scrambled_audit.pt",
+      "updates": 64,
+      "parameter_l2_change": 2.2222864627838135,
+      "mean_train_loss": [
+        0.6978992968797684,
+        0.6939901411533356,
+        0.6932671740651131,
+        0.6930410638451576,
+        0.693152479827404,
+        0.6934860795736313,
+        0.6939013004302979,
+        0.6928631812334061
+      ],
+      "validation": {
+        "balanced_accuracy": 0.8046875,
+        "p_above_chance": 0.000244140625,
+        "brier": 0.24367098178795005,
+        "binary_posterior_mae_kg": 1.4808074701577425
+      },
+      "test": [
+        {
+          "case": "pulse_04",
+          "balanced_accuracy": 0.79296875,
+          "p_above_chance": 0.000244140625,
+          "brier": 0.24385309526983695,
+          "binary_posterior_mae_kg": 1.481365878134966
+        }
+      ],
+      "test_sweep": [],
+      "reload_identical": true
+    }
+  }
+}
