@@ -1,0 +1,32 @@
+[
+  {
+    "frame": 309,
+    "pass_name": "cin",
+    "sha256": "6218c07444318251d7e1f31ec45cc040789d2b224d8e80d92d9db35568d68978"
+  },
+  {
+    "frame": 309,
+    "pass_name": "raw",
+    "sha256": "d3b2d2e5b241321f7d87c18639b00688e06155ce86e391a272233e1aa978b803"
+  },
+  {
+    "frame": 332,
+    "pass_name": "cin",
+    "sha256": "91c519ccb451ef3f4c4cccd3b5fe30c0d632e367cba669e3cf6a6d29016b35d0"
+  },
+  {
+    "frame": 332,
+    "pass_name": "raw",
+    "sha256": "06e6a7c80a486dec03b586ce7e920b45b7d1d743c717ed91f7221fb55d5763ba"
+  },
+  {
+    "frame": 419,
+    "pass_name": "cin",
+    "sha256": "059e3dc4cccd773d0ce3700cbce5a5fcf4361f9896ac7dfa1c181ba1482181cf"
+  },
+  {
+    "frame": 419,
+    "pass_name": "raw",
+    "sha256": "31dee9e3cb1f39d304ee6215e8cb04c74e58854d06eedfe1f53ee141226870bf"
+  }
+]

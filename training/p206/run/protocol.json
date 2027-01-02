@@ -1,0 +1,39 @@
+{
+  "train": [
+    2161000,
+    2162999
+  ],
+  "dev": [
+    2163100,
+    2163199
+  ],
+  "stop": [
+    2160200,
+    2160211
+  ],
+  "test": [
+    2166100,
+    2166199
+  ],
+  "long": [
+    2167100,
+    2167199
+  ],
+  "cross": [
+    2522600,
+    2522607
+  ],
+  "paired": 16,
+  "seeds": [
+    61601,
+    61602,
+    61603
+  ],
+  "upstream": {
+    "p205\\run\\frozen.npz": "0214495283e75052f33b07483f9baa62b13f68f4165b5a24c2f132be1c0f133c",
+    "p205\\control205.py": "d8e3ec55a3f4eaf7b28302af78a1aef0062e60187bee60d44a562a51048c0727",
+    "p205\\balance205.py": "8a29644585a5a591cf09b34cdd0bbb9ccb6106bfe5e0756093f415ea4fcd3861",
+    "p211\\cross\\taper.py": "b4a89eb90a78989e3af93381595e017c58c8917c3d9c73ec2d90e0a7f2f4d2af",
+    "p115\\run\\teacher.npz": "806f74f98e8a8ace0aff6142a18108fb3c0dbeb91f38295a1a38c10cae596dd5"
+  }
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "seed": 2521100,
+    "gait": "P205",
+    "success": true,
+    "fall": false,
+    "cruise": 0.4519006943896545,
+    "hash": "15f5e5d4a4188243d318d69f0bec894b15d4b33d37df9153179ebbe0b5034063",
+    "latency": {
+      "calls": 802,
+      "p50_ms": 5.3736999999999995,
+      "p99_ms": 26.129178000000003,
+      "max_ms": 37.8948,
+      "over_20ms": 34
+    }
+  },
+  {
+    "seed": 2522600,
+    "gait": "P205",
+    "success": true,
+    "fall": false,
+    "cruise": 0.4514519945485255,
+    "hash": "315a8b5557e9d3f12bc4c3d3092038fd3c8532b4e98f78461f24bc0196c097d1",
+    "latency": {
+      "calls": 802,
+      "p50_ms": 6.29405,
+      "p99_ms": 25.921079000000002,
+      "max_ms": 37.6319,
+      "over_20ms": 25
+    }
+  },
+  {
+    "seed": 2522601,
+    "gait": "P205",
+    "success": true,
+    "fall": false,
+    "cruise": 0.44893800363167985,
+    "hash": "68b6ea3a2285b94150331ffd91ebb3a9bf727b4374bea265683d89d26380540e",
+    "latency": {
+      "calls": 802,
+      "p50_ms": 6.06555,
+      "p99_ms": 23.904036000000005,
+      "max_ms": 31.6145,
+      "over_20ms": 29
+    }
+  },
+  {
+    "seed": 2522602,
+    "gait": "P205",
+    "success": true,
+    "fall": false,
+    "cruise": 0.4497632250541001,
+    "hash": "f73f1a03f47f32e55f3d307930dca06675bf72d46e7159bbbb4d937b56d58249",
+    "latency": {
+      "calls": 802,
+      "p50_ms": 6.29485,
+      "p99_ms": 29.959008,
+      "max_ms": 39.9956,
+      "over_20ms": 56
+    }
+  },
+  {
+    "seed": 2522603,
+    "gait": "P205",
+    "success": true,
+    "fall": false,
+    "cruise": 0.4499806951984107,
+    "hash": "76190206a37842afcbb889240b733f01a05f08ab7454438d3cab480ca0d09761",
+    "latency": {
+      "calls": 802,
+      "p50_ms": 5.02665,
+      "p99_ms": 28.09224200000002,
+      "max_ms": 40.1913,
+      "over_20ms": 23
+    }
+  },
+  {
+    "seed": 2522604,
+    "gait": "P205",
+    "success": true,
+    "fall": false,
+    "cruise": 0.4510718879052793,
+    "hash": "19dd7678cd541605249a5ddf9abe7b6b5da970109fbc38ef6113c9870745e085",
+    "latency": {
+      "calls": 802,
+      "p50_ms": 5.3016000000000005,
+      "p99_ms": 29.57764900000002,
+      "max_ms": 38.5334,
+      "over_20ms": 26
+    }
+  },
+  {
+    "seed": 2522605,
+    "gait": "P205",
+    "success": true,
+    "fall": false,
+    "cruise": 0.4504869393321281,
+    "hash": "c15976dd39104be84fd717f44e78632610c864a674a26575a8e9b8c0ca7e5d09",
+    "latency": {
+      "calls": 802,
+      "p50_ms": 6.07535,
+      "p99_ms": 24.285460000000004,
+      "max_ms": 35.9987,
+      "over_20ms": 22
+    }
+  },
+  {
+    "seed": 2522606,
+    "gait": "P205",
+    "success": true,
+    "fall": false,
+    "cruise": 0.44987492629974624,
+    "hash": "16747d20f4b25dd05f0e4289aff4379072973a25797ed275392d864ee859742f",
+    "latency": {
+      "calls": 802,
+      "p50_ms": 4.73405,
+      "p99_ms": 30.467356,
+      "max_ms": 35.658,
+      "over_20ms": 38
+    }
+  },
+  {
+    "seed": 2522607,
+    "gait": "P205",
+    "success": true,
+    "fall": false,
+    "cruise": 0.44969264324592806,
+    "hash": "81ceb3fe07b4743a6d2272592989f80a579de6b93217cb0eaf2a0559c96c7a18",
+    "latency": {
+      "calls": 802,
+      "p50_ms": 4.866300000000001,
+      "p99_ms": 21.41027600000001,
+      "max_ms": 29.3505,
+      "over_20ms": 15
+    }
+  }
+]

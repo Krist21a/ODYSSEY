@@ -1,0 +1,12 @@
+{
+  "frames": 454,
+  "fps": 25,
+  "duration": 18.16,
+  "sha256": "fb57d33b16130fbb2452e4211ff7dd6dc8080e788ae54fc9701143758d9dbb99",
+  "sources": [
+    "a845281a3b7845f018d5d08d70e3da4a0113cb80cc984132c81d98ac4043cb21",
+    "5f724c4e0323b717a66933492d36f1eb5a11f4dc9541f393d79603f295827631"
+  ],
+  "cameras": "identical per tick, close-up frames 226 through 393 inclusive",
+  "record": "pair.json"
+}

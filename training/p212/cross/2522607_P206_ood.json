@@ -1,0 +1,196 @@
+{
+  "gait": "P206",
+  "case": {
+    "seed": 2522607,
+    "group": "fixed_corridor",
+    "dist": 2.1705674394375287,
+    "side": 0.040030670685004516,
+    "mu": 0.7719956443188156,
+    "resistance": 1.0,
+    "g": 9.81,
+    "locked": false,
+    "mode": "work",
+    "friction": 11.185877558615152,
+    "damping": 5.992168791885148,
+    "split": "combined",
+    "condition": "ood"
+  },
+  "P211": {
+    "peak": 5.861070774288812,
+    "impulse": 1.6079703941818524,
+    "max_angle": 0.506703884913664,
+    "power": true,
+    "stable": true,
+    "clear": true,
+    "fall": false,
+    "contact": true,
+    "success": true,
+    "duration": 17.48,
+    "power_t": 13.41800000000115,
+    "door": true,
+    "peak_delta": 0.008598841039013193,
+    "action": "deep",
+    "method": "P211",
+    "probabilities": [
+      1.406640207624815e-06,
+      0.02198701365440389,
+      0.9756120014496269,
+      0.00010726333320918795,
+      0.00229231492255252
+    ],
+    "prob": 0.9977076850774474,
+    "decision_t": 12.6,
+    "probe_start": 11.18,
+    "probe_peak": 1.8431012287275657,
+    "probe_angle": 0.012131918220885878,
+    "probe_impulse": 0.13826603937199092,
+    "reflex": true,
+    "compute_ms": 2.3547000000689877,
+    "arrival": true,
+    "cleared": true,
+    "opened": true,
+    "lever_peak_N": 5.861070774288812,
+    "impulse_l": 1.6079703941818524,
+    "power_on": 13.41800000000115,
+    "seed": 2522607,
+    "locked": false,
+    "events": [
+      {
+        "kind": "door_contact",
+        "t": 8.251999999999425,
+        "door": 0.001854198626392618,
+        "lever": -6.092160450245762e-05,
+        "fd": 1.2649818635575334,
+        "fl": 0.0
+      },
+      {
+        "kind": "door_open",
+        "t": 8.841999999999622,
+        "door": 0.5502085872466634,
+        "lever": -6.09216045024575e-05,
+        "fd": 0.0,
+        "fl": 0.0
+      },
+      {
+        "kind": "lever_contact",
+        "t": 12.486000000000839,
+        "door": 1.1368194299638477,
+        "lever": 0.0003181225352641974,
+        "fd": 0.0,
+        "fl": 1.6114441024205808
+      },
+      {
+        "kind": "load_trim",
+        "t": 12.900000000000977,
+        "mean_N": 1.9562179388957093,
+        "trim_mm": 0.0
+      },
+      {
+        "kind": "taper",
+        "t": 13.06000000000103,
+        "load": 2.4592278605131392,
+        "margin": 0.002
+      },
+      {
+        "kind": "power_on",
+        "t": 13.41800000000115,
+        "door": 1.1362343474709369,
+        "lever": 0.4949103929091598,
+        "fd": 0.0,
+        "fl": 0.0
+      }
+    ],
+    "tripped": false,
+    "protect": [],
+    "compliance_mm": 2.0427641452390755,
+    "safe": false,
+    "safe_success": true
+  },
+  "P212": {
+    "peak": 47.26199245220671,
+    "impulse": 3.2676625603864955,
+    "max_angle": 0.5477759797123739,
+    "power": true,
+    "stable": true,
+    "clear": true,
+    "fall": false,
+    "contact": true,
+    "success": true,
+    "duration": 18.44,
+    "power_t": 14.508000000001514,
+    "door": true,
+    "stage": "advance",
+    "braking_tick": null,
+    "method": "active",
+    "stress": "clean",
+    "probabilities": [
+      0.9431503876984246,
+      1.6081369634049654e-05,
+      0.013211220356365865,
+      5.616379266936013e-05,
+      0.04356614678290621
+    ],
+    "prob": 0.9564338532170937,
+    "action": "press",
+    "rate": 0.22,
+    "first_t": 13.040000000001024,
+    "decision_t": 13.880000000001305,
+    "probe_start": 10.680000000000236,
+    "estimated_peak": 1.40080291452353,
+    "probe_peak": 2.3025279317075076,
+    "probe_angle": 0.22183253994445742,
+    "pre_power": false,
+    "probe_impulse": 1.7916784749017596,
+    "lever_peak_N": 47.26199245220671,
+    "impulse_l": 3.2676625603864955,
+    "safe_success": false,
+    "safe": false,
+    "cleared": true,
+    "power_on": 14.508000000001514,
+    "tripped": true,
+    "protect": [
+      [
+        14.380000000001472,
+        12.92091771963137
+      ]
+    ],
+    "events": [
+      {
+        "kind": "door_contact",
+        "t": 8.169999999999398,
+        "door": 0.001600545900823816,
+        "lever": -6.092160450245747e-05,
+        "fd": 1.0976131874740858,
+        "fl": 0.0
+      },
+      {
+        "kind": "door_open",
+        "t": 8.7779999999996,
+        "door": 0.551248819332795,
+        "lever": -6.0921604502457634e-05,
+        "fd": 0.0,
+        "fl": 0.0
+      },
+      {
+        "kind": "lever_contact",
+        "t": 12.502000000000844,
+        "door": 1.172629461909199,
+        "lever": 0.00037387171741648593,
+        "fd": 0.0,
+        "fl": 1.6876869228594713
+      },
+      {
+        "kind": "power_on",
+        "t": 14.508000000001514,
+        "door": 1.1713502370110775,
+        "lever": 0.5450728864410911,
+        "fd": 0.0,
+        "fl": 0.0
+      }
+    ],
+    "opened": true,
+    "seed": 2522607,
+    "locked": false,
+    "arrival": true
+  }
+}

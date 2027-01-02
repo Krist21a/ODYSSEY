@@ -1,0 +1,30 @@
+{
+  "groups": {
+    "work": {
+      "n": 148,
+      "steps": 1177560,
+      "ledger": "0e2b46c3192980e986eaf31a87825e8ddd3570228fdab7a5025cca0a1e01d3a7",
+      "max_nn_error": 2.7755575615628914e-16
+    },
+    "flat": {
+      "n": 40,
+      "steps": 304270,
+      "ledger": "824fa91f499421815d4581cadec65861235c0064305682dacd95b0ad0bb86440",
+      "max_nn_error": 1.942890293094024e-16
+    },
+    "long": {
+      "n": 104,
+      "steps": 2327460,
+      "ledger": "98ab0eb19f7dd7391180b25d166ce9a045455dde872e3d99276fcafa1ae86726",
+      "max_nn_error": 3.3306690738754696e-16
+    },
+    "factor": {
+      "n": 32,
+      "steps": 227020,
+      "ledger": "7ed98982d6192123481b89b36abe1c6c1bd762048b97e28bb8bf67d7be1dd5af",
+      "max_nn_error": 1.942890293094024e-16
+    }
+  },
+  "n": 324,
+  "steps": 4036310
+}

@@ -1,0 +1,26 @@
+{
+  "scene": "1b1380f8d710de163c4dd79adddbb66a584003d1392a855536cca9847d885532",
+  "source": "a845281a3b7845f018d5d08d70e3da4a0113cb80cc984132c81d98ac4043cb21",
+  "plan": "527edd56e8692864d94db2c08044747327dda57eca27cdfe95264a6476694119",
+  "pose_count": 38750,
+  "pivot_error_mm": 0.0008347174361711396,
+  "orientation_cos_error": 4.657734908875e-08,
+  "max_pivot_px": 0.003052950334073165,
+  "check_points": 10788,
+  "power_on": 14.254,
+  "lights": {
+    "Mains indicator": 357,
+    "Backlight": 360,
+    "First bus": 377,
+    "District 0": 403,
+    "District 1": 430,
+    "District 2": 460,
+    "District 3": 495,
+    "District 4": 530,
+    "District 5": 563
+  },
+  "foot_rays": 5000,
+  "deck_max_mm": 0.9000206470489504,
+  "deck_hits": {},
+  "unpacked_images": []
+}

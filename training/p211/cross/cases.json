@@ -1,0 +1,1229 @@
+{
+  "items": [
+    [
+      "P205",
+      {
+        "seed": 2521500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.998565414970927,
+        "damping": 1.3304483846291084,
+        "split": "cross",
+        "condition": "normal"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 4.438080144351012,
+        "damping": 2.9287594139079083,
+        "split": "cross",
+        "condition": "tight"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 16.512965676363617,
+        "damping": 1.422961972477574,
+        "split": "cross",
+        "condition": "friction"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 2.22530777370338,
+        "damping": 6.272464526759919,
+        "split": "cross",
+        "condition": "damping"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 1.2624885966001043,
+        "damping": 1.4339657810176751,
+        "split": "cross",
+        "condition": "locked"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 68.36569757991211,
+        "damping": 23.613960968273005,
+        "split": "cross",
+        "condition": "overload"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 11.78904221182453,
+        "damping": 6.129685885897443,
+        "split": "cross",
+        "condition": "ood"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.413165776882861,
+        "damping": 1.175088144759224,
+        "split": "cross",
+        "condition": "normal"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 5.943827682062631,
+        "damping": 3.478765518539918,
+        "split": "cross",
+        "condition": "tight"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 17.39004937076807,
+        "damping": 1.4327884424968076,
+        "split": "cross",
+        "condition": "friction"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 2.7769917762293375,
+        "damping": 6.373371307307654,
+        "split": "cross",
+        "condition": "damping"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 1.3594490503592471,
+        "damping": 0.8267968178480667,
+        "split": "cross",
+        "condition": "locked"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 55.00975427608353,
+        "damping": 23.593135302308,
+        "split": "cross",
+        "condition": "overload"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 13.403317133115234,
+        "damping": 5.905676676667038,
+        "split": "cross",
+        "condition": "ood"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 0.9957157764749935,
+        "damping": 1.1551943731462067,
+        "split": "cross",
+        "condition": "normal"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 4.625391219953326,
+        "damping": 2.116844441876703,
+        "split": "cross",
+        "condition": "tight"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 18.010192154203775,
+        "damping": 1.7370990739957577,
+        "split": "cross",
+        "condition": "friction"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.5567804624895922,
+        "damping": 7.6715032020547635,
+        "split": "cross",
+        "condition": "damping"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 1.3740231306833168,
+        "damping": 1.420804491428293,
+        "split": "cross",
+        "condition": "locked"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 55.14896613428214,
+        "damping": 23.118711172837706,
+        "split": "cross",
+        "condition": "overload"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 10.713436408482899,
+        "damping": 6.289132031011691,
+        "split": "cross",
+        "condition": "ood"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 0.644085823712491,
+        "damping": 0.9814813169698384,
+        "split": "cross",
+        "condition": "normal"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 4.218731157412532,
+        "damping": 2.209608873803399,
+        "split": "cross",
+        "condition": "tight"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 19.216980351713286,
+        "damping": 1.5740337391287134,
+        "split": "cross",
+        "condition": "friction"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 2.371551828645285,
+        "damping": 6.210317814427464,
+        "split": "cross",
+        "condition": "damping"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 0.7137598464346275,
+        "damping": 1.195228091060954,
+        "split": "cross",
+        "condition": "locked"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 69.59779993257223,
+        "damping": 24.91796891997208,
+        "split": "cross",
+        "condition": "overload"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 12.61043282401708,
+        "damping": 5.763584795141605,
+        "split": "cross",
+        "condition": "ood"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521504,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.2025260678895782,
+        "damping": 0.9835137460613388,
+        "split": "cross",
+        "condition": "normal"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521504,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 4.8675483546570275,
+        "damping": 2.9941837964914555,
+        "split": "cross",
+        "condition": "tight"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521504,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 19.313274853878895,
+        "damping": 1.4849444912405012,
+        "split": "cross",
+        "condition": "friction"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521504,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.0716683815023667,
+        "damping": 6.606553767629241,
+        "split": "cross",
+        "condition": "damping"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521504,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 0.6758450727804302,
+        "damping": 1.2491282000717114,
+        "split": "cross",
+        "condition": "locked"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521504,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 69.37434828185208,
+        "damping": 20.329893789236372,
+        "split": "cross",
+        "condition": "overload"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521504,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 11.17190059423298,
+        "damping": 5.946681286802104,
+        "split": "cross",
+        "condition": "ood"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521505,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 0.6892078187182328,
+        "damping": 1.4160487386913785,
+        "split": "cross",
+        "condition": "normal"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521505,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 6.1706109086761085,
+        "damping": 2.1419433616823804,
+        "split": "cross",
+        "condition": "tight"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521505,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 16.93930007644532,
+        "damping": 1.6425130452228616,
+        "split": "cross",
+        "condition": "friction"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521505,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 2.146841266936235,
+        "damping": 7.117486481280891,
+        "split": "cross",
+        "condition": "damping"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521505,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 1.303829346126486,
+        "damping": 1.198183643805542,
+        "split": "cross",
+        "condition": "locked"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521505,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 61.547835440803304,
+        "damping": 22.98210097617555,
+        "split": "cross",
+        "condition": "overload"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521505,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 10.763261100149856,
+        "damping": 6.464441339377205,
+        "split": "cross",
+        "condition": "ood"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521506,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.4165404826923416,
+        "damping": 0.8053973304149458,
+        "split": "cross",
+        "condition": "normal"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521506,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 6.400366909063611,
+        "damping": 2.7073124789432033,
+        "split": "cross",
+        "condition": "tight"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521506,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 14.727642841958744,
+        "damping": 1.6406170201265875,
+        "split": "cross",
+        "condition": "friction"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521506,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.1656910581417428,
+        "damping": 6.602907154449172,
+        "split": "cross",
+        "condition": "damping"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521506,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 1.7580565317996322,
+        "damping": 0.8187069362523822,
+        "split": "cross",
+        "condition": "locked"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521506,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 60.94068156014399,
+        "damping": 22.37107155884928,
+        "split": "cross",
+        "condition": "overload"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521506,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 12.762620496456393,
+        "damping": 6.167130873291471,
+        "split": "cross",
+        "condition": "ood"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521507,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.520162376829569,
+        "damping": 1.1152394574857865,
+        "split": "cross",
+        "condition": "normal"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521507,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 5.039839227706031,
+        "damping": 2.5524543912139825,
+        "split": "cross",
+        "condition": "tight"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521507,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 16.34855942234022,
+        "damping": 1.3116303782846115,
+        "split": "cross",
+        "condition": "friction"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521507,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 2.732694919688007,
+        "damping": 6.146142001772516,
+        "split": "cross",
+        "condition": "damping"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521507,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 0.7259487896534685,
+        "damping": 1.1968291529321577,
+        "split": "cross",
+        "condition": "locked"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521507,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 61.67128369323831,
+        "damping": 24.60188029849646,
+        "split": "cross",
+        "condition": "overload"
+      }
+    ],
+    [
+      "P205",
+      {
+        "seed": 2521507,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 11.197418614369457,
+        "damping": 5.8024667145154885,
+        "split": "cross",
+        "condition": "ood"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.0,
+        "damping": 1.0,
+        "condition": "normal",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 6.0,
+        "damping": 3.0,
+        "condition": "tight",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510500,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 1.0,
+        "damping": 1.0,
+        "condition": "locked",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.0,
+        "damping": 1.0,
+        "condition": "normal",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 6.0,
+        "damping": 3.0,
+        "condition": "tight",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510501,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 1.0,
+        "damping": 1.0,
+        "condition": "locked",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.0,
+        "damping": 1.0,
+        "condition": "normal",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 6.0,
+        "damping": 3.0,
+        "condition": "tight",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510502,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 1.0,
+        "damping": 1.0,
+        "condition": "locked",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 1.0,
+        "damping": 1.0,
+        "condition": "normal",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 6.0,
+        "damping": 3.0,
+        "condition": "tight",
+        "split": "cross"
+      }
+    ],
+    [
+      "P204",
+      {
+        "seed": 2510503,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": true,
+        "mode": "work",
+        "friction": 1.0,
+        "damping": 1.0,
+        "condition": "locked",
+        "split": "cross"
+      }
+    ]
+  ],
+  "gait": "0214495283e75052f33b07483f9baa62b13f68f4165b5a24c2f132be1c0f133c"
+}

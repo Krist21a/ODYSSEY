@@ -1,0 +1,143 @@
+{
+  "cases": [
+    {
+      "seed": 9143002,
+      "title": "真人步行与三代 G1 的步幅和节奏",
+      "note": "真人步行和 G1 各按原始时间播放。G1 前进指令为 0.265 m/s。比较手臂与对侧腿的配合时，也请留意步速差异。",
+      "view": "side",
+      "snapshot_s": 2.76,
+      "human": "08_04",
+      "start_s": 1.08,
+      "end_s": 5.08
+    },
+    {
+      "seed": 9113019,
+      "title": "踉跄时如何重新找到支撑",
+      "note": "左栏为真人独立动捕。三台 G1 在左手前探时受到同一个斜向推力。真人没有与之配对的外力测量。",
+      "view": "oblique",
+      "snapshot_s": 2.18,
+      "human": "104_13",
+      "start_s": 0,
+      "end_s": 4.56
+    },
+    {
+      "seed": 9113019,
+      "title": "受推后，右脚落在哪里",
+      "note": "斜向冲量为 8.64 N·s。右栏列出 MPC 在骨盆航向坐标系下的落脚修正与 WBC 的关节修正量。三版均完成右转并精停。",
+      "view": "front",
+      "snapshot_s": 2.22,
+      "counter": "support",
+      "planner": true,
+      "start_s": 1.04
+    },
+    {
+      "seed": 9113019,
+      "title": "放慢看这次落脚",
+      "note": "三版右脚检出调步的时刻分别为受推后 0.66、0.72、0.20 秒。P1.13 比同版无推时沿推力方向多移 10.51 cm。",
+      "view": "feet",
+      "snapshot_s": 2.4,
+      "counter": "step",
+      "slow": true,
+      "start_s": 1.7,
+      "end_s": 3.6
+    },
+    {
+      "seed": 9113027,
+      "title": "双臂收拢时侧推，原动作还能继续吗",
+      "note": "三版最终均精停。这次仅 P1.13 达到主动调脚判据，右脚沿推力方向调整了 3.35 cm，继续收拢双臂后转入倾身动作。",
+      "view": "oblique",
+      "snapshot_s": 2.38,
+      "counter": "momentum",
+      "start_s": 0.92,
+      "end_s": 5.16
+    },
+    {
+      "seed": 9133012,
+      "title": "七段手势，转弯、停步再启动",
+      "note": "先右转，再直行。4.40 秒发出停车指令，5.96 秒重新迈步并左转。观察抬手和收臂时身体如何在双脚间转移重量。",
+      "view": "oblique",
+      "snapshot_s": 6.44,
+      "counter": "support"
+    },
+    {
+      "seed": 9133012,
+      "title": "从左手示意到双臂展开",
+      "note": "本回合双臂角加加速度的均方根依次为 80.1、70.2 和 54.0 rad/s³。观察换手和展臂时，两只手腕的速度如何改变。",
+      "view": "upper",
+      "snapshot_s": 6.58,
+      "counter": "arm",
+      "slow": true,
+      "start_s": 4.6,
+      "end_s": 7.2,
+      "yaw_offset": 20
+    },
+    {
+      "seed": 9123000,
+      "title": "三次外力之间，还要完成停车与重启",
+      "note": "同一回合连续施力。P1.11 在中停时失衡。P1.12 经受三次推力，在末段跌倒。P1.13 最后完成精停。",
+      "view": "oblique",
+      "snapshot_s": 4.52,
+      "counter": "support",
+      "planner": true
+    },
+    {
+      "seed": 9173005,
+      "title": "短间隔三推，能否坚持到终点",
+      "note": "相邻推力起点间隔 0.76 秒和 0.90 秒。P1.11 和 P1.12 分别在 9.04 秒和 13.82 秒跌倒，P1.13 完成精停。",
+      "view": "front",
+      "snapshot_s": 2.46,
+      "counter": "momentum",
+      "planner": true,
+      "start_s": 0.84
+    },
+    {
+      "seed": 9153011,
+      "title": "下坡受推时的重心转移",
+      "note": "坡度 −3.5°。三版均无前方测距。P1.11 在侧推后跌倒，P1.12 和 P1.13 均走完下坡并精停。",
+      "view": "side",
+      "snapshot_s": 2.48,
+      "counter": "support",
+      "planner": true
+    },
+    {
+      "seed": 9163003,
+      "title": "脚下高低错落，身上仍有动作",
+      "note": "地面散布 11 至 21 mm 高的碎块，三版都没有高度图。本例中 P1.11 和 P1.12 跌倒，P1.13 通过并精停。",
+      "view": "feet",
+      "snapshot_s": 3.1,
+      "counter": "position",
+      "start_s": 1.28,
+      "end_s": 5.58,
+      "slow": true
+    },
+    {
+      "seed": 9164007,
+      "title": "提前看见 32 毫米台阶",
+      "note": "左、中两栏都在台阶前后失衡。右栏用额外的仿真测距和腿部补偿抬脚越过台阶，最后完成精停。",
+      "view": "side",
+      "snapshot_s": 2.98,
+      "height": true
+    },
+    {
+      "seed": 9164003,
+      "title": "走过台阶，为什么还算失败",
+      "note": "附加高度图的 G1 最终站稳，终点误差只有 0.58 cm。过程中出现了足底接触点以外的碰撞，按实验规则判失败。",
+      "view": "feet",
+      "snapshot_s": 3.08,
+      "height": true,
+      "start_s": 1.84,
+      "end_s": 4.64,
+      "slow": true
+    },
+    {
+      "seed": 9173003,
+      "title": "反例，受推后很久才失去平衡",
+      "note": "第三次施力在 3.36 秒开始。P1.13 在重启后转弯时跌倒，两版基线均精停。完整成功率请看所有路线的统计。",
+      "view": "oblique",
+      "snapshot_s": 8.94,
+      "counter": "position",
+      "start_s": 2.54,
+      "end_s": 10.32
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "frames": 674,
+  "seconds": 26.96,
+  "source_sha256": "d32a21dde11a2da6febd248fef0bf3c8ad2c18401aa9b36b249a8604d58cc1dd",
+  "sha256": "e673e9621b8ea8f0feff3b84843180288732f99cf141470bd78f521319ad3f2a",
+  "bytes": 12095952,
+  "thumbnail_mae": 2.5429806846906255,
+  "worst_frame_mae": 2.718634259259259
+}

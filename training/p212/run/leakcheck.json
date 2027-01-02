@@ -1,0 +1,7 @@
+{
+  "method": "active",
+  "seed": 2532200,
+  "exact": true,
+  "controls": 932,
+  "perturbed": "all monitor outputs from decision onward plus condition, resistance, lock, seed"
+}

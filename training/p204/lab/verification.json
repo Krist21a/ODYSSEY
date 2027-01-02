@@ -1,0 +1,18 @@
+{
+  "groups": [
+    "holdout",
+    "extended",
+    "rediagnose"
+  ],
+  "episodes": 158,
+  "substeps": 1301900,
+  "paired_seeds": 16,
+  "legacy_regression": true,
+  "protocol": "91a99769f7dcf179fb1b82ce2d3bb324f396dfd83fe39619355f11778731ee4f",
+  "ledger": "95a00931829a5cc55fcd5e455768186b058423fee2e08acea6c25d22120bfd45",
+  "reports": {
+    "holdout": "791f839a0006520789ba05272fe6fc08ebcd7e8026c7dbdcc8030e42addae304",
+    "extended": "58b8b44db0c8a96506b1ffc8a50cc9c5534f8536f8ab99d0d5fb9fa27e2ca570",
+    "rediagnose": "27a6ceb9a36d9b1b3e87df8f787dfbf42f65e6c5c58e6d8c72693b90f66987a1"
+  }
+}

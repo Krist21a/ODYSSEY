@@ -1,0 +1,11 @@
+{
+  "frames": 240,
+  "fps": 50,
+  "seconds": 4.8,
+  "regular_ticks": true,
+  "tick_stride": 1,
+  "sha256": "36b3e33a925d69879d585d380db479bade6095d8f809aa4b1fd9cedba4a69f41",
+  "max_error": 2.849837962962963,
+  "mean_error": 2.6520449459876545,
+  "decode": "H.264 / yuv420p / BT709, 1920x1080"
+}

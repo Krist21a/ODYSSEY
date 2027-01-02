@@ -1,0 +1,41 @@
+{
+  "camera_sha256": "f3da44ea34fd511c2a39718509c5ca0479cc2a58412ab1adf394cc1cb8c512fe",
+  "scenes": [
+    {
+      "set": "Station",
+      "sha256": "33c9489a1ebfa5a9b1d500a2a44e2c687b7f2c611ff7df32eaf97a00d454a774",
+      "unpacked_image_paths": [],
+      "frames": 75,
+      "distinct_camera_positions": 75,
+      "body_samples": 0,
+      "peak_location_m": 0.0,
+      "peak_quaternion_cosine_error": 0.0,
+      "projection_samples": 0,
+      "max_nominal_projection_error_px": 0.0
+    },
+    {
+      "set": "Receiver",
+      "sha256": "b7691af08b3dbe80786f9e52a7f12941d40c3bc0f79d1a1ea9642f2c5b7115d5",
+      "unpacked_image_paths": [],
+      "frames": 400,
+      "distinct_camera_positions": 400,
+      "body_samples": 14000,
+      "peak_location_m": 0.0,
+      "peak_quaternion_cosine_error": 1.7881393432617188e-07,
+      "projection_samples": 7000,
+      "max_nominal_projection_error_px": 0.005258082873023937
+    },
+    {
+      "set": "Solitude",
+      "sha256": "53829be2b124ca1c1cc60230d63488bfd09153624d5ed8be061b3f3133c27ad6",
+      "unpacked_image_paths": [],
+      "frames": 175,
+      "distinct_camera_positions": 146,
+      "body_samples": 6125,
+      "peak_location_m": 0.0,
+      "peak_quaternion_cosine_error": 2.384185791015625e-07,
+      "projection_samples": 0,
+      "max_nominal_projection_error_px": 0.0
+    }
+  ]
+}

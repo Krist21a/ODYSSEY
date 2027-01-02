@@ -1,0 +1,16 @@
+{
+  "groups": [
+    "holdout",
+    "extended"
+  ],
+  "episodes": 138,
+  "substeps": 1127070,
+  "paired_seeds": 16,
+  "fixed_policy": true,
+  "protocol": "c513fd1c37de9688284ae65ad2df9c1edf171f50374685c36bd7acb6ea2fbfa7",
+  "ledger": "12b2c7c3ce1a9fc0dee9451bf51ea93943c6abb5e945615234bdd5bfd0e0fad5",
+  "reports": {
+    "holdout": "3a431e2ed4c3897f4ad7639990a4bb94cd229a4a06f56025730baf3c2ba7007c",
+    "extended": "3d9a365b771cd42b93d3be76b6ccf936aac5d283cf84d7869909a58748167aa7"
+  }
+}

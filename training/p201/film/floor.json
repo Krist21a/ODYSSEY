@@ -1,0 +1,18 @@
+[
+  {
+    "source": "d9842ea31c4e1f4ed97b466095b836cf2c9f5237576b42fe6a711ccb908d83b7",
+    "weight_N": 327.07660302000005,
+    "static_load_N": 327.07658896784346,
+    "peak_sum_bw": 1.5353802583709366,
+    "late_share_std": 0.40749864236850014,
+    "shared_stance": 7.28
+  },
+  {
+    "source": "d5e784998690b3eedf331dbcfc466e0e9dd2d56ddbef64241b2574cb3969d95b",
+    "weight_N": 327.07660302000005,
+    "static_load_N": 327.07658606900253,
+    "peak_sum_bw": 1.5572036689337212,
+    "late_share_std": 0.4022664399911209,
+    "shared_stance": 7.44
+  }
+]

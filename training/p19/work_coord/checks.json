@@ -1,0 +1,9 @@
+{
+ "no_cue_identical": true,
+ "matching_prefix": true,
+ "seed": 3109050,
+ "prefix_ticks": 80,
+ "no_cue_ticks": 258,
+ "checked_total": 774,
+ "sha256": "9d5c1785f34d2f4a65a74c27b572b753440e26c5d2ff2dfd056111dbbe46a389"
+}

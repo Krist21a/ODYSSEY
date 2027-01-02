@@ -1,0 +1,476 @@
+{
+  "jobs": [
+    [
+      {
+        "seed": 2108300,
+        "group": "regular",
+        "dist": 2.238517008755468,
+        "side": -0.03859098563173337,
+        "mu": 0.551928891729558,
+        "resistance": 1.1088561554909262,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108300,
+        "group": "regular",
+        "dist": 2.238517008755468,
+        "side": -0.03859098563173337,
+        "mu": 0.551928891729558,
+        "resistance": 1.1088561554909262,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108301,
+        "group": "regular",
+        "dist": 2.0675712631068297,
+        "side": -0.03196802798553995,
+        "mu": 0.7566058516362671,
+        "resistance": 1.1843853870175702,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108301,
+        "group": "regular",
+        "dist": 2.0675712631068297,
+        "side": -0.03196802798553995,
+        "mu": 0.7566058516362671,
+        "resistance": 1.1843853870175702,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108302,
+        "group": "regular",
+        "dist": 2.0650875314896484,
+        "side": 0.023267900652283777,
+        "mu": 0.6280382202822768,
+        "resistance": 1.1332920085145144,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108302,
+        "group": "regular",
+        "dist": 2.0650875314896484,
+        "side": 0.023267900652283777,
+        "mu": 0.6280382202822768,
+        "resistance": 1.1332920085145144,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108303,
+        "group": "regular",
+        "dist": 2.2715006267830726,
+        "side": 0.001545073241298385,
+        "mu": 0.5949996127668655,
+        "resistance": 1.138226423802086,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108303,
+        "group": "regular",
+        "dist": 2.2715006267830726,
+        "side": 0.001545073241298385,
+        "mu": 0.5949996127668655,
+        "resistance": 1.138226423802086,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108304,
+        "group": "regular",
+        "dist": 2.1265217009961503,
+        "side": -0.02394401972128367,
+        "mu": 0.5196132458240033,
+        "resistance": 0.9703337392963304,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108304,
+        "group": "regular",
+        "dist": 2.1265217009961503,
+        "side": -0.02394401972128367,
+        "mu": 0.5196132458240033,
+        "resistance": 0.9703337392963304,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108305,
+        "group": "regular",
+        "dist": 2.040360655095744,
+        "side": -0.026029039426137348,
+        "mu": 0.5646359354290684,
+        "resistance": 0.7858907291109143,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108305,
+        "group": "regular",
+        "dist": 2.040360655095744,
+        "side": -0.026029039426137348,
+        "mu": 0.5646359354290684,
+        "resistance": 0.7858907291109143,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108306,
+        "group": "regular",
+        "dist": 2.2349167356837136,
+        "side": 0.02918701228493263,
+        "mu": 0.7613116895595693,
+        "resistance": 0.7924172897534029,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108306,
+        "group": "regular",
+        "dist": 2.2349167356837136,
+        "side": 0.02918701228493263,
+        "mu": 0.7613116895595693,
+        "resistance": 0.7924172897534029,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108307,
+        "group": "regular",
+        "dist": 2.0969173405869266,
+        "side": -0.020547948387088445,
+        "mu": 0.4558735814811626,
+        "resistance": 1.02159559126286,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108307,
+        "group": "regular",
+        "dist": 2.0969173405869266,
+        "side": -0.020547948387088445,
+        "mu": 0.4558735814811626,
+        "resistance": 1.02159559126286,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108308,
+        "group": "regular",
+        "dist": 2.223585515416342,
+        "side": -0.03075743925585709,
+        "mu": 0.5152893177078622,
+        "resistance": 1.261868899055337,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108308,
+        "group": "regular",
+        "dist": 2.223585515416342,
+        "side": -0.03075743925585709,
+        "mu": 0.5152893177078622,
+        "resistance": 1.261868899055337,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108309,
+        "group": "regular",
+        "dist": 2.188978262626096,
+        "side": 0.008892976712586854,
+        "mu": 0.7109625868984588,
+        "resistance": 1.2499491924681,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108309,
+        "group": "regular",
+        "dist": 2.188978262626096,
+        "side": 0.008892976712586854,
+        "mu": 0.7109625868984588,
+        "resistance": 1.2499491924681,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108310,
+        "group": "regular",
+        "dist": 2.08138816848916,
+        "side": -0.008291455907049383,
+        "mu": 0.7423337732185387,
+        "resistance": 1.3298899438135372,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108310,
+        "group": "regular",
+        "dist": 2.08138816848916,
+        "side": -0.008291455907049383,
+        "mu": 0.7423337732185387,
+        "resistance": 1.3298899438135372,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108311,
+        "group": "regular",
+        "dist": 2.140968271197523,
+        "side": 0.024002589736815988,
+        "mu": 0.6592600231840057,
+        "resistance": 0.9789893567508621,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108311,
+        "group": "regular",
+        "dist": 2.140968271197523,
+        "side": 0.024002589736815988,
+        "mu": 0.6592600231840057,
+        "resistance": 0.9789893567508621,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108312,
+        "group": "regular",
+        "dist": 2.11987248405658,
+        "side": -0.013762341533093067,
+        "mu": 0.5038264761456797,
+        "resistance": 1.0661144372805973,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108312,
+        "group": "regular",
+        "dist": 2.11987248405658,
+        "side": -0.013762341533093067,
+        "mu": 0.5038264761456797,
+        "resistance": 1.0661144372805973,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108313,
+        "group": "regular",
+        "dist": 2.2187267139542945,
+        "side": -0.03600529730902446,
+        "mu": 0.5539655197686674,
+        "resistance": 0.8551152813334939,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108313,
+        "group": "regular",
+        "dist": 2.2187267139542945,
+        "side": -0.03600529730902446,
+        "mu": 0.5539655197686674,
+        "resistance": 0.8551152813334939,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108314,
+        "group": "regular",
+        "dist": 2.0655618921184753,
+        "side": 0.04695608927708694,
+        "mu": 0.4637658118690074,
+        "resistance": 1.2060925467124013,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108314,
+        "group": "regular",
+        "dist": 2.0655618921184753,
+        "side": 0.04695608927708694,
+        "mu": 0.4637658118690074,
+        "resistance": 1.2060925467124013,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ],
+    [
+      {
+        "seed": 2108315,
+        "group": "regular",
+        "dist": 2.1342434508411583,
+        "side": 0.012953061931155536,
+        "mu": 0.705361886044904,
+        "resistance": 1.2586236007163523,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P201"
+    ],
+    [
+      {
+        "seed": 2108315,
+        "group": "regular",
+        "dist": 2.1342434508411583,
+        "side": 0.012953061931155536,
+        "mu": 0.705361886044904,
+        "resistance": 1.2586236007163523,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P202"
+    ]
+  ],
+  "inputs": {
+    "p113/run/lock.json": "73e02dd8e60023305eed82314631bb402ea6a4739636b87bdbeb0639c2d0efba",
+    "p113/weight13/choice.json": "1b402fc993e1d2837f185c5db64f3de21b4443f2cbcb0b7aae517245aa8916f4",
+    "p115/walk.py": "a894c22d6ffcf71ea8753beec86f0aa80a5af7950190c0e860aafcfc184265e8",
+    "p115/run/teacher.npz": "806f74f98e8a8ace0aff6142a18108fb3c0dbeb91f38295a1a38c10cae596dd5",
+    "p115/run/frozen.npz": "ece19383a21d12bb71d3eb8a3757afea1ada92bc83bf5f69b0774e0810e57837",
+    "p116/cabinet.py": "8daa685eae65f172955ac906e4c093e0ec4e54a2ba875a8d6a3394705d140732",
+    "p20/arm/kinematic.py": "23e2b0cfa38492dde762f8105500a8c9b4b4f69c8e376d857d21e05e5cbb2392",
+    "p20/arm/servo.py": "7da4893eee615a08f06cb9f03ec9c95b629ce9dd72b5f4fc0265b615c7edfe3c",
+    "p20/session.py": "9a8295ebbad882fbecc051258f9382826dc653016046cc0580b428d5b234e656",
+    "p20/walk20.py": "b0e1d0460d54854eeea82cea4238682416ba99db52ebb7365382284c5d8e91b2",
+    "p20/run/cases.json": "c1d5f6812d62f0df1e96065d506134ae3eb00f51c7e1466358f0cd52df36308f",
+    "p20/learn.py": "da2be914b32615b83eafacda31167539cd91f6987488d95b1e8ededd02002b44",
+    "p201/fusion.py": "481fd1c5e28e95b3e4125415d1e109d95e203d7f9511259e73a929ee53c56aa3",
+    "p201/measures201.py": "61cdc4a37540ac8333cf4a00868f00ef4cf1800dd1f0cc54c587c254c2984a86",
+    "p201/train.py": "ee9cb9332ddda4702d4836154867ddcc414846096f977581462ef37aca1478ab",
+    "p20/run/fit/frozen.npz": "68dd9eabb41c5906f10b41292fa41e2ff97c14acc2edffc573c3bc49b9b187fb",
+    "p115/advance.py": "551fbd4f7924281b97d0241211f1f1e436ef080cfb65b645a13e2d6087290e16",
+    "p115/pace.py": "9fd661bd75ef1c53a8c50680fc3c0038c033b2b9a988d68836998b999caa1867",
+    "p115/run/advance_winner.npz": "ce341200646d18ff53fc3b3032271aa24aac6e07dc23d7c4b63f73450f15071e",
+    "p201/human/18_01.npz": "a7b2e867211dbb8a82dff0b978ab89c0718edb11b02e4239878d487b74b561cc"
+  },
+  "policy": "b9c3f012bd62d2d4b6904c020a37e8f9d652d187bd01ef7eb181786e15d6c003",
+  "calibration": "f9b4590d51e0d895937d5e0ab450665830ebf5cbc83e7cea45510a2fde3531e5"
+}

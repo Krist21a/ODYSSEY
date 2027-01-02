@@ -1,0 +1,33 @@
+{
+  "stage": "continuity",
+  "id": "mimic2",
+  "pop": 12,
+  "batch": 4,
+  "seed": 183718,
+  "valid": 14,
+  "sigma": 0.53,
+  "interval": 4,
+  "base": "",
+  "mask": "",
+  "task": "continuity",
+  "mod": "continuity",
+  "hashes": {
+    "training\\p18\\train_more.py": "0a2e140c7c2bb7677136c4efc55dc3e8c20f12f2182af3ab2bb8e011d7da5212",
+    "training\\p18\\sim18.py": "e55fe11f0b0719ec589d4243ec7c58ce2991d2c5572bcc55419158f33e47551e",
+    "training\\p18\\space18.py": "57db00d229b2a13ee4b129e30a5e37cd88b6afe96ef7357440ab2f72cc231df1",
+    "training\\p18\\practice.py": "e117f4ef2126964bbb80cd59ad453d78ad3e3027e47cf518668f2fd02ca6c1fe",
+    "training\\p18\\actor18.py": "2f89e29954145e3b3c51565f9273bd21a70b9d820763a1aa159939501810b734",
+    "training\\p18\\run\\mimic1\\best.npy": "a03247d55c7096b158fb34480c8aa7b4e747536c6989d742105ed5835a893771",
+    "training\\p18\\bridge.py": "e2bd8ed55bc55e66798b08cee6fb1d99d7f3437ba16497c4a2572affbd8f1740",
+    "training\\p18\\work_bridge\\best.npy": "753a602bdf4c7df80c03f9201f9659102fc7aa53d23c37a403a2c4899e65fa84",
+    "training\\p18\\run\\fit\\human.npz": "d7dacebeae2c6feedb2fb7de461e5c4da8ebff5a6050b8906c97f6922591a181",
+    "training\\p17e\\run\\guard\\best.npy": "a84dd9b2573007a0d0bf2d124f35277189bc8e801bc2dec91027634c679d10c1",
+    "training\\p18\\continuity.py": "4b6540423edb185e2392a31bacf9749df416a9821bc310860d35eefc81c859f1",
+    "training\\p17\\reflex.py": "2088fca6c2d38733ae28f360b3dd35fcf42dbe80b8d4dad81bca55dd1bedd897",
+    "training\\p17\\run\\mixed\\best.npy": "e24b863371eb01e03c422331135e347ce476a81e615da17baf13363116bfb4a4",
+    "training\\p16\\cadence.py": "811518343b1b0eadffe004209288efd6d0a1061cf76d08ef6e16f5dfb3b3519a",
+    "training\\p16\\move.py": "791558893d26e10f376840ce3db03e3b5cc6805031f5410bc240cb2250498450",
+    "training\\g1_env.py": "c8261c97f7d0db1463942b00c8f77b9464c37544b0e350a47add0394e1c1f149",
+    "ASTERIA\\assets\\unitree_g1\\g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489"
+  }
+}

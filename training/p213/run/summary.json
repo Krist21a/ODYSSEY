@@ -1,0 +1,492 @@
+{
+  "P212_P205": {
+    "operable": 30,
+    "door": 42,
+    "empty": 42,
+    "fall": 0,
+    "work": 0,
+    "budget_work": 0,
+    "safe_exit": 12,
+    "contact_exit": 0,
+    "false_power": 0,
+    "false_reject": 0,
+    "over": 0,
+    "n": 42,
+    "peak": null,
+    "impulse": null
+  },
+  "P213_P205": {
+    "operable": 30,
+    "door": 42,
+    "empty": 0,
+    "fall": 7,
+    "work": 25,
+    "budget_work": 25,
+    "safe_exit": 10,
+    "contact_exit": 10,
+    "false_power": 0,
+    "false_reject": 0,
+    "over": 0,
+    "n": 42,
+    "peak": [
+      3.271,
+      4.31,
+      4.481
+    ],
+    "impulse": [
+      0.766,
+      1.628,
+      1.732
+    ]
+  },
+  "P212_P206": {
+    "operable": 30,
+    "door": 35,
+    "empty": 7,
+    "fall": 7,
+    "work": 17,
+    "budget_work": 3,
+    "safe_exit": 7,
+    "contact_exit": 7,
+    "false_power": 0,
+    "false_reject": 8,
+    "over": 17,
+    "n": 42,
+    "peak": [
+      5.181,
+      52.78,
+      57.534
+    ],
+    "impulse": [
+      1.801,
+      4.035,
+      6.994
+    ]
+  },
+  "P213_P206": {
+    "operable": 30,
+    "door": 42,
+    "empty": 0,
+    "fall": 0,
+    "work": 30,
+    "budget_work": 25,
+    "safe_exit": 12,
+    "contact_exit": 12,
+    "false_power": 0,
+    "false_reject": 0,
+    "over": 5,
+    "n": 42,
+    "peak": [
+      3.491,
+      49.225,
+      50.384
+    ],
+    "impulse": [
+      0.838,
+      1.948,
+      2.425
+    ]
+  },
+  "P212_P204": {
+    "operable": 30,
+    "door": 42,
+    "empty": 0,
+    "fall": 0,
+    "work": 2,
+    "budget_work": 2,
+    "safe_exit": 12,
+    "contact_exit": 12,
+    "false_power": 0,
+    "false_reject": 20,
+    "over": 0,
+    "n": 42,
+    "peak": [
+      4.72,
+      7.009,
+      8.504
+    ],
+    "impulse": [
+      0.601,
+      2.28,
+      2.483
+    ]
+  },
+  "P213_P204": {
+    "operable": 30,
+    "door": 42,
+    "empty": 7,
+    "fall": 14,
+    "work": 20,
+    "budget_work": 20,
+    "safe_exit": 8,
+    "contact_exit": 8,
+    "false_power": 0,
+    "false_reject": 0,
+    "over": 1,
+    "n": 42,
+    "peak": [
+      3.553,
+      6.097,
+      34.719
+    ],
+    "impulse": [
+      0.352,
+      1.623,
+      1.732
+    ]
+  },
+  "P212_all": {
+    "operable": 90,
+    "door": 119,
+    "empty": 49,
+    "fall": 7,
+    "work": 19,
+    "budget_work": 5,
+    "safe_exit": 31,
+    "contact_exit": 19,
+    "false_power": 0,
+    "false_reject": 28,
+    "over": 17,
+    "n": 126,
+    "peak": [
+      4.936,
+      48.429,
+      57.534
+    ],
+    "impulse": [
+      1.158,
+      3.483,
+      6.994
+    ]
+  },
+  "P213_all": {
+    "operable": 90,
+    "door": 126,
+    "empty": 7,
+    "fall": 21,
+    "work": 75,
+    "budget_work": 70,
+    "safe_exit": 30,
+    "contact_exit": 30,
+    "false_power": 0,
+    "false_reject": 0,
+    "over": 6,
+    "n": 126,
+    "peak": [
+      3.436,
+      10.062,
+      50.384
+    ],
+    "impulse": [
+      0.744,
+      1.664,
+      2.425
+    ]
+  },
+  "delta_budget_work": [
+    0.7222,
+    0.5222,
+    0.8889
+  ],
+  "delta_contact_exit": [
+    0.3056,
+    0.1389,
+    0.4722
+  ],
+  "delta_fall": [
+    0.1111,
+    0.0,
+    0.2222
+  ],
+  "delta_empty": [
+    -0.3333,
+    -0.5,
+    -0.1667
+  ],
+  "ablation_normal": {
+    "operable": 5,
+    "door": 7,
+    "empty": 0,
+    "fall": 0,
+    "work": 5,
+    "budget_work": 5,
+    "safe_exit": 2,
+    "contact_exit": 2,
+    "false_power": 0,
+    "false_reject": 0,
+    "over": 0,
+    "n": 7,
+    "peak": [
+      3.117,
+      4.195,
+      4.259
+    ],
+    "impulse": [
+      0.754,
+      1.569,
+      1.656
+    ]
+  },
+  "ablation_noise": {
+    "operable": 5,
+    "door": 7,
+    "empty": 0,
+    "fall": 0,
+    "work": 5,
+    "budget_work": 5,
+    "safe_exit": 2,
+    "contact_exit": 2,
+    "false_power": 0,
+    "false_reject": 0,
+    "over": 0,
+    "n": 7,
+    "peak": [
+      3.117,
+      4.195,
+      4.259
+    ],
+    "impulse": [
+      0.754,
+      1.569,
+      1.656
+    ]
+  },
+  "ablation_severe": {
+    "operable": 5,
+    "door": 7,
+    "empty": 7,
+    "fall": 0,
+    "work": 0,
+    "budget_work": 0,
+    "safe_exit": 2,
+    "contact_exit": 0,
+    "false_power": 0,
+    "false_reject": 0,
+    "over": 0,
+    "n": 7,
+    "peak": null,
+    "impulse": null
+  },
+  "ablation_no_prediction": {
+    "operable": 5,
+    "door": 7,
+    "empty": 0,
+    "fall": 1,
+    "work": 5,
+    "budget_work": 5,
+    "safe_exit": 0,
+    "contact_exit": 0,
+    "false_power": 1,
+    "false_reject": 0,
+    "over": 2,
+    "n": 7,
+    "peak": [
+      3.326,
+      22.932,
+      27.828
+    ],
+    "impulse": [
+      1.371,
+      8.017,
+      8.267
+    ]
+  },
+  "ablation_no_tilt": {
+    "operable": 5,
+    "door": 7,
+    "empty": 0,
+    "fall": 0,
+    "work": 5,
+    "budget_work": 5,
+    "safe_exit": 2,
+    "contact_exit": 2,
+    "false_power": 0,
+    "false_reject": 0,
+    "over": 0,
+    "n": 7,
+    "peak": [
+      3.087,
+      4.064,
+      4.102
+    ],
+    "impulse": [
+      0.765,
+      1.577,
+      1.661
+    ]
+  },
+  "resources": {
+    "worker_seconds": 463.5,
+    "cpu_seconds": 379.5
+  },
+  "conditions": {
+    "damping": {
+      "operable": 18,
+      "door": 18,
+      "empty": 1,
+      "fall": 3,
+      "work": 15,
+      "budget_work": 14,
+      "safe_exit": 0,
+      "contact_exit": 0,
+      "false_power": 0,
+      "false_reject": 0,
+      "over": 1,
+      "n": 18,
+      "peak": [
+        2.843,
+        13.964,
+        50.384
+      ],
+      "impulse": [
+        1.089,
+        1.421,
+        1.958
+      ]
+    },
+    "friction": {
+      "operable": 18,
+      "door": 18,
+      "empty": 1,
+      "fall": 3,
+      "work": 15,
+      "budget_work": 14,
+      "safe_exit": 0,
+      "contact_exit": 0,
+      "false_power": 0,
+      "false_reject": 0,
+      "over": 1,
+      "n": 18,
+      "peak": [
+        3.194,
+        14.514,
+        50.282
+      ],
+      "impulse": [
+        1.442,
+        1.735,
+        2.163
+      ]
+    },
+    "locked": {
+      "operable": 0,
+      "door": 18,
+      "empty": 1,
+      "fall": 3,
+      "work": 0,
+      "budget_work": 0,
+      "safe_exit": 15,
+      "contact_exit": 15,
+      "false_power": 0,
+      "false_reject": 0,
+      "over": 1,
+      "n": 18,
+      "peak": [
+        4.296,
+        12.131,
+        34.719
+      ],
+      "impulse": [
+        0.222,
+        0.304,
+        0.406
+      ]
+    },
+    "normal": {
+      "operable": 18,
+      "door": 18,
+      "empty": 1,
+      "fall": 3,
+      "work": 15,
+      "budget_work": 14,
+      "safe_exit": 0,
+      "contact_exit": 0,
+      "false_power": 0,
+      "false_reject": 0,
+      "over": 1,
+      "n": 18,
+      "peak": [
+        1.704,
+        11.915,
+        40.392
+      ],
+      "impulse": [
+        0.301,
+        0.43,
+        0.733
+      ]
+    },
+    "ood": {
+      "operable": 18,
+      "door": 18,
+      "empty": 1,
+      "fall": 3,
+      "work": 15,
+      "budget_work": 14,
+      "safe_exit": 0,
+      "contact_exit": 0,
+      "false_power": 0,
+      "false_reject": 0,
+      "over": 1,
+      "n": 18,
+      "peak": [
+        3.516,
+        14.103,
+        49.435
+      ],
+      "impulse": [
+        1.613,
+        1.882,
+        2.425
+      ]
+    },
+    "overload": {
+      "operable": 0,
+      "door": 18,
+      "empty": 1,
+      "fall": 3,
+      "work": 0,
+      "budget_work": 0,
+      "safe_exit": 15,
+      "contact_exit": 15,
+      "false_power": 0,
+      "false_reject": 0,
+      "over": 0,
+      "n": 18,
+      "peak": [
+        4.21,
+        5.187,
+        7.322
+      ],
+      "impulse": [
+        0.21,
+        0.241,
+        0.243
+      ]
+    },
+    "tight": {
+      "operable": 18,
+      "door": 18,
+      "empty": 1,
+      "fall": 3,
+      "work": 15,
+      "budget_work": 14,
+      "safe_exit": 0,
+      "contact_exit": 0,
+      "false_power": 0,
+      "false_reject": 0,
+      "over": 1,
+      "n": 18,
+      "peak": [
+        2.406,
+        13.003,
+        45.246
+      ],
+      "impulse": [
+        0.787,
+        0.953,
+        1.226
+      ]
+    }
+  }
+}

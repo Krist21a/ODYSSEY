@@ -1,0 +1,204 @@
+{
+  "note": "Separate transfer test. Frozen contact residual with exploratory gait. No retuning.",
+  "speeds": [
+    0.385,
+    0.45
+  ],
+  "cases": [
+    {
+      "seed": 2016010,
+      "group": "test",
+      "dist": 2.1705674394375287,
+      "side": 0.040030670685004516,
+      "mu": 0.7719956443188156,
+      "resistance": 0.886607833596572,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016011,
+      "group": "test",
+      "dist": 2.22578057395904,
+      "side": -0.02091346220422492,
+      "mu": 0.46591577390129213,
+      "resistance": 1.1496256147933623,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016012,
+      "group": "test",
+      "dist": 2.290126606688132,
+      "side": 0.02927044390447557,
+      "mu": 0.5746082770822193,
+      "resistance": 1.1772298589080044,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016013,
+      "group": "test",
+      "dist": 2.055398655133636,
+      "side": 0.02678701515858982,
+      "mu": 0.5342562793903676,
+      "resistance": 1.3073190415531692,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016014,
+      "group": "test",
+      "dist": 2.1562158294174534,
+      "side": 0.03788687481707184,
+      "mu": 0.6286993152338843,
+      "resistance": 1.1987947213738814,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016015,
+      "group": "test",
+      "dist": 2.1754926594182,
+      "side": -0.0031041715234288586,
+      "mu": 0.5843634889463059,
+      "resistance": 0.8511834484586325,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016016,
+      "group": "test",
+      "dist": 2.2372302834003204,
+      "side": -0.032152527843128255,
+      "mu": 0.7653490694144857,
+      "resistance": 0.8033708315784348,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016017,
+      "group": "test",
+      "dist": 2.096740341896657,
+      "side": 0.028603178134443033,
+      "mu": 0.6555359585421241,
+      "resistance": 1.224300984321065,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016018,
+      "group": "test",
+      "dist": 2.284678366582008,
+      "side": 0.026358297856357002,
+      "mu": 0.6157407237480987,
+      "resistance": 0.8771503051858924,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016019,
+      "group": "test",
+      "dist": 2.092195169197886,
+      "side": -0.025953073275795862,
+      "mu": 0.5189598689000346,
+      "resistance": 0.8533594284765411,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016020,
+      "group": "test",
+      "dist": 2.043621590145203,
+      "side": 0.003562904569101709,
+      "mu": 0.5824716834330634,
+      "resistance": 1.024648553849981,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016021,
+      "group": "test",
+      "dist": 2.1205842310376046,
+      "side": -0.04295189183074332,
+      "mu": 0.6290244191083861,
+      "resistance": 1.2777457007798672,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016022,
+      "group": "test",
+      "dist": 2.0964905902427753,
+      "side": 0.003128074795759106,
+      "mu": 0.4813137468150922,
+      "resistance": 0.942475620516824,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016023,
+      "group": "test",
+      "dist": 2.240693383556013,
+      "side": -0.040755645067417724,
+      "mu": 0.5966720293978169,
+      "resistance": 1.026599172489402,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016024,
+      "group": "test",
+      "dist": 2.0728221136878195,
+      "side": 0.007681555811536046,
+      "mu": 0.742189640875818,
+      "resistance": 0.9322490825485494,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    },
+    {
+      "seed": 2016025,
+      "group": "test",
+      "dist": 2.2715253009354934,
+      "side": -0.014492123925865866,
+      "mu": 0.681575788633159,
+      "resistance": 1.0221425441562169,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work"
+    }
+  ],
+  "advance": {
+    "p115\\pace.py": "9fd661bd75ef1c53a8c50680fc3c0038c033b2b9a988d68836998b999caa1867",
+    "p115\\advance.py": "551fbd4f7924281b97d0241211f1f1e436ef080cfb65b645a13e2d6087290e16",
+    "p115\\run\\advance_winner.npz": "ce341200646d18ff53fc3b3032271aa24aac6e07dc23d7c4b63f73450f15071e"
+  },
+  "original": {
+    "p113/run/lock.json": "73e02dd8e60023305eed82314631bb402ea6a4739636b87bdbeb0639c2d0efba",
+    "p113/weight13/choice.json": "1b402fc993e1d2837f185c5db64f3de21b4443f2cbcb0b7aae517245aa8916f4",
+    "p115/walk.py": "a894c22d6ffcf71ea8753beec86f0aa80a5af7950190c0e860aafcfc184265e8",
+    "p115/run/teacher.npz": "806f74f98e8a8ace0aff6142a18108fb3c0dbeb91f38295a1a38c10cae596dd5",
+    "p115/run/frozen.npz": "ece19383a21d12bb71d3eb8a3757afea1ada92bc83bf5f69b0774e0810e57837",
+    "p116/cabinet.py": "8daa685eae65f172955ac906e4c093e0ec4e54a2ba875a8d6a3394705d140732",
+    "p20/arm/kinematic.py": "23e2b0cfa38492dde762f8105500a8c9b4b4f69c8e376d857d21e05e5cbb2392",
+    "p20/arm/servo.py": "7da4893eee615a08f06cb9f03ec9c95b629ce9dd72b5f4fc0265b615c7edfe3c",
+    "p20/session.py": "9a8295ebbad882fbecc051258f9382826dc653016046cc0580b428d5b234e656",
+    "p20/walk20.py": "b0e1d0460d54854eeea82cea4238682416ba99db52ebb7365382284c5d8e91b2",
+    "p20/run/cases.json": "c1d5f6812d62f0df1e96065d506134ae3eb00f51c7e1466358f0cd52df36308f",
+    "p20/learn.py": "da2be914b32615b83eafacda31167539cd91f6987488d95b1e8ededd02002b44"
+  }
+}

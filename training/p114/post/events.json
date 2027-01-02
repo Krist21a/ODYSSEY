@@ -1,0 +1,562 @@
+{
+  "rate": 48000,
+  "samples": 1344000,
+  "duration": 28,
+  "channels": 2,
+  "lufs": -22.2,
+  "peak_db": -3.0,
+  "notes": "Procedural nonmusical sound design. Contact timing from the logged 50 Hz rollout. All acoustic levels, ambiences, impulse timbres and reverb are illustrative.",
+  "landings": [
+    {
+      "frame": 88.5,
+      "side": 1,
+      "load_N": 446.8784577564315,
+      "seconds": 3.54,
+      "sample": 169920,
+      "pan": 0.0648,
+      "distance_m": 2.643,
+      "amplitude": 0.16967416701153623,
+      "recent_impulse": false
+    },
+    {
+      "frame": 102.5,
+      "side": 0,
+      "load_N": 322.3550866650261,
+      "seconds": 4.1,
+      "sample": 196800,
+      "pan": 0.1165,
+      "distance_m": 2.805,
+      "amplitude": 0.13728672029301603,
+      "recent_impulse": false
+    },
+    {
+      "frame": 117.0,
+      "side": 1,
+      "load_N": 170.79661030491565,
+      "seconds": 4.68,
+      "sample": 224640,
+      "pan": 0.0505,
+      "distance_m": 2.764,
+      "amplitude": 0.10040462704547262,
+      "recent_impulse": false
+    },
+    {
+      "frame": 130.0,
+      "side": 0,
+      "load_N": 270.5565226863463,
+      "seconds": 5.2,
+      "sample": 249600,
+      "pan": 0.0779,
+      "distance_m": 2.96,
+      "amplitude": 0.12052850361017829,
+      "recent_impulse": false
+    },
+    {
+      "frame": 144.0,
+      "side": 1,
+      "load_N": 251.54613849112755,
+      "seconds": 5.76,
+      "sample": 276480,
+      "pan": 0.0189,
+      "distance_m": 2.919,
+      "amplitude": 0.11735597348824267,
+      "recent_impulse": false
+    },
+    {
+      "frame": 157.5,
+      "side": 0,
+      "load_N": 210.37042070587728,
+      "seconds": 6.3,
+      "sample": 302400,
+      "pan": 0.0299,
+      "distance_m": 3.138,
+      "amplitude": 0.10139017639019535,
+      "recent_impulse": false
+    },
+    {
+      "frame": 170.5,
+      "side": 1,
+      "load_N": 245.27806565768563,
+      "seconds": 6.82,
+      "sample": 327360,
+      "pan": -0.0084,
+      "distance_m": 3.069,
+      "amplitude": 0.11154000388331461,
+      "recent_impulse": false
+    },
+    {
+      "frame": 183.0,
+      "side": 0,
+      "load_N": 269.6278924036369,
+      "seconds": 7.32,
+      "sample": 351360,
+      "pan": 0.0594,
+      "distance_m": 2.46,
+      "amplitude": 0.1362233511739878,
+      "recent_impulse": false
+    },
+    {
+      "frame": 198.5,
+      "side": 1,
+      "load_N": 398.2714955621748,
+      "seconds": 7.94,
+      "sample": 381120,
+      "pan": -0.1064,
+      "distance_m": 2.394,
+      "amplitude": 0.1662083767396141,
+      "recent_impulse": false
+    },
+    {
+      "frame": 211.0,
+      "side": 0,
+      "load_N": 390.27856606421494,
+      "seconds": 8.44,
+      "sample": 405120,
+      "pan": 0.0246,
+      "distance_m": 2.475,
+      "amplitude": 0.1644987494282924,
+      "recent_impulse": false
+    },
+    {
+      "frame": 224.5,
+      "side": 1,
+      "load_N": 247.64576590383155,
+      "seconds": 8.98,
+      "sample": 431040,
+      "pan": -0.1171,
+      "distance_m": 2.426,
+      "amplitude": 0.13044134430744306,
+      "recent_impulse": false
+    },
+    {
+      "frame": 237.0,
+      "side": 0,
+      "load_N": 155.3230553195433,
+      "seconds": 9.48,
+      "sample": 455040,
+      "pan": -0.0177,
+      "distance_m": 2.492,
+      "amplitude": 0.10282336795808772,
+      "recent_impulse": false
+    },
+    {
+      "frame": 243.5,
+      "side": 1,
+      "load_N": 339.1768056374207,
+      "seconds": 9.74,
+      "sample": 467520,
+      "pan": -0.1509,
+      "distance_m": 2.486,
+      "amplitude": 0.1531365425698196,
+      "recent_impulse": false
+    },
+    {
+      "frame": 252.5,
+      "side": 0,
+      "load_N": 425.31064909669027,
+      "seconds": 10.1,
+      "sample": 484800,
+      "pan": -0.0379,
+      "distance_m": 2.545,
+      "amplitude": 0.17025736064129515,
+      "recent_impulse": false
+    },
+    {
+      "frame": 262.0,
+      "side": 1,
+      "load_N": 296.0944802547806,
+      "seconds": 10.48,
+      "sample": 503040,
+      "pan": -0.1634,
+      "distance_m": 2.478,
+      "amplitude": 0.14288642228995085,
+      "recent_impulse": false
+    },
+    {
+      "frame": 272.0,
+      "side": 0,
+      "load_N": 329.03240849768594,
+      "seconds": 10.88,
+      "sample": 522240,
+      "pan": -0.0605,
+      "distance_m": 2.541,
+      "amplitude": 0.14954641402348345,
+      "recent_impulse": false
+    },
+    {
+      "frame": 292.5,
+      "side": 0,
+      "load_N": 171.5376916754199,
+      "seconds": 11.7,
+      "sample": 561600,
+      "pan": -0.0516,
+      "distance_m": 3.243,
+      "amplitude": 0.08912906716812016,
+      "recent_impulse": false
+    },
+    {
+      "frame": 308.0,
+      "side": 1,
+      "load_N": 488.77682503763435,
+      "seconds": 12.32,
+      "sample": 591360,
+      "pan": -0.0765,
+      "distance_m": 3.056,
+      "amplitude": 0.1590369520610097,
+      "recent_impulse": false
+    },
+    {
+      "frame": 322.0,
+      "side": 0,
+      "load_N": 200.03710516028497,
+      "seconds": 12.88,
+      "sample": 618240,
+      "pan": -0.0391,
+      "distance_m": 3.199,
+      "amplitude": 0.09738320904276189,
+      "recent_impulse": false
+    },
+    {
+      "frame": 332.5,
+      "side": 1,
+      "load_N": 348.63534426220053,
+      "seconds": 13.3,
+      "sample": 638400,
+      "pan": -0.0811,
+      "distance_m": 3.118,
+      "amplitude": 0.13183387705750374,
+      "recent_impulse": true
+    },
+    {
+      "frame": 339.0,
+      "side": 0,
+      "load_N": 324.7592933637231,
+      "seconds": 13.56,
+      "sample": 650880,
+      "pan": -0.034,
+      "distance_m": 3.305,
+      "amplitude": 0.12163655197268368,
+      "recent_impulse": true
+    },
+    {
+      "frame": 346.0,
+      "side": 1,
+      "load_N": 429.2830022441634,
+      "seconds": 13.84,
+      "sample": 664320,
+      "pan": -0.0626,
+      "distance_m": 3.13,
+      "amplitude": 0.14617296950021466,
+      "recent_impulse": false
+    },
+    {
+      "frame": 354.5,
+      "side": 0,
+      "load_N": 365.8583446979685,
+      "seconds": 14.18,
+      "sample": 680640,
+      "pan": -0.0428,
+      "distance_m": 3.293,
+      "amplitude": 0.12962515870027094,
+      "recent_impulse": false
+    },
+    {
+      "frame": 363.5,
+      "side": 1,
+      "load_N": 280.0163659934579,
+      "seconds": 14.54,
+      "sample": 697920,
+      "pan": -0.0421,
+      "distance_m": 3.139,
+      "amplitude": 0.11729815731579209,
+      "recent_impulse": false
+    },
+    {
+      "frame": 373.0,
+      "side": 0,
+      "load_N": 414.3860190836616,
+      "seconds": 14.92,
+      "sample": 716160,
+      "pan": -0.0055,
+      "distance_m": 3.332,
+      "amplitude": 0.13690936781467014,
+      "recent_impulse": false
+    },
+    {
+      "frame": 384.5,
+      "side": 1,
+      "load_N": 362.86990191448007,
+      "seconds": 15.38,
+      "sample": 738240,
+      "pan": -0.0061,
+      "distance_m": 3.162,
+      "amplitude": 0.13312125562970448,
+      "recent_impulse": false
+    },
+    {
+      "frame": 396.0,
+      "side": 0,
+      "load_N": 367.0893702569499,
+      "seconds": 15.84,
+      "sample": 760320,
+      "pan": 0.0356,
+      "distance_m": 3.343,
+      "amplitude": 0.1283844555348588,
+      "recent_impulse": false
+    },
+    {
+      "frame": 408.5,
+      "side": 1,
+      "load_N": 351.76788208030496,
+      "seconds": 16.34,
+      "sample": 784320,
+      "pan": 0.0217,
+      "distance_m": 3.175,
+      "amplitude": 0.1306332240214833,
+      "recent_impulse": false
+    },
+    {
+      "frame": 421.0,
+      "side": 0,
+      "load_N": 326.97259074459487,
+      "seconds": 16.84,
+      "sample": 808320,
+      "pan": 0.06,
+      "distance_m": 3.335,
+      "amplitude": 0.12122617597874467,
+      "recent_impulse": false
+    },
+    {
+      "frame": 433.0,
+      "side": 1,
+      "load_N": 296.21540215127703,
+      "seconds": 17.32,
+      "sample": 831360,
+      "pan": 0.0182,
+      "distance_m": 3.199,
+      "amplitude": 0.11898820984640335,
+      "recent_impulse": false
+    },
+    {
+      "frame": 442.5,
+      "side": 0,
+      "load_N": 218.5872839962891,
+      "seconds": 17.7,
+      "sample": 849600,
+      "pan": 0.0289,
+      "distance_m": 3.366,
+      "amplitude": 0.09803929108163269,
+      "recent_impulse": false
+    },
+    {
+      "frame": 484.5,
+      "side": 1,
+      "load_N": 489.5204343508157,
+      "seconds": 19.38,
+      "sample": 930240,
+      "pan": -0.5301,
+      "distance_m": 10.328,
+      "amplitude": 0.05046542458048512,
+      "recent_impulse": false
+    },
+    {
+      "frame": 496.5,
+      "side": 0,
+      "load_N": 490.0951635473664,
+      "seconds": 19.86,
+      "sample": 953280,
+      "pan": -0.5416,
+      "distance_m": 10.529,
+      "amplitude": 0.04976007781791575,
+      "recent_impulse": false
+    },
+    {
+      "frame": 510.5,
+      "side": 1,
+      "load_N": 275.5733580132822,
+      "seconds": 20.42,
+      "sample": 980160,
+      "pan": -0.5255,
+      "distance_m": 10.411,
+      "amplitude": 0.037418954782988643,
+      "recent_impulse": false
+    },
+    {
+      "frame": 522.5,
+      "side": 0,
+      "load_N": 388.64896855830506,
+      "seconds": 20.9,
+      "sample": 1003200,
+      "pan": -0.5375,
+      "distance_m": 10.593,
+      "amplitude": 0.04400880413505784,
+      "recent_impulse": false
+    },
+    {
+      "frame": 534.5,
+      "side": 1,
+      "load_N": 431.2668650533334,
+      "seconds": 21.38,
+      "sample": 1026240,
+      "pan": -0.5079,
+      "distance_m": 10.485,
+      "amplitude": 0.0467675052464952,
+      "recent_impulse": false
+    },
+    {
+      "frame": 547.5,
+      "side": 0,
+      "load_N": 449.3003007070627,
+      "seconds": 21.9,
+      "sample": 1051200,
+      "pan": -0.496,
+      "distance_m": 10.736,
+      "amplitude": 0.046906476779442534,
+      "recent_impulse": false
+    },
+    {
+      "frame": 560.5,
+      "side": 1,
+      "load_N": 379.4271879880219,
+      "seconds": 22.42,
+      "sample": 1076160,
+      "pan": -0.4458,
+      "distance_m": 10.739,
+      "amplitude": 0.04302178814765199,
+      "recent_impulse": false
+    },
+    {
+      "frame": 573.0,
+      "side": 0,
+      "load_N": 389.9829815224223,
+      "seconds": 22.92,
+      "sample": 1100160,
+      "pan": -0.4249,
+      "distance_m": 11.049,
+      "amplitude": 0.042694237583501826,
+      "recent_impulse": false
+    },
+    {
+      "frame": 585.5,
+      "side": 1,
+      "load_N": 428.0019094783702,
+      "seconds": 23.42,
+      "sample": 1124160,
+      "pan": -0.3722,
+      "distance_m": 11.134,
+      "amplitude": 0.04450809045196603,
+      "recent_impulse": false
+    },
+    {
+      "frame": 598.0,
+      "side": 0,
+      "load_N": 414.28867838958604,
+      "seconds": 23.92,
+      "sample": 1148160,
+      "pan": -0.3609,
+      "distance_m": 11.434,
+      "amplitude": 0.0429015537028528,
+      "recent_impulse": false
+    },
+    {
+      "frame": 610.0,
+      "side": 1,
+      "load_N": 306.3416930857485,
+      "seconds": 24.4,
+      "sample": 1171200,
+      "pan": -0.3312,
+      "distance_m": 11.442,
+      "amplitude": 0.03675903485024632,
+      "recent_impulse": false
+    },
+    {
+      "frame": 617.5,
+      "side": 0,
+      "load_N": 278.76267058011837,
+      "seconds": 24.7,
+      "sample": 1185600,
+      "pan": -0.3423,
+      "distance_m": 11.554,
+      "amplitude": 0.034774870128913414,
+      "recent_impulse": false
+    }
+  ],
+  "other": [
+    {
+      "kind": "scenic structure",
+      "time": 2.555,
+      "pan": -0.35
+    },
+    {
+      "kind": "scenic structure",
+      "time": 6.84,
+      "pan": 0.58
+    },
+    {
+      "kind": "scenic structure",
+      "time": 10.61,
+      "pan": -0.65
+    },
+    {
+      "kind": "scenic structure",
+      "time": 19.03,
+      "pan": 0.21
+    },
+    {
+      "kind": "scenic structure",
+      "time": 22.73,
+      "pan": -0.64
+    },
+    {
+      "kind": "inertial pulse",
+      "frame": 327.5,
+      "time": 13.1
+    },
+    {
+      "kind": "wipe",
+      "time": 12.0,
+      "direction": "right to left"
+    },
+    {
+      "kind": "wipe",
+      "time": 16.4,
+      "direction": "left to right"
+    }
+  ],
+  "rms_per_second_db": [
+    -33.44,
+    -27.78,
+    -21.79,
+    -24.39,
+    -25.4,
+    -25.85,
+    -24.98,
+    -23.22,
+    -22.08,
+    -22.6,
+    -20.87,
+    -25.18,
+    -23.61,
+    -17.91,
+    -21.67,
+    -23.08,
+    -23.52,
+    -24.69,
+    -32.14,
+    -23.31,
+    -26.68,
+    -28.19,
+    -26.25,
+    -26.74,
+    -30.19,
+    -40.52,
+    -70.87,
+    -200.0
+  ],
+  "sha256": {
+    "wav": "3716527a4e6f5b1f7353c0be8cd66b7a58097d8bafeca49f94deb5cb3f440a84",
+    "controls": "4acb0880c37ffbd0c0b0fcd0c1892346c3ad71cc00db4bb75ca800a92b909e93",
+    "contacts": "b5a88e4d0665c6f597892e5f93ef886ce2e5ddccfbbf5b34c1c1245104d4ff05",
+    "camera": "f3da44ea34fd511c2a39718509c5ca0479cc2a58412ab1adf394cc1cb8c512fe"
+  }
+}

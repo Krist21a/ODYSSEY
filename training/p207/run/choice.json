@@ -1,0 +1,28 @@
+{
+ "dev": [
+  2172010,
+  2172021,
+  2172200,
+  2172223,
+  2172500,
+  2172519
+ ],
+ "primary": "joint2",
+ "timing_multiplier": 1.0,
+ "initial": "bc",
+ "ppo_epoch": 48,
+ "offline": "agg3",
+ "mix": 0.5,
+ "input": 174,
+ "output": 29,
+ "independent": true,
+ "assistance": 0.0,
+ "dependencies": {
+  "core207.py": "4dcee6c213eb9136a556fc13de00c0366bbbe5b2b6b984ee23385eb18f9df336",
+  "eval207.py": "64758e53b32fe6628891982e804b1075647d6ead9dd8c5f888d176a1297d30c5",
+  "fuse207.py": "c0cdd804b8a9f6404ff8f7516c7f93b1e5744bbd642a1659458a40236abded99",
+  "run\\main\\best.npz": "3156dfe027cd4f38d7c092391f2eeb6dd2e7274cb4377a7c81dc5c31ad964a5f",
+  "run\\agg3.npz": "c071d2be399514131049391256aa66f4d45f4b6f776732393b51484ed94b5557",
+  "run\\frozen.npz": "ae9230d73309333d27d224aff92e594b48a212c98a11d3ee904cd4223bc287b6"
+ }
+}

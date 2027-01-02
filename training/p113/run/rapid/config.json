@@ -1,0 +1,23 @@
+{
+  "stage": "rapid",
+  "id": "rapid",
+  "mod": "rapid113",
+  "pop": 6,
+  "batch": 4,
+  "seed": 113810,
+  "valid": 12,
+  "sigma": 0.71,
+  "interval": 4,
+  "base": "",
+  "mask": "",
+  "task": "rapid",
+  "hashes": {
+    "training\\p113\\train_rapid.py": "5afc7e118158199692f7aa47590480554b785f46ea1058d44db17604392525a3",
+    "training\\p113\\rapid113.py": "ddaeca3d53b74d5961bbc403eff844a747d411f9c6bc5bfac434bc93c1d70668",
+    "training\\p113\\run\\lock.json": "73e02dd8e60023305eed82314631bb402ea6a4739636b87bdbeb0639c2d0efba",
+    "training\\p113\\blend13\\flow.py": "6040649fa4d812270ffa126e0c490610807ccf794ea0d80cfde4b1c0be724756",
+    "training\\p113\\run\\frozen.npz": "97c614a7622f05099f430a5c261a65234d3406d7f6eed38253db4531f409c4b1",
+    "training\\p113\\control\\wbc.py": "2686f3f5a2bf8244dc5df337ae2848a5d404802c36c13249b69185287c3b1592",
+    "training\\p110\\fit110.py": "9fdb2f960091ea9a584d747de395d91fa02ff57e8dbe2ea7ed56c4ea78f40341"
+  }
+}

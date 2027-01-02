@@ -1,0 +1,27 @@
+{
+  "stage": "mpc",
+  "id": "mpc",
+  "mod": "controller113",
+  "pop": 8,
+  "batch": 4,
+  "seed": 113002,
+  "valid": 12,
+  "sigma": 0.57,
+  "interval": 4,
+  "base": "",
+  "mask": "",
+  "task": "mpc",
+  "hashes": {
+    "training\\p113\\train113.py": "c53f844424bc475d59da30f814a5a43af6cf6c89e1b3176e2e2e941d43704512",
+    "training\\p113\\core113.py": "d23cd0294567bd4fcc2c9a9ebb61ab5b54c5c66dc0c3670ecf138b33cff9793c",
+    "training\\p113\\controller113.py": "cf075363d9c419f05ea07f83d9bc4e52df9c77bd255fe5e0c7d80c5b3143ef09",
+    "training\\p113\\control\\mpc.py": "88ef5d8aaf6a7c919749c056f3f5f44590b9cc9e9301b2022af14ce0f672ee76",
+    "training\\p113\\control\\wbc.py": "2686f3f5a2bf8244dc5df337ae2848a5d404802c36c13249b69185287c3b1592",
+    "training\\p113\\run\\reference.npz": "dc4afbb2f2d28128e3f46a825ee0f4deef04a3ba9d05f58db1eaf57d821dad37",
+    "training\\p112\\run\\freeze.json": "22d1c12e4f809131f499dae7a66f6273152f07ac8a3fb5a3b289c33ec3889c69",
+    "training\\p111\\run\\student.npz": "b3fbc2446b70fec41fd3c875d202420d1deff2cd7ebc046df20bcf1d7ebeff92",
+    "training\\p110\\fit110.py": "9fdb2f960091ea9a584d747de395d91fa02ff57e8dbe2ea7ed56c4ea78f40341",
+    "training\\p19\\sim19.py": "7525e30fd71b7592ae7bf8123ff09744df29ade443a952b2811b02bf79855cbc",
+    "ASTERIA\\assets\\unitree_g1\\g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "lock": "initial",
+  "takes_sha256": "4acb0880c37ffbd0c0b0fcd0c1892346c3ad71cc00db4bb75ca800a92b909e93",
+  "checks": [
+    {
+      "shot": "hall",
+      "seed": 9760000,
+      "policy": "transfer",
+      "fingerprint": "8dcc3bb7c6ef9c17ea9b6f47086cbcb858ee570e2ac20f94899fde4934fa31e8",
+      "recorded_states": 392,
+      "sampled": 100,
+      "precise": true
+    },
+    {
+      "shot": "inspection",
+      "seed": 9133012,
+      "policy": "p113",
+      "fingerprint": "a563c2dccba9fd4787627e02cfbed01092449a754016cbb98ef19ec35045a263",
+      "recorded_states": 547,
+      "sampled": 100,
+      "precise": true
+    },
+    {
+      "shot": "recovery",
+      "seed": 9113019,
+      "policy": "p113",
+      "fingerprint": "02764d5149042a49a2830da291a1a883642e8600c1b5d7361f4803e601e4c1c8",
+      "recorded_states": 411,
+      "sampled": 200,
+      "precise": true,
+      "twin": "ea2b18fed3e5e255a37f87f075a8910636fd38ee1b9080a92e8d2678bfbf0a10",
+      "right_touchdown_s": 13.3,
+      "push_s": 13.1,
+      "step_cm": 10.5083219655354
+    },
+    {
+      "shot": "overlook",
+      "seed": 9143002,
+      "policy": "p113",
+      "fingerprint": "1b33900c4c13483aca032035623b514874f28cc506302b211bdc4b8f48dff5ac",
+      "recorded_states": 396,
+      "sampled": 175,
+      "precise": true
+    }
+  ]
+}

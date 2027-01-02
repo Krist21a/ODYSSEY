@@ -1,0 +1,722 @@
+[
+  [
+    {
+      "seed": 2165100,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.023123398511782592,
+      "mu": 0.7672209778703623,
+      "resistance": 0.9132968664045803,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "P205",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165100,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.023123398511782592,
+      "mu": 0.7672209778703623,
+      "resistance": 0.9132968664045803,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165100,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.023123398511782592,
+      "mu": 0.7672209778703623,
+      "resistance": 0.9132968664045803,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "plan",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165100,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.023123398511782592,
+      "mu": 0.7672209778703623,
+      "resistance": 0.9132968664045803,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "imit",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165101,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.00906830852671317,
+      "mu": 0.576288029005885,
+      "resistance": 1.1670085276127804,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "P205",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165101,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.00906830852671317,
+      "mu": 0.576288029005885,
+      "resistance": 1.1670085276127804,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165101,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.00906830852671317,
+      "mu": 0.576288029005885,
+      "resistance": 1.1670085276127804,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "plan",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165101,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.00906830852671317,
+      "mu": 0.576288029005885,
+      "resistance": 1.1670085276127804,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "imit",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165102,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.020261051702531882,
+      "mu": 0.593515283422837,
+      "resistance": 0.7763910893397833,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "P205",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165102,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.020261051702531882,
+      "mu": 0.593515283422837,
+      "resistance": 0.7763910893397833,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165102,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.020261051702531882,
+      "mu": 0.593515283422837,
+      "resistance": 0.7763910893397833,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "plan",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165102,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.020261051702531882,
+      "mu": 0.593515283422837,
+      "resistance": 0.7763910893397833,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "imit",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165103,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.021450949411276565,
+      "mu": 0.5631672298663116,
+      "resistance": 1.2139042374299418,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "P205",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165103,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.021450949411276565,
+      "mu": 0.5631672298663116,
+      "resistance": 1.2139042374299418,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165103,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.021450949411276565,
+      "mu": 0.5631672298663116,
+      "resistance": 1.2139042374299418,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "plan",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165103,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.021450949411276565,
+      "mu": 0.5631672298663116,
+      "resistance": 1.2139042374299418,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "imit",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165104,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.017004056527361432,
+      "mu": 0.7586323194815342,
+      "resistance": 1.3498146758350864,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "P205",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165104,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.017004056527361432,
+      "mu": 0.7586323194815342,
+      "resistance": 1.3498146758350864,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165104,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.017004056527361432,
+      "mu": 0.7586323194815342,
+      "resistance": 1.3498146758350864,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "plan",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165104,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.017004056527361432,
+      "mu": 0.7586323194815342,
+      "resistance": 1.3498146758350864,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "imit",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165105,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.043931241726769064,
+      "mu": 0.46531352451927577,
+      "resistance": 1.0411026310863425,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "P205",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165105,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.043931241726769064,
+      "mu": 0.46531352451927577,
+      "resistance": 1.0411026310863425,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165105,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.043931241726769064,
+      "mu": 0.46531352451927577,
+      "resistance": 1.0411026310863425,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "plan",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165105,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.043931241726769064,
+      "mu": 0.46531352451927577,
+      "resistance": 1.0411026310863425,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "imit",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165106,
+      "group": "regular",
+      "dist": 8.0,
+      "side": 0.02474006943493999,
+      "mu": 0.771923558496086,
+      "resistance": 1.3494238933590998,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "P205",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165106,
+      "group": "regular",
+      "dist": 8.0,
+      "side": 0.02474006943493999,
+      "mu": 0.771923558496086,
+      "resistance": 1.3494238933590998,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165106,
+      "group": "regular",
+      "dist": 8.0,
+      "side": 0.02474006943493999,
+      "mu": 0.771923558496086,
+      "resistance": 1.3494238933590998,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "plan",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165106,
+      "group": "regular",
+      "dist": 8.0,
+      "side": 0.02474006943493999,
+      "mu": 0.771923558496086,
+      "resistance": 1.3494238933590998,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": false,
+      "flat": true
+    },
+    "imit",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165107,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.03566611583943064,
+      "mu": 0.6791187252822313,
+      "resistance": 1.3164462257251568,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "P205",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165107,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.03566611583943064,
+      "mu": 0.6791187252822313,
+      "resistance": 1.3164462257251568,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165107,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.03566611583943064,
+      "mu": 0.6791187252822313,
+      "resistance": 1.3164462257251568,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "plan",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165107,
+      "group": "regular",
+      "dist": 8.0,
+      "side": -0.03566611583943064,
+      "mu": 0.6791187252822313,
+      "resistance": 1.3164462257251568,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.448,
+      "right": true,
+      "flat": true
+    },
+    "imit",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165108,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.004309796740969846,
+      "mu": 0.5526036356143749,
+      "resistance": 1.2197342487213205,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.6,
+      "right": false,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165109,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.0357847585430021,
+      "mu": 0.6802184011026805,
+      "resistance": 0.8918967951681649,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.6,
+      "right": true,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165110,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.02764086436103092,
+      "mu": 0.7373283197833931,
+      "resistance": 0.8107370210015434,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.6,
+      "right": false,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165111,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.0010065762520269778,
+      "mu": 0.6060025444671363,
+      "resistance": 1.0861643938446317,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.6,
+      "right": true,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165112,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.02788991279649576,
+      "mu": 0.7080315361395719,
+      "resistance": 1.164061421257448,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.8,
+      "right": false,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165113,
+      "group": "regular",
+      "dist": 4.0,
+      "side": 0.014416836848940531,
+      "mu": 0.52471212979948,
+      "resistance": 0.899377142651731,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.8,
+      "right": true,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165114,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.027673788336778356,
+      "mu": 0.5037407752072542,
+      "resistance": 0.909878690003826,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.8,
+      "right": false,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ],
+  [
+    {
+      "seed": 2165115,
+      "group": "regular",
+      "dist": 4.0,
+      "side": -0.016496848793158905,
+      "mu": 0.5218827698810139,
+      "resistance": 1.2650682762560979,
+      "g": 9.81,
+      "locked": false,
+      "mode": "idle",
+      "request": 0.8,
+      "right": true,
+      "flat": true
+    },
+    "P206",
+    "flat"
+  ]
+]

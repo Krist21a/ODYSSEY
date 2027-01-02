@@ -1,0 +1,77 @@
+[
+  {
+    "path": "LICENSE",
+    "sha": "6dfdadaa90baa4f7bea7400d3c4e8b9c784ae37f",
+    "size": 1558
+  },
+  {
+    "path": "robots/g1_description/g1_29dof_rev_1_0_with_inspire_hand_DFQ.urdf",
+    "sha": "2a01ea0f4013cc1ecfcc303be893c08a231912fc",
+    "size": 57670
+  },
+  {
+    "path": "robots/g1_description/meshes/Link11_R.STL",
+    "sha": "30817a810af3469520afab935158d05268a63857",
+    "size": 46884
+  },
+  {
+    "path": "robots/g1_description/meshes/Link12_R.STL",
+    "sha": "137dbdef74c81d467315004606661eec5f080c52",
+    "size": 921984
+  },
+  {
+    "path": "robots/g1_description/meshes/Link13_R.STL",
+    "sha": "a42829f745e6e21e5b1f6e29461f272d946f76d0",
+    "size": 483284
+  },
+  {
+    "path": "robots/g1_description/meshes/Link14_R.STL",
+    "sha": "13f98f89442f302dee9bd8fb10e5ae328477b836",
+    "size": 155584
+  },
+  {
+    "path": "robots/g1_description/meshes/Link15_R.STL",
+    "sha": "cbfc7110e2ec9d422707f8d64dcd92832617fe37",
+    "size": 411884
+  },
+  {
+    "path": "robots/g1_description/meshes/Link16_R.STL",
+    "sha": "0cf0f8d1d9940fe4df85ad7362ea1e5fe447cba5",
+    "size": 335484
+  },
+  {
+    "path": "robots/g1_description/meshes/Link17_R.STL",
+    "sha": "3f630a3034b54e87fe7d8ef31e69e790808ae30a",
+    "size": 411884
+  },
+  {
+    "path": "robots/g1_description/meshes/Link18_R.STL",
+    "sha": "ebc2616fd29e00ebae9443177e8c8a5416680a72",
+    "size": 182984
+  },
+  {
+    "path": "robots/g1_description/meshes/Link19_R.STL",
+    "sha": "5c3703ec21f9e59fb6ca799952b8892789262197",
+    "size": 411884
+  },
+  {
+    "path": "robots/g1_description/meshes/Link20_R.STL",
+    "sha": "5fed852fb99f8dd6fd1a834072dd4ef6cfa52590",
+    "size": 334784
+  },
+  {
+    "path": "robots/g1_description/meshes/Link21_R.STL",
+    "sha": "d4710f126083ab138a82f0b52f27c02d107c79b9",
+    "size": 411884
+  },
+  {
+    "path": "robots/g1_description/meshes/Link22_R.STL",
+    "sha": "c2cf58b3d22f64adc41934b2d4c2d13f1b0dc3e4",
+    "size": 416484
+  },
+  {
+    "path": "robots/g1_description/meshes/R_hand_base_link.STL",
+    "sha": "3478a981c4c0c6177e624cc14b3a30280da13590",
+    "size": 1472384
+  }
+]

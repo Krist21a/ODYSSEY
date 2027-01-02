@@ -1,0 +1,29 @@
+{
+  "camera_sha256": "f3da44ea34fd511c2a39718509c5ca0479cc2a58412ab1adf394cc1cb8c512fe",
+  "tests": {
+    "75": {
+      "centerline_segments": 1600,
+      "centerline_intersections": [],
+      "sightline_probes": 300,
+      "sightline_intersections": []
+    },
+    "175": {
+      "centerline_segments": 1600,
+      "centerline_intersections": [],
+      "sightline_probes": 300,
+      "sightline_intersections": []
+    },
+    "275": {
+      "centerline_segments": 3200,
+      "centerline_intersections": [],
+      "sightline_probes": 600,
+      "sightline_intersections": []
+    },
+    "475": {
+      "centerline_segments": 2800,
+      "centerline_intersections": [],
+      "sightline_probes": 525,
+      "sightline_intersections": []
+    }
+  }
+}

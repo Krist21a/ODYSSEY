@@ -1,0 +1,546 @@
+[
+  [
+    {
+      "seed": 2165200,
+      "group": "regular",
+      "dist": 2.237254624366134,
+      "side": -0.032,
+      "mu": 0.6600766764154892,
+      "resistance": 0.9806698353080676,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": true
+    },
+    "P206",
+    "factor/0_-1_0"
+  ],
+  [
+    {
+      "seed": 2165200,
+      "group": "regular",
+      "dist": 2.237254624366134,
+      "side": -0.032,
+      "mu": 0.6600766764154892,
+      "resistance": 0.9806698353080676,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": false
+    },
+    "P206",
+    "factor/0_-1_1"
+  ],
+  [
+    {
+      "seed": 2165200,
+      "group": "regular",
+      "dist": 2.237254624366134,
+      "side": 0.032,
+      "mu": 0.6600766764154892,
+      "resistance": 0.9806698353080676,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": true
+    },
+    "P206",
+    "factor/0_1_0"
+  ],
+  [
+    {
+      "seed": 2165200,
+      "group": "regular",
+      "dist": 2.237254624366134,
+      "side": 0.032,
+      "mu": 0.6600766764154892,
+      "resistance": 0.9806698353080676,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": false
+    },
+    "P206",
+    "factor/0_1_1"
+  ],
+  [
+    {
+      "seed": 2165200,
+      "group": "regular",
+      "dist": 2.237254624366134,
+      "side": -0.032,
+      "mu": 0.6600766764154892,
+      "resistance": 0.9806698353080676,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": true
+    },
+    "P206",
+    "factor/1_-1_0"
+  ],
+  [
+    {
+      "seed": 2165200,
+      "group": "regular",
+      "dist": 2.237254624366134,
+      "side": -0.032,
+      "mu": 0.6600766764154892,
+      "resistance": 0.9806698353080676,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": false
+    },
+    "P206",
+    "factor/1_-1_1"
+  ],
+  [
+    {
+      "seed": 2165200,
+      "group": "regular",
+      "dist": 2.237254624366134,
+      "side": 0.032,
+      "mu": 0.6600766764154892,
+      "resistance": 0.9806698353080676,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": true
+    },
+    "P206",
+    "factor/1_1_0"
+  ],
+  [
+    {
+      "seed": 2165200,
+      "group": "regular",
+      "dist": 2.237254624366134,
+      "side": 0.032,
+      "mu": 0.6600766764154892,
+      "resistance": 0.9806698353080676,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": false
+    },
+    "P206",
+    "factor/1_1_1"
+  ],
+  [
+    {
+      "seed": 2165201,
+      "group": "regular",
+      "dist": 2.2712166228912793,
+      "side": -0.032,
+      "mu": 0.5476912134040741,
+      "resistance": 0.7549566607995987,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": true
+    },
+    "P206",
+    "factor/0_-1_0"
+  ],
+  [
+    {
+      "seed": 2165201,
+      "group": "regular",
+      "dist": 2.2712166228912793,
+      "side": -0.032,
+      "mu": 0.5476912134040741,
+      "resistance": 0.7549566607995987,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": false
+    },
+    "P206",
+    "factor/0_-1_1"
+  ],
+  [
+    {
+      "seed": 2165201,
+      "group": "regular",
+      "dist": 2.2712166228912793,
+      "side": 0.032,
+      "mu": 0.5476912134040741,
+      "resistance": 0.7549566607995987,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": true
+    },
+    "P206",
+    "factor/0_1_0"
+  ],
+  [
+    {
+      "seed": 2165201,
+      "group": "regular",
+      "dist": 2.2712166228912793,
+      "side": 0.032,
+      "mu": 0.5476912134040741,
+      "resistance": 0.7549566607995987,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": false
+    },
+    "P206",
+    "factor/0_1_1"
+  ],
+  [
+    {
+      "seed": 2165201,
+      "group": "regular",
+      "dist": 2.2712166228912793,
+      "side": -0.032,
+      "mu": 0.5476912134040741,
+      "resistance": 0.7549566607995987,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": true
+    },
+    "P206",
+    "factor/1_-1_0"
+  ],
+  [
+    {
+      "seed": 2165201,
+      "group": "regular",
+      "dist": 2.2712166228912793,
+      "side": -0.032,
+      "mu": 0.5476912134040741,
+      "resistance": 0.7549566607995987,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": false
+    },
+    "P206",
+    "factor/1_-1_1"
+  ],
+  [
+    {
+      "seed": 2165201,
+      "group": "regular",
+      "dist": 2.2712166228912793,
+      "side": 0.032,
+      "mu": 0.5476912134040741,
+      "resistance": 0.7549566607995987,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": true
+    },
+    "P206",
+    "factor/1_1_0"
+  ],
+  [
+    {
+      "seed": 2165201,
+      "group": "regular",
+      "dist": 2.2712166228912793,
+      "side": 0.032,
+      "mu": 0.5476912134040741,
+      "resistance": 0.7549566607995987,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": false
+    },
+    "P206",
+    "factor/1_1_1"
+  ],
+  [
+    {
+      "seed": 2165202,
+      "group": "regular",
+      "dist": 2.2167578365237044,
+      "side": -0.032,
+      "mu": 0.6355068707502152,
+      "resistance": 0.9084747186678259,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": true
+    },
+    "P206",
+    "factor/0_-1_0"
+  ],
+  [
+    {
+      "seed": 2165202,
+      "group": "regular",
+      "dist": 2.2167578365237044,
+      "side": -0.032,
+      "mu": 0.6355068707502152,
+      "resistance": 0.9084747186678259,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": false
+    },
+    "P206",
+    "factor/0_-1_1"
+  ],
+  [
+    {
+      "seed": 2165202,
+      "group": "regular",
+      "dist": 2.2167578365237044,
+      "side": 0.032,
+      "mu": 0.6355068707502152,
+      "resistance": 0.9084747186678259,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": true
+    },
+    "P206",
+    "factor/0_1_0"
+  ],
+  [
+    {
+      "seed": 2165202,
+      "group": "regular",
+      "dist": 2.2167578365237044,
+      "side": 0.032,
+      "mu": 0.6355068707502152,
+      "resistance": 0.9084747186678259,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": false
+    },
+    "P206",
+    "factor/0_1_1"
+  ],
+  [
+    {
+      "seed": 2165202,
+      "group": "regular",
+      "dist": 2.2167578365237044,
+      "side": -0.032,
+      "mu": 0.6355068707502152,
+      "resistance": 0.9084747186678259,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": true
+    },
+    "P206",
+    "factor/1_-1_0"
+  ],
+  [
+    {
+      "seed": 2165202,
+      "group": "regular",
+      "dist": 2.2167578365237044,
+      "side": -0.032,
+      "mu": 0.6355068707502152,
+      "resistance": 0.9084747186678259,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": false
+    },
+    "P206",
+    "factor/1_-1_1"
+  ],
+  [
+    {
+      "seed": 2165202,
+      "group": "regular",
+      "dist": 2.2167578365237044,
+      "side": 0.032,
+      "mu": 0.6355068707502152,
+      "resistance": 0.9084747186678259,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": true
+    },
+    "P206",
+    "factor/1_1_0"
+  ],
+  [
+    {
+      "seed": 2165202,
+      "group": "regular",
+      "dist": 2.2167578365237044,
+      "side": 0.032,
+      "mu": 0.6355068707502152,
+      "resistance": 0.9084747186678259,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": false
+    },
+    "P206",
+    "factor/1_1_1"
+  ],
+  [
+    {
+      "seed": 2165203,
+      "group": "regular",
+      "dist": 2.2708620795074808,
+      "side": -0.032,
+      "mu": 0.5168177416136844,
+      "resistance": 1.0025628119427852,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": true
+    },
+    "P206",
+    "factor/0_-1_0"
+  ],
+  [
+    {
+      "seed": 2165203,
+      "group": "regular",
+      "dist": 2.2708620795074808,
+      "side": -0.032,
+      "mu": 0.5168177416136844,
+      "resistance": 1.0025628119427852,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": false
+    },
+    "P206",
+    "factor/0_-1_1"
+  ],
+  [
+    {
+      "seed": 2165203,
+      "group": "regular",
+      "dist": 2.2708620795074808,
+      "side": 0.032,
+      "mu": 0.5168177416136844,
+      "resistance": 1.0025628119427852,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": true
+    },
+    "P206",
+    "factor/0_1_0"
+  ],
+  [
+    {
+      "seed": 2165203,
+      "group": "regular",
+      "dist": 2.2708620795074808,
+      "side": 0.032,
+      "mu": 0.5168177416136844,
+      "resistance": 1.0025628119427852,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": false,
+      "noarm": false
+    },
+    "P206",
+    "factor/0_1_1"
+  ],
+  [
+    {
+      "seed": 2165203,
+      "group": "regular",
+      "dist": 2.2708620795074808,
+      "side": -0.032,
+      "mu": 0.5168177416136844,
+      "resistance": 1.0025628119427852,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": true
+    },
+    "P206",
+    "factor/1_-1_0"
+  ],
+  [
+    {
+      "seed": 2165203,
+      "group": "regular",
+      "dist": 2.2708620795074808,
+      "side": -0.032,
+      "mu": 0.5168177416136844,
+      "resistance": 1.0025628119427852,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": false
+    },
+    "P206",
+    "factor/1_-1_1"
+  ],
+  [
+    {
+      "seed": 2165203,
+      "group": "regular",
+      "dist": 2.2708620795074808,
+      "side": 0.032,
+      "mu": 0.5168177416136844,
+      "resistance": 1.0025628119427852,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": true
+    },
+    "P206",
+    "factor/1_1_0"
+  ],
+  [
+    {
+      "seed": 2165203,
+      "group": "regular",
+      "dist": 2.2708620795074808,
+      "side": 0.032,
+      "mu": 0.5168177416136844,
+      "resistance": 1.0025628119427852,
+      "g": 9.81,
+      "locked": false,
+      "mode": "work",
+      "right": true,
+      "noarm": false
+    },
+    "P206",
+    "factor/1_1_1"
+  ]
+]

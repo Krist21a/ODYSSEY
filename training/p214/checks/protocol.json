@@ -1,0 +1,20 @@
+{
+  "sampling": "One measured contact set per 2 ms step, before any post-step forward kinematics. Thresholds fixed for both tapes.",
+  "units": "m, rad, s, N, N s and J. Times since dynamics reset.",
+  "loaded_digit_N": 0.065,
+  "max_normal_dot": -0.8,
+  "min_contact_span_m": 0.003,
+  "min_axial_alignment": 0.65,
+  "pinch_min_contiguous_samples": 25,
+  "pinch_min_net_progress_rad": 0.01,
+  "pinch": "Distinct digits simultaneously loaded on the lever control. Require opposing normals and normals pointing toward one another along the contact chord. Strong evidence additionally requires >=50 ms uninterrupted on one pair, net advance >=0.010 rad and positive mechanical work by those digits in that interval. Report thumb pair separately. Multiple contacts on one side do not qualify.",
+  "separate_assist": "Report a distinct third digit doing positive forward work while an opposing pair is held. A net-driving pair and an assisting finger may coexist. Strong assisted motion uses the same 50 ms and .01 rad thresholds.",
+  "faces": "Contact point and inward normal additionally expressed in the target geom frame. An opposed-face tag checks opposite outer sides on the same principal axis separately from the main chord test.",
+  "work": "Sum of measured contact wrenches from the loaded pair projected on the physical hinge, integrated against measured forward angular displacement. Excludes palm, other digits and gravity. Positive work is necessary here but not proof of force closure.",
+  "aggregate_face": "Second, controller-compatible metric. Sum thumb contacts against the underside and other finger contacts on top of the original pad with |z|>0.037 m, |nz|>0.80. Require both sums >0.065 N. Pooled load may include changes of partner, and does not suffice for the strict pinch test.",
+  "release": "All cabinet-to-hand contacts absent for final 1 s and wrist origins >=55 mm behind cabinet origin. Report minimum final geometric separation separately.",
+  "stability": "Free base, no fall (z >=.58 m, tilt <=.78 rad), final 50 control samples bilateral support >=96%, max horizontal speed <.085 m/s and tilt <.15 rad.",
+  "power": "P116 interlock. Door contact and lever contact each need >=0.065 N, >=0.001 N s and >=4 ms. Lever contact gated by door opening >=.55 rad. Demand 70 successive samples with opening >=.55 rad, lever >=.414 rad and speed <.45 rad/s.",
+  "load": "Peak and impulse use sum of positive contact normal forces per physics tick, including opposing grip forces; not their cancelling vector resultant.",
+  "limits": "This measures an object fixed to a hinge, not retention of a free object. No grasp claim based solely on an electrical latch or contact count."
+}

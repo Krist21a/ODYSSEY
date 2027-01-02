@@ -17,3 +17,9 @@ training/ppo.py -text
 *.npy binary
 training/p16/**/*.py -text
 training/p16/run/** -text
+
+# Keep release manifests, models and recorded simulation inputs byte-exact.
+training/p214/** -text
+training/p215/** -text
+films/AfterTwelveYears_II/** -text
+*.wav binary

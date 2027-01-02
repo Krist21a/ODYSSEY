@@ -1,0 +1,16 @@
+{
+  "online_balance_control_ticks": 804,
+  "exact": true,
+  "repeat_max_errors": {
+    "ctrl2": 0.0,
+    "qpos": 0.0,
+    "qvel": 0.0,
+    "device2": 0.0,
+    "contacts2": 0.0,
+    "power2": 0.0,
+    "grip2": 0.0
+  },
+  "take": "434381132993a71ed686bb80e103289004da3500d5ff7a48ada3ddfc64160856",
+  "baseline": "22cf6b12a72e893fb0c34e72eb202a719dc834a3a454615578b1a6445218136b",
+  "balance": "ec0fa3427be3599f92118a2068d6f5bf8588fe4417aed18bbbbbd83d6949f6a7"
+}

@@ -1,0 +1,8 @@
+{
+  "seed": 61603,
+  "config": {
+    "early": false
+  },
+  "sha": "b90c6c3c6349840d59cc8f78bfc748bdcb886df34a8c1d608310778f1a58dd32",
+  "criterion": "success count then mean reward, 8 development episodes"
+}

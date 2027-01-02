@@ -1,0 +1,42 @@
+{
+  "normal_active": {
+    "seed": 2532300,
+    "condition": "normal",
+    "samples": 922,
+    "physics_steps": 9210,
+    "exact": true,
+    "peak": 5.2986930254965365
+  },
+  "locked_active": {
+    "seed": 2532300,
+    "condition": "locked",
+    "samples": 904,
+    "physics_steps": 9030,
+    "exact": true,
+    "peak": 4.546359622518535
+  },
+  "ood_active": {
+    "seed": 2532300,
+    "condition": "ood",
+    "samples": 922,
+    "physics_steps": 9210,
+    "exact": true,
+    "peak": 9.579945556837384
+  },
+  "damping_active": {
+    "seed": 2532300,
+    "condition": "damping",
+    "samples": 922,
+    "physics_steps": 9210,
+    "exact": true,
+    "peak": 7.378772098193741
+  },
+  "ood_fixed": {
+    "seed": 2532300,
+    "condition": "ood",
+    "samples": 937,
+    "physics_steps": 9360,
+    "exact": true,
+    "peak": 5.291668621009363
+  }
+}

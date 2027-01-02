@@ -1,0 +1,435 @@
+{
+  "upstream": "https://mocap.cs.cmu.edu/",
+  "faq": "https://mocap.cs.cmu.edu/faqs.php",
+  "mirror": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/",
+  "credit": "Carnegie Mellon University Graphics Lab Motion Capture Database. NSF EIA-0196217. BVH conversion by Bruce Hahne.",
+  "joint_map": {
+    "pelvis": "Hips",
+    "left_hip": "LeftUpLeg",
+    "left_knee": "LeftLeg",
+    "left_ankle": "LeftFoot",
+    "left_toe": "LeftToeBase",
+    "right_hip": "RightUpLeg",
+    "right_knee": "RightLeg",
+    "right_ankle": "RightFoot",
+    "right_toe": "RightToeBase",
+    "chest": "Spine1",
+    "head": "Head",
+    "left_shoulder": "LeftArm",
+    "left_elbow": "LeftForeArm",
+    "left_wrist": "LeftHand",
+    "right_shoulder": "RightArm",
+    "right_elbow": "RightForeArm",
+    "right_wrist": "RightHand"
+  },
+  "fps": 120.0,
+  "scale_m": 0.05644444444444444,
+  "sources": [
+    {
+      "id": "07_04",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/007/07_04.bvh",
+      "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=7&trinum=4",
+      "raw_sha256": "320fceb9f8269b8d44f5142385e98e236eccc24cee3728d8227a4933abb82564",
+      "bytes": 342561,
+      "header_dt": 0.0083333,
+      "count": 449,
+      "seconds": 3.7416666666666667,
+      "last_sample_s": 3.7333333333333334,
+      "rate_hz": 120.0,
+      "median_step_cadence_spm": 83.23699421965318,
+      "step_extrema": [
+        [
+          60,
+          1
+        ],
+        [
+          152,
+          -1
+        ],
+        [
+          236,
+          1
+        ],
+        [
+          325,
+          -1
+        ],
+        [
+          407,
+          1
+        ]
+      ],
+      "yaw_change_deg": -12.309159333200522,
+      "pelvis_median_height_m": 0.9431866666666667,
+      "pelvis_net_m": 3.4674532921704504,
+      "median_horizontal_speed_mps": 0.9144316890333913,
+      "end_speed_mps": 0.9898410630498717,
+      "toe_low_p05_m": 0.010824722068001265,
+      "max_bone_length_error_m": 2.0053094987007271e-16,
+      "description": "slow walk"
+    },
+    {
+      "id": "07_05",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/007/07_05.bvh",
+      "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=7&trinum=5",
+      "raw_sha256": "9931ac3f7582786117876b64afb2f73a9ef45776d81ff3460c861a9d7d82ae1e",
+      "bytes": 393766,
+      "header_dt": 0.0083333,
+      "count": 517,
+      "seconds": 4.308333333333334,
+      "last_sample_s": 4.3,
+      "rate_hz": 120.0,
+      "median_step_cadence_spm": 76.59574468085107,
+      "step_extrema": [
+        [
+          36,
+          1
+        ],
+        [
+          136,
+          -1
+        ],
+        [
+          230,
+          1
+        ],
+        [
+          323,
+          -1
+        ],
+        [
+          413,
+          1
+        ],
+        [
+          510,
+          -1
+        ]
+      ],
+      "yaw_change_deg": 3.5430057857129063,
+      "pelvis_median_height_m": 0.9395572888888889,
+      "pelvis_net_m": 4.158933679134097,
+      "median_horizontal_speed_mps": 0.9408938620467101,
+      "end_speed_mps": 0.9606645739005468,
+      "toe_low_p05_m": 0.015147171846412283,
+      "max_bone_length_error_m": 2.506636873375909e-16,
+      "description": "slow walk"
+    },
+    {
+      "id": "08_04",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/008/08_04.bvh",
+      "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=8&trinum=4",
+      "raw_sha256": "1acf07634f97a864cb764f4adf22e5ef950ccff32748ea2f62b772bd81010176",
+      "bytes": 366587,
+      "header_dt": 0.0083333,
+      "count": 484,
+      "seconds": 4.033333333333333,
+      "last_sample_s": 4.025,
+      "rate_hz": 120.0,
+      "median_step_cadence_spm": 91.13924050632912,
+      "step_extrema": [
+        [
+          43,
+          1
+        ],
+        [
+          122,
+          -1
+        ],
+        [
+          201,
+          1
+        ],
+        [
+          280,
+          -1
+        ],
+        [
+          360,
+          1
+        ],
+        [
+          438,
+          -1
+        ]
+      ],
+      "yaw_change_deg": 0.5216466485538697,
+      "pelvis_median_height_m": 0.9046492222222222,
+      "pelvis_net_m": 4.23212224566366,
+      "median_horizontal_speed_mps": 1.0290046717318622,
+      "end_speed_mps": 1.019043549200314,
+      "toe_low_p05_m": -0.021445189133410123,
+      "max_bone_length_error_m": 2.506636873375909e-16,
+      "description": "slow walk"
+    },
+    {
+      "id": "113_21",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/113/113_21.bvh",
+      "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=113&trinum=21",
+      "raw_sha256": "127c9364e77f6a8eb4197a4d58959f71758072a4db2f05e0360464aef16ce57a",
+      "bytes": 1040156,
+      "header_dt": 0.0083333,
+      "count": 1367,
+      "seconds": 11.391666666666667,
+      "last_sample_s": 11.383333333333333,
+      "rate_hz": 120.0,
+      "median_step_cadence_spm": null,
+      "step_extrema": [],
+      "yaw_change_deg": 4.220344103843295,
+      "pelvis_median_height_m": 0.8985899111111111,
+      "pelvis_net_m": 0.07826303930498957,
+      "median_horizontal_speed_mps": 0.08264876921298295,
+      "end_speed_mps": 0.040563292931615993,
+      "toe_low_p05_m": -0.0027982726519991926,
+      "max_bone_length_error_m": 2.7573005607134996e-16,
+      "description": "Standing Still"
+    },
+    {
+      "id": "131_01",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/131/131_01.bvh",
+      "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=131&trinum=1",
+      "raw_sha256": "e47227654ec5d4d909ddcf6d42adf9bce70a41a35a54e66d83f413c69c350a9c",
+      "bytes": 755317,
+      "header_dt": 0.0083333,
+      "count": 994,
+      "seconds": 8.283333333333333,
+      "last_sample_s": 8.275,
+      "rate_hz": 120.0,
+      "median_step_cadence_spm": 146.9387755102041,
+      "step_extrema": [
+        [
+          126,
+          1
+        ],
+        [
+          169,
+          -1
+        ],
+        [
+          206,
+          1
+        ],
+        [
+          259,
+          -1
+        ],
+        [
+          301,
+          1
+        ],
+        [
+          350,
+          -1
+        ],
+        [
+          444,
+          -1
+        ],
+        [
+          558,
+          1
+        ],
+        [
+          633,
+          -1
+        ],
+        [
+          699,
+          1
+        ],
+        [
+          737,
+          -1
+        ],
+        [
+          769,
+          1
+        ],
+        [
+          879,
+          -1
+        ],
+        [
+          960,
+          -1
+        ]
+      ],
+      "yaw_change_deg": -11.011164523090102,
+      "pelvis_median_height_m": 0.9109935777777778,
+      "pelvis_net_m": 2.594113558069925,
+      "median_horizontal_speed_mps": 0.42929083252865496,
+      "end_speed_mps": 0.08889468076610708,
+      "toe_low_p05_m": 0.04285697177907055,
+      "max_bone_length_error_m": 2.506636873375909e-16,
+      "description": "Start Walk Stop"
+    },
+    {
+      "id": "16_27",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/016/16_27.bvh",
+      "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=16&trinum=27",
+      "raw_sha256": "055425eeeb11f4808aed57546fe0a4e2fbd9a392da35062dbf3d634d38dbc3de",
+      "bytes": 185824,
+      "header_dt": 0.0083333,
+      "count": 243,
+      "seconds": 2.025,
+      "last_sample_s": 2.0166666666666666,
+      "rate_hz": 120.0,
+      "median_step_cadence_spm": 141.1764705882353,
+      "step_extrema": [
+        [
+          48,
+          1
+        ],
+        [
+          99,
+          -1
+        ],
+        [
+          150,
+          1
+        ],
+        [
+          209,
+          -1
+        ]
+      ],
+      "yaw_change_deg": 84.6164376335434,
+      "pelvis_median_height_m": 0.9554859111111111,
+      "pelvis_net_m": 2.7195620724256657,
+      "median_horizontal_speed_mps": 1.529269759073112,
+      "end_speed_mps": 1.6245918010982048,
+      "toe_low_p05_m": 0.030403288464497198,
+      "max_bone_length_error_m": 2.506636873375909e-16,
+      "description": "walk, 90-degree left turn"
+    },
+    {
+      "id": "16_29",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/016/16_29.bvh",
+      "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=16&trinum=29",
+      "raw_sha256": "822dcec096524955010e51716008d80a456ab8df5f295c3c563114e6fe3f150d",
+      "bytes": 216007,
+      "header_dt": 0.0083333,
+      "count": 282,
+      "seconds": 2.35,
+      "last_sample_s": 2.341666666666667,
+      "rate_hz": 120.0,
+      "median_step_cadence_spm": 127.43362831858407,
+      "step_extrema": [
+        [
+          43,
+          1
+        ],
+        [
+          98,
+          -1
+        ],
+        [
+          154,
+          1
+        ],
+        [
+          213,
+          -1
+        ],
+        [
+          270,
+          1
+        ]
+      ],
+      "yaw_change_deg": -104.00214853386322,
+      "pelvis_median_height_m": 0.9487803111111112,
+      "pelvis_net_m": 2.6876900321384216,
+      "median_horizontal_speed_mps": 1.4235510647552676,
+      "end_speed_mps": 1.410413531980578,
+      "toe_low_p05_m": 0.03182683684637744,
+      "max_bone_length_error_m": 2.0053094987007271e-16,
+      "description": "walk, 90-degree right turn"
+    },
+    {
+      "id": "16_33",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/016/16_33.bvh",
+      "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=16&trinum=33",
+      "raw_sha256": "e4600cd3ab9bc61ce24d15fd40d07bcd1e8782c0bccc5899a4e8bdc12c97d240",
+      "bytes": 216222,
+      "header_dt": 0.0083333,
+      "count": 285,
+      "seconds": 2.375,
+      "last_sample_s": 2.3666666666666667,
+      "rate_hz": 120.0,
+      "median_step_cadence_spm": 103.59712230215828,
+      "step_extrema": [
+        [
+          11,
+          -1
+        ],
+        [
+          81,
+          1
+        ],
+        [
+          150,
+          -1
+        ]
+      ],
+      "yaw_change_deg": -1.2667574482617854,
+      "pelvis_median_height_m": 0.9875576444444444,
+      "pelvis_net_m": 1.6724482511503638,
+      "median_horizontal_speed_mps": 0.8973134496692781,
+      "end_speed_mps": 0.06760105306285999,
+      "toe_low_p05_m": 0.031567774698297225,
+      "max_bone_length_error_m": 2.0053094987007271e-16,
+      "description": "slow walk, stop"
+    },
+    {
+      "id": "82_08",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/082/82_08.bvh",
+      "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=82&trinum=8",
+      "raw_sha256": "5f3e7cbbd18456914f94f1e87d2da8515361e325467f86e06b0011ba201045de",
+      "bytes": 1276110,
+      "header_dt": 0.0083333,
+      "count": 1699,
+      "seconds": 14.158333333333333,
+      "last_sample_s": 14.15,
+      "rate_hz": 120.0,
+      "median_step_cadence_spm": 90.56603773584906,
+      "step_extrema": [
+        [
+          1139,
+          -1
+        ],
+        [
+          1233,
+          1
+        ],
+        [
+          1313,
+          -1
+        ],
+        [
+          1391,
+          1
+        ],
+        [
+          1470,
+          -1
+        ],
+        [
+          1550,
+          1
+        ],
+        [
+          1629,
+          -1
+        ]
+      ],
+      "yaw_change_deg": 3.400528017001903,
+      "pelvis_median_height_m": 0.8998881333333333,
+      "pelvis_net_m": 3.889587632607016,
+      "median_horizontal_speed_mps": 0.024461347445453703,
+      "end_speed_mps": 0.36655676687119143,
+      "toe_low_p05_m": -0.006641751068110114,
+      "max_bone_length_error_m": 2.506636873375909e-16,
+      "description": "stand still; casual walk forward"
+    }
+  ]
+}

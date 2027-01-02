@@ -1,0 +1,50 @@
+"""Paired release with upstream controller dependencies."""
+from pathlib import Path
+import sys,json,hashlib,shutil
+from zipfile import ZipFile,ZIP_DEFLATED,ZIP_STORED
+NEW=Path(__file__).resolve().parent;P=NEW.parent/'p201';T=P.parent;R=T.parent
+def sha(p):
+    with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+def payload():
+    with ZipFile(R/'ASTERIA_G1_P204_P210.zip') as z:
+        upstream=json.loads(z.read('SHA256.json'))
+    for name,h in upstream.items():
+        p=R/name
+        if name.startswith('training/p204/') and not (name.endswith('.py') or name in ['training/p204/lab/README.md','training/p204/run/frozen.npz','training/p204/run/selection.json','training/p204/run/protocol.json'] or name.startswith('training/p204/run/net')):continue
+        if name.startswith('training/p210/') and not (name.endswith('.py') or name.startswith('training/p210/run/models/') or name.startswith('training/p210/cross/traces/') and 'P204_normal_old' in name):continue
+        assert sha(p)==h,name
+        yield p
+    for base in (NEW,T/'p211'):
+        for p in base.rglob('*'):
+            if not p.is_file():continue
+            rel=p.relative_to(base)
+            if set(rel.parts)&{'smoke','__pycache__','cache','preview','scratch','draft','partial','startup'}:continue
+            if p.name.startswith(('test_','study.','draft_')) and 'film' in rel.parts:continue
+            if p.name in ('prefetch.py',) or p.suffix in ('.tmp','.part','.pyc','.bak','.sqlite','.sqlite-journal') or '.working.' in p.name:continue
+            yield p
+def run():
+    files={p.relative_to(R).as_posix():p for p in payload()}
+    if '--inputs' in sys.argv:
+        x={k:sha(p) for k,p in files.items() if not k.startswith(('training/p205/','training/p211/'))}
+        (NEW/'upstream.json').write_text(json.dumps(x,indent=2),encoding='utf8')
+        print(len(x));return
+    for k,p in files.items():assert p.is_file() and p.resolve().is_relative_to(R),k
+    if '--smoke' in sys.argv:
+        for key,p in files.items():
+            q=NEW/'smoke'/key
+            q.parent.mkdir(exist_ok=True,parents=True)
+            if not q.exists() or sha(q)!=sha(p):shutil.copyfile(p,q)
+        print(len(files));return
+    dest=R/'ASTERIA_G1_P205_P211.zip'
+    assert 'training/p205/README.md' in files and 'training/p211/README.md' in files
+    checks={}
+    with ZipFile(dest,'x',allowZip64=True) as z:
+        for name,p in sorted(files.items()):
+            checks[name]=sha(p)
+            z.write(p,name,compress_type=ZIP_STORED if p.suffix in ('.npz','.mp4','.jpg') else ZIP_DEFLATED)
+        z.writestr('SHA256.json',json.dumps(checks,indent=2),compress_type=ZIP_DEFLATED)
+    with ZipFile(dest) as z:
+        assert len(z.namelist())==len(checks)+1 and json.loads(z.read('SHA256.json'))==checks
+        for n,digest in checks.items():assert hashlib.sha256(z.read(n)).hexdigest()==digest
+    print(len(checks),dest.stat().st_size,sha(dest))
+if __name__=='__main__':run()

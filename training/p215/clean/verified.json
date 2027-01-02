@@ -1,0 +1,12 @@
+{
+ "muJoCo": "3.3.7",
+ "numpy": "2.2.6",
+ "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+ "git_objects": 15,
+ "exact_replay": true,
+ "gait_ticks": 804,
+ "continuous_ticks": 1337,
+ "simulation_steps": 13370,
+ "sha256": "48a521e2baf17dbaba1a91945cc9316809ed0ca2ca1ffbe53f3428cc9246c530",
+ "shared_frames_380_550": true
+}

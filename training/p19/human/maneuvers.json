@@ -1,0 +1,209 @@
+{
+  "turn_left": {
+    "name": "16_27",
+    "sha256": "90547f273a3feb3b5a8225de38b9db281b8881d12ead9fd4c480acc4c29886b2",
+    "leg_m": 0.8362125251616673,
+    "fps": 120.0,
+    "left_virtual_sole": {
+      "quiet_frames": 54,
+      "quiet_speed_threshold_mps": 0.11430980629674581,
+      "floor_m": 0.05128607083207914,
+      "front_arm_m": 0.1171621116338458,
+      "back_arm_m": 0.048817546514102424,
+      "down_arm_m": 0.034172282559871696,
+      "neutral_up_in_ankle": [
+        -0.07703469553898729,
+        -0.5101970848339626,
+        0.8566006013949219
+      ]
+    },
+    "right_virtual_sole": {
+      "quiet_frames": 54,
+      "quiet_speed_threshold_mps": 0.08759213455208661,
+      "floor_m": 0.04608677706975741,
+      "front_arm_m": 0.12222437451505895,
+      "back_arm_m": 0.050926822714607904,
+      "down_arm_m": 0.035648775900225534,
+      "neutral_up_in_ankle": [
+        -0.0647111302500517,
+        0.3752460535429144,
+        0.9246636517795155
+      ]
+    },
+    "frames": 243,
+    "yaw_coupling_s": 0.12906073935324627,
+    "yaw_change_rad": 1.4768354380137714,
+    "turn_peak_rps": 3.3380588982580996,
+    "intervals": [
+      [
+        48,
+        99,
+        150
+      ]
+    ],
+    "window": [
+      0,
+      242
+    ],
+    "trigger_frame": 118,
+    "window_s": 2.0166666666666666,
+    "trigger_s": 0.9833333333333333,
+    "trigger_definition": "largest absolute smoothed yaw rate",
+    "trigger_fraction": 0.48760330578512395,
+    "speed_at_event_mps": 1.2512803203784029
+  },
+  "turn_right": {
+    "name": "16_29",
+    "sha256": "4173c865f3aafdb853d30805637cacd402387e54bac87b10fdc51de7df752df6",
+    "leg_m": 0.8362125251616673,
+    "fps": 120.0,
+    "left_virtual_sole": {
+      "quiet_frames": 62,
+      "quiet_speed_threshold_mps": 0.19616881758679494,
+      "floor_m": 0.046563882225793954,
+      "front_arm_m": 0.11884762092127239,
+      "back_arm_m": 0.04951984205053017,
+      "down_arm_m": 0.03466388943537112,
+      "neutral_up_in_ankle": [
+        -0.030999504920284648,
+        -0.2777068982043006,
+        0.9601655635276883
+      ]
+    },
+    "right_virtual_sole": {
+      "quiet_frames": 62,
+      "quiet_speed_threshold_mps": 0.12707498782990004,
+      "floor_m": 0.05149822396823484,
+      "front_arm_m": 0.12098833319011762,
+      "back_arm_m": 0.050411805495882346,
+      "down_arm_m": 0.03528826384711765,
+      "neutral_up_in_ankle": [
+        -0.08868788071186504,
+        0.3903063833153193,
+        0.9164035066269405
+      ]
+    },
+    "frames": 282,
+    "yaw_coupling_s": -0.001421223977377705,
+    "yaw_change_rad": -1.8151799210641064,
+    "turn_peak_rps": -4.96296820900158,
+    "intervals": [
+      [
+        43,
+        98,
+        154
+      ],
+      [
+        154,
+        213,
+        270
+      ]
+    ],
+    "window": [
+      0,
+      281
+    ],
+    "trigger_frame": 118,
+    "window_s": 2.341666666666667,
+    "trigger_s": 0.9833333333333333,
+    "trigger_definition": "largest absolute smoothed yaw rate",
+    "trigger_fraction": 0.4199288256227758,
+    "speed_at_event_mps": 1.1292278096450763
+  },
+  "start": {
+    "name": "82_08",
+    "sha256": "27db49bbb9c6e79ac37f8a48bc3a56e82a65b8a1476a0ac34a5b283a7c6734bf",
+    "leg_m": 0.8031526641964779,
+    "fps": 120.0,
+    "left_virtual_sole": {
+      "quiet_frames": 374,
+      "quiet_speed_threshold_mps": 0.003263611722585009,
+      "floor_m": 0.0176143460317998,
+      "front_arm_m": 0.08224107971419073,
+      "back_arm_m": 0.034267116547579475,
+      "down_arm_m": 0.023986981583305634,
+      "neutral_up_in_ankle": [
+        0.002340569088162282,
+        -0.2053121510939842,
+        0.9786937428784883
+      ]
+    },
+    "right_virtual_sole": {
+      "quiet_frames": 374,
+      "quiet_speed_threshold_mps": 0.004371169465051338,
+      "floor_m": -0.004557234884523295,
+      "front_arm_m": 0.09049481767923065,
+      "back_arm_m": 0.037706174033012775,
+      "down_arm_m": 0.02639432182310894,
+      "neutral_up_in_ankle": [
+        -0.06977849070201324,
+        0.1779032110351423,
+        0.981570888799548
+      ]
+    },
+    "frames": 1699,
+    "quiet_interval": [
+      60,
+      900
+    ],
+    "median_quiet_knee_rad": 0.4301154774386533,
+    "window": [
+      968,
+      1268
+    ],
+    "trigger_frame": 1088,
+    "window_s": 2.5,
+    "trigger_s": 9.066666666666666,
+    "trigger_definition": "first of 15 consecutive frames above 0.18 m/s",
+    "trigger_fraction": 0.4,
+    "speed_at_event_mps": 0.18062354124245383
+  },
+  "stop": {
+    "name": "16_33",
+    "sha256": "0f20cb44b03db4f2d57f41e0a5dc39bb87581220661b04e5aed90a698e87b52f",
+    "leg_m": 0.8362125251616673,
+    "fps": 120.0,
+    "left_virtual_sole": {
+      "quiet_frames": 63,
+      "quiet_speed_threshold_mps": 0.02506498040727914,
+      "floor_m": 0.053695699761739366,
+      "front_arm_m": 0.11729234690854773,
+      "back_arm_m": 0.04887181121189489,
+      "down_arm_m": 0.034210267848326426,
+      "neutral_up_in_ankle": [
+        -0.06883790401165357,
+        -0.3431046907558209,
+        0.9367713243650421
+      ]
+    },
+    "right_virtual_sole": {
+      "quiet_frames": 63,
+      "quiet_speed_threshold_mps": 0.010985995046567628,
+      "floor_m": 0.05282495947229452,
+      "front_arm_m": 0.12066166103609753,
+      "back_arm_m": 0.05027569209837398,
+      "down_arm_m": 0.035192984468861786,
+      "neutral_up_in_ankle": [
+        -0.09443462773813323,
+        0.3719763815898328,
+        0.9234260515186343
+      ]
+    },
+    "frames": 285,
+    "quiet_interval": [
+      237,
+      285
+    ],
+    "median_quiet_knee_rad": 0.5368451475436307,
+    "window": [
+      51,
+      279
+    ],
+    "trigger_frame": 231,
+    "window_s": 1.9,
+    "trigger_s": 1.925,
+    "trigger_definition": "one frame after last 15-frame run above 0.18 m/s",
+    "trigger_fraction": 0.7894736842105263,
+    "speed_at_event_mps": 0.1761870142682496
+  }
+}

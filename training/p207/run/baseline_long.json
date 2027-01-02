@@ -1,0 +1,58 @@
+[
+  {
+    "seed": 2177100,
+    "group": "regular",
+    "dist": 20.0,
+    "side": -0.04520861277972138,
+    "mu": 0.6997017547437331,
+    "resistance": 1.2924990686125883,
+    "g": 9.81,
+    "locked": false,
+    "mode": "idle",
+    "request": 0.405,
+    "right": false,
+    "flat": true
+  },
+  {
+    "seed": 2177101,
+    "group": "regular",
+    "dist": 20.0,
+    "side": -0.02368182570632193,
+    "mu": 0.5204182444208632,
+    "resistance": 0.914441277305275,
+    "g": 9.81,
+    "locked": false,
+    "mode": "idle",
+    "request": 0.405,
+    "right": true,
+    "flat": true
+  },
+  {
+    "seed": 2177102,
+    "group": "regular",
+    "dist": 20.0,
+    "side": -0.011029929132336087,
+    "mu": 0.4781443045616952,
+    "resistance": 1.2741807707325046,
+    "g": 9.81,
+    "locked": false,
+    "mode": "idle",
+    "request": 0.405,
+    "right": false,
+    "flat": true
+  },
+  {
+    "seed": 2177103,
+    "group": "regular",
+    "dist": 20.0,
+    "side": -0.03536069306599704,
+    "mu": 0.780291211389228,
+    "resistance": 1.1861672183912777,
+    "g": 9.81,
+    "locked": false,
+    "mode": "idle",
+    "request": 0.405,
+    "right": true,
+    "flat": true
+  }
+]

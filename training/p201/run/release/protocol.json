@@ -1,0 +1,1104 @@
+{
+  "jobs": [
+    [
+      {
+        "seed": 2073100,
+        "group": "regular",
+        "dist": 2.1610613656520603,
+        "side": 0.01226702602584892,
+        "mu": 0.7828054763803608,
+        "resistance": 1.2409986079114357,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073101,
+        "group": "regular",
+        "dist": 2.197864540197832,
+        "side": -0.0356139395432747,
+        "mu": 0.6653736190277111,
+        "resistance": 0.8922185964485952,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073102,
+        "group": "regular",
+        "dist": 2.1128957544513325,
+        "side": 0.03869665565346041,
+        "mu": 0.4680025747594649,
+        "resistance": 1.2026713929012434,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073103,
+        "group": "regular",
+        "dist": 2.132770734091124,
+        "side": -0.045406036507539244,
+        "mu": 0.46548336037802196,
+        "resistance": 0.9098923048070622,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073104,
+        "group": "regular",
+        "dist": 2.210591768328358,
+        "side": 0.03955226992638772,
+        "mu": 0.7667505551436224,
+        "resistance": 0.7819062955897303,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073105,
+        "group": "regular",
+        "dist": 2.105294456057383,
+        "side": 0.0051410271719575795,
+        "mu": 0.7438167232816808,
+        "resistance": 0.7726059520741125,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073106,
+        "group": "regular",
+        "dist": 2.230496441834502,
+        "side": -0.013744276801214428,
+        "mu": 0.6935790323477128,
+        "resistance": 0.7673312884546514,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073107,
+        "group": "regular",
+        "dist": 2.1583239977784214,
+        "side": 0.015176730551464068,
+        "mu": 0.5313630368275808,
+        "resistance": 1.0762512367170438,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073108,
+        "group": "regular",
+        "dist": 2.086014951475084,
+        "side": -0.04029865470087224,
+        "mu": 0.4913415669235756,
+        "resistance": 0.7937582759948217,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073109,
+        "group": "regular",
+        "dist": 2.212029338915108,
+        "side": -0.006180363341690948,
+        "mu": 0.6851033528669928,
+        "resistance": 1.099470665917628,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073110,
+        "group": "regular",
+        "dist": 2.1663904389878628,
+        "side": -0.004943704614705599,
+        "mu": 0.47966338425616367,
+        "resistance": 0.7509095543446606,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073111,
+        "group": "regular",
+        "dist": 2.2331711970829105,
+        "side": -0.036528730484942463,
+        "mu": 0.5078893921665408,
+        "resistance": 1.0585667837710986,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073112,
+        "group": "regular",
+        "dist": 2.04106660479584,
+        "side": -0.03257529714367466,
+        "mu": 0.7637014985453364,
+        "resistance": 1.1925043140215268,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073113,
+        "group": "regular",
+        "dist": 2.1593760016412356,
+        "side": -0.025466606600790934,
+        "mu": 0.7006185400273213,
+        "resistance": 1.2719250009285452,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073114,
+        "group": "regular",
+        "dist": 2.2600720704962542,
+        "side": -0.016594154364566387,
+        "mu": 0.4864717269215824,
+        "resistance": 1.1530283589179307,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073115,
+        "group": "regular",
+        "dist": 2.13848893602601,
+        "side": 0.005207539468800794,
+        "mu": 0.6712883526886914,
+        "resistance": 0.9964033862442792,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2073100,
+        "group": "regular",
+        "dist": 2.1610613656520603,
+        "side": 0.01226702602584892,
+        "mu": 0.7828054763803608,
+        "resistance": 1.2409986079114357,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073101,
+        "group": "regular",
+        "dist": 2.197864540197832,
+        "side": -0.0356139395432747,
+        "mu": 0.6653736190277111,
+        "resistance": 0.8922185964485952,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073102,
+        "group": "regular",
+        "dist": 2.1128957544513325,
+        "side": 0.03869665565346041,
+        "mu": 0.4680025747594649,
+        "resistance": 1.2026713929012434,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073103,
+        "group": "regular",
+        "dist": 2.132770734091124,
+        "side": -0.045406036507539244,
+        "mu": 0.46548336037802196,
+        "resistance": 0.9098923048070622,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073104,
+        "group": "regular",
+        "dist": 2.210591768328358,
+        "side": 0.03955226992638772,
+        "mu": 0.7667505551436224,
+        "resistance": 0.7819062955897303,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073105,
+        "group": "regular",
+        "dist": 2.105294456057383,
+        "side": 0.0051410271719575795,
+        "mu": 0.7438167232816808,
+        "resistance": 0.7726059520741125,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073106,
+        "group": "regular",
+        "dist": 2.230496441834502,
+        "side": -0.013744276801214428,
+        "mu": 0.6935790323477128,
+        "resistance": 0.7673312884546514,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073107,
+        "group": "regular",
+        "dist": 2.1583239977784214,
+        "side": 0.015176730551464068,
+        "mu": 0.5313630368275808,
+        "resistance": 1.0762512367170438,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073108,
+        "group": "regular",
+        "dist": 2.086014951475084,
+        "side": -0.04029865470087224,
+        "mu": 0.4913415669235756,
+        "resistance": 0.7937582759948217,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073109,
+        "group": "regular",
+        "dist": 2.212029338915108,
+        "side": -0.006180363341690948,
+        "mu": 0.6851033528669928,
+        "resistance": 1.099470665917628,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073110,
+        "group": "regular",
+        "dist": 2.1663904389878628,
+        "side": -0.004943704614705599,
+        "mu": 0.47966338425616367,
+        "resistance": 0.7509095543446606,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073111,
+        "group": "regular",
+        "dist": 2.2331711970829105,
+        "side": -0.036528730484942463,
+        "mu": 0.5078893921665408,
+        "resistance": 1.0585667837710986,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073112,
+        "group": "regular",
+        "dist": 2.04106660479584,
+        "side": -0.03257529714367466,
+        "mu": 0.7637014985453364,
+        "resistance": 1.1925043140215268,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073113,
+        "group": "regular",
+        "dist": 2.1593760016412356,
+        "side": -0.025466606600790934,
+        "mu": 0.7006185400273213,
+        "resistance": 1.2719250009285452,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073114,
+        "group": "regular",
+        "dist": 2.2600720704962542,
+        "side": -0.016594154364566387,
+        "mu": 0.4864717269215824,
+        "resistance": 1.1530283589179307,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073115,
+        "group": "regular",
+        "dist": 2.13848893602601,
+        "side": 0.005207539468800794,
+        "mu": 0.6712883526886914,
+        "resistance": 0.9964033862442792,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2073100,
+        "group": "regular",
+        "dist": 2.1610613656520603,
+        "side": 0.01226702602584892,
+        "mu": 0.7828054763803608,
+        "resistance": 1.2409986079114357,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073101,
+        "group": "regular",
+        "dist": 2.197864540197832,
+        "side": -0.0356139395432747,
+        "mu": 0.6653736190277111,
+        "resistance": 0.8922185964485952,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073102,
+        "group": "regular",
+        "dist": 2.1128957544513325,
+        "side": 0.03869665565346041,
+        "mu": 0.4680025747594649,
+        "resistance": 1.2026713929012434,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073103,
+        "group": "regular",
+        "dist": 2.132770734091124,
+        "side": -0.045406036507539244,
+        "mu": 0.46548336037802196,
+        "resistance": 0.9098923048070622,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073104,
+        "group": "regular",
+        "dist": 2.210591768328358,
+        "side": 0.03955226992638772,
+        "mu": 0.7667505551436224,
+        "resistance": 0.7819062955897303,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073105,
+        "group": "regular",
+        "dist": 2.105294456057383,
+        "side": 0.0051410271719575795,
+        "mu": 0.7438167232816808,
+        "resistance": 0.7726059520741125,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073106,
+        "group": "regular",
+        "dist": 2.230496441834502,
+        "side": -0.013744276801214428,
+        "mu": 0.6935790323477128,
+        "resistance": 0.7673312884546514,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073107,
+        "group": "regular",
+        "dist": 2.1583239977784214,
+        "side": 0.015176730551464068,
+        "mu": 0.5313630368275808,
+        "resistance": 1.0762512367170438,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073108,
+        "group": "regular",
+        "dist": 2.086014951475084,
+        "side": -0.04029865470087224,
+        "mu": 0.4913415669235756,
+        "resistance": 0.7937582759948217,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073109,
+        "group": "regular",
+        "dist": 2.212029338915108,
+        "side": -0.006180363341690948,
+        "mu": 0.6851033528669928,
+        "resistance": 1.099470665917628,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073110,
+        "group": "regular",
+        "dist": 2.1663904389878628,
+        "side": -0.004943704614705599,
+        "mu": 0.47966338425616367,
+        "resistance": 0.7509095543446606,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073111,
+        "group": "regular",
+        "dist": 2.2331711970829105,
+        "side": -0.036528730484942463,
+        "mu": 0.5078893921665408,
+        "resistance": 1.0585667837710986,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073112,
+        "group": "regular",
+        "dist": 2.04106660479584,
+        "side": -0.03257529714367466,
+        "mu": 0.7637014985453364,
+        "resistance": 1.1925043140215268,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073113,
+        "group": "regular",
+        "dist": 2.1593760016412356,
+        "side": -0.025466606600790934,
+        "mu": 0.7006185400273213,
+        "resistance": 1.2719250009285452,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073114,
+        "group": "regular",
+        "dist": 2.2600720704962542,
+        "side": -0.016594154364566387,
+        "mu": 0.4864717269215824,
+        "resistance": 1.1530283589179307,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073115,
+        "group": "regular",
+        "dist": 2.13848893602601,
+        "side": 0.005207539468800794,
+        "mu": 0.6712883526886914,
+        "resistance": 0.9964033862442792,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "blind"
+    ],
+    [
+      {
+        "seed": 2073100,
+        "group": "regular",
+        "dist": 2.1610613656520603,
+        "side": 0.01226702602584892,
+        "mu": 0.7828054763803608,
+        "resistance": 1.2409986079114357,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073101,
+        "group": "regular",
+        "dist": 2.197864540197832,
+        "side": -0.0356139395432747,
+        "mu": 0.6653736190277111,
+        "resistance": 0.8922185964485952,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073102,
+        "group": "regular",
+        "dist": 2.1128957544513325,
+        "side": 0.03869665565346041,
+        "mu": 0.4680025747594649,
+        "resistance": 1.2026713929012434,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073103,
+        "group": "regular",
+        "dist": 2.132770734091124,
+        "side": -0.045406036507539244,
+        "mu": 0.46548336037802196,
+        "resistance": 0.9098923048070622,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073104,
+        "group": "regular",
+        "dist": 2.210591768328358,
+        "side": 0.03955226992638772,
+        "mu": 0.7667505551436224,
+        "resistance": 0.7819062955897303,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073105,
+        "group": "regular",
+        "dist": 2.105294456057383,
+        "side": 0.0051410271719575795,
+        "mu": 0.7438167232816808,
+        "resistance": 0.7726059520741125,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073106,
+        "group": "regular",
+        "dist": 2.230496441834502,
+        "side": -0.013744276801214428,
+        "mu": 0.6935790323477128,
+        "resistance": 0.7673312884546514,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073107,
+        "group": "regular",
+        "dist": 2.1583239977784214,
+        "side": 0.015176730551464068,
+        "mu": 0.5313630368275808,
+        "resistance": 1.0762512367170438,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073108,
+        "group": "regular",
+        "dist": 2.086014951475084,
+        "side": -0.04029865470087224,
+        "mu": 0.4913415669235756,
+        "resistance": 0.7937582759948217,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073109,
+        "group": "regular",
+        "dist": 2.212029338915108,
+        "side": -0.006180363341690948,
+        "mu": 0.6851033528669928,
+        "resistance": 1.099470665917628,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073110,
+        "group": "regular",
+        "dist": 2.1663904389878628,
+        "side": -0.004943704614705599,
+        "mu": 0.47966338425616367,
+        "resistance": 0.7509095543446606,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073111,
+        "group": "regular",
+        "dist": 2.2331711970829105,
+        "side": -0.036528730484942463,
+        "mu": 0.5078893921665408,
+        "resistance": 1.0585667837710986,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073112,
+        "group": "regular",
+        "dist": 2.04106660479584,
+        "side": -0.03257529714367466,
+        "mu": 0.7637014985453364,
+        "resistance": 1.1925043140215268,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073113,
+        "group": "regular",
+        "dist": 2.1593760016412356,
+        "side": -0.025466606600790934,
+        "mu": 0.7006185400273213,
+        "resistance": 1.2719250009285452,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073114,
+        "group": "regular",
+        "dist": 2.2600720704962542,
+        "side": -0.016594154364566387,
+        "mu": 0.4864717269215824,
+        "resistance": 1.1530283589179307,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2073115,
+        "group": "regular",
+        "dist": 2.13848893602601,
+        "side": 0.005207539468800794,
+        "mu": 0.6712883526886914,
+        "resistance": 0.9964033862442792,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "fusion"
+    ],
+    [
+      {
+        "seed": 2016010,
+        "group": "film",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 0.886607833596572,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2016010,
+        "group": "film",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 0.886607833596572,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "P20"
+    ],
+    [
+      {
+        "seed": 2017010,
+        "group": "negative",
+        "dist": 2.2753028174729844,
+        "side": 0.043682675427139925,
+        "mu": 0.6906427312199733,
+        "resistance": 1.3282792408211797,
+        "g": 9.81,
+        "locked": false,
+        "mode": "idle"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2017011,
+        "group": "negative",
+        "dist": 2.0816010869545676,
+        "side": 0.02442576734533257,
+        "mu": 0.5021590240245483,
+        "resistance": 0.8527251297088683,
+        "g": 9.81,
+        "locked": true,
+        "mode": "locked"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2017012,
+        "group": "negative",
+        "dist": 2.228155272828603,
+        "side": -0.02850586837986422,
+        "mu": 0.6180507802475872,
+        "resistance": 0.9540584232590293,
+        "g": 9.81,
+        "locked": false,
+        "mode": "abort"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2017013,
+        "group": "negative",
+        "dist": 2.0984989237087137,
+        "side": 0.04497306401669576,
+        "mu": 0.5121609755538684,
+        "resistance": 1.073171938818422,
+        "g": 9.81,
+        "locked": false,
+        "mode": "near"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2016210,
+        "group": "hard",
+        "dist": 2.0532021170196697,
+        "side": -0.07,
+        "mu": 0.48,
+        "resistance": 1.65,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2016211,
+        "group": "hard",
+        "dist": 2.2978258673295375,
+        "side": 0.08,
+        "mu": 0.48,
+        "resistance": 1.95,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2016212,
+        "group": "hard",
+        "dist": 2.134780808211577,
+        "side": -0.05,
+        "mu": 0.48,
+        "resistance": 2.35,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2016213,
+        "group": "hard",
+        "dist": 2.229850768988531,
+        "side": 0.015,
+        "mu": 0.48,
+        "resistance": 2.85,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2016214,
+        "group": "hard",
+        "dist": 2.0522537304662576,
+        "side": -0.015,
+        "mu": 0.48,
+        "resistance": 3.5,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ],
+    [
+      {
+        "seed": 2016215,
+        "group": "hard",
+        "dist": 2.2799837430697307,
+        "side": 0.045,
+        "mu": 0.48,
+        "resistance": 4.2,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work"
+      },
+      "final"
+    ]
+  ],
+  "inputs": {
+    "p113/run/lock.json": "73e02dd8e60023305eed82314631bb402ea6a4739636b87bdbeb0639c2d0efba",
+    "p113/weight13/choice.json": "1b402fc993e1d2837f185c5db64f3de21b4443f2cbcb0b7aae517245aa8916f4",
+    "p115/walk.py": "a894c22d6ffcf71ea8753beec86f0aa80a5af7950190c0e860aafcfc184265e8",
+    "p115/run/teacher.npz": "806f74f98e8a8ace0aff6142a18108fb3c0dbeb91f38295a1a38c10cae596dd5",
+    "p115/run/frozen.npz": "ece19383a21d12bb71d3eb8a3757afea1ada92bc83bf5f69b0774e0810e57837",
+    "p116/cabinet.py": "8daa685eae65f172955ac906e4c093e0ec4e54a2ba875a8d6a3394705d140732",
+    "p20/arm/kinematic.py": "23e2b0cfa38492dde762f8105500a8c9b4b4f69c8e376d857d21e05e5cbb2392",
+    "p20/arm/servo.py": "7da4893eee615a08f06cb9f03ec9c95b629ce9dd72b5f4fc0265b615c7edfe3c",
+    "p20/session.py": "9a8295ebbad882fbecc051258f9382826dc653016046cc0580b428d5b234e656",
+    "p20/walk20.py": "b0e1d0460d54854eeea82cea4238682416ba99db52ebb7365382284c5d8e91b2",
+    "p20/run/cases.json": "c1d5f6812d62f0df1e96065d506134ae3eb00f51c7e1466358f0cd52df36308f",
+    "p20/learn.py": "da2be914b32615b83eafacda31167539cd91f6987488d95b1e8ededd02002b44",
+    "p201/fusion.py": "481fd1c5e28e95b3e4125415d1e109d95e203d7f9511259e73a929ee53c56aa3",
+    "p201/measures201.py": "61cdc4a37540ac8333cf4a00868f00ef4cf1800dd1f0cc54c587c254c2984a86",
+    "p201/train.py": "ee9cb9332ddda4702d4836154867ddcc414846096f977581462ef37aca1478ab",
+    "p20/run/fit/frozen.npz": "68dd9eabb41c5906f10b41292fa41e2ff97c14acc2edffc573c3bc49b9b187fb",
+    "p115/advance.py": "551fbd4f7924281b97d0241211f1f1e436ef080cfb65b645a13e2d6087290e16",
+    "p115/pace.py": "9fd661bd75ef1c53a8c50680fc3c0038c033b2b9a988d68836998b999caa1867",
+    "p115/run/advance_winner.npz": "ce341200646d18ff53fc3b3032271aa24aac6e07dc23d7c4b63f73450f15071e",
+    "p201/human/18_01.npz": "a7b2e867211dbb8a82dff0b978ab89c0718edb11b02e4239878d487b74b561cc"
+  },
+  "release": {
+    "settle.py": "894d6554dc1e1636932bed73fd34da397d0ebcd1e1e322f54aef2119c72d0a6b",
+    "guide.py": "a773880f1c6700451c80da088872a61e0af803b5590db10f2c3bf4022cc155ac",
+    "release.py": "28ff2609d92a8b64d2ee2ed99b79f4329a9712b7640b8abc349b55c892c49343",
+    "run/plan.json": "70d5e5587959a21c2b4d969e562c181ade2433ce44f11ccda7e14a59c1d1851c",
+    "run/fit/selected.npz": "339760b9836365ecd50885bf63390a0995465c9e7c29958228be8a3a2b94a329"
+  },
+  "screen": [
+    6.55,
+    1,
+    0.16,
+    0
+  ],
+  "film": "2016010, previous film seed. Compare from identical initial state to 18.16 seconds."
+}

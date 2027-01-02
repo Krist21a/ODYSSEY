@@ -1,0 +1,42 @@
+"""Package P1.7 with the exact local G1 and the P1.6 dependencies, without overwriting a previous archive."""
+from pathlib import Path
+from hashlib import sha256
+from zipfile import ZipFile,ZIP_STORED,ZIP_DEFLATED
+import json
+
+HERE=Path(__file__).resolve().parent
+ROOT=HERE.parents[1]
+BASE=['training/g1_env.py','training/test_env.py','training/p16/move.py','training/p16/cadence.py',
+      'training/p16/run/turn/best.npy','training/p16/run/stride/best.npy','ASTERIA/assets/sources.json']
+def files():
+    for name in BASE:yield ROOT/name
+    for p in sorted((ROOT/'ASTERIA/assets/unitree_g1').rglob('*')):
+        if p.is_file():yield p
+    for p in sorted(HERE.rglob('*')):
+        if any(s=='__pycache__' or s.startswith('qa_') for s in p.relative_to(HERE).parts):continue
+        if p.name in {'dev_contact.npz','new.npz'} or p.suffix.lower() in {'.blend1','.pyc','.tmp'}:continue
+        if p.is_file():yield p
+
+def archive():
+    dst=ROOT/'ASTERIA_G1_P17.zip'
+    specs=json.loads((ROOT/'ASTERIA/assets/sources.json').read_text(encoding='utf8'))
+    for rel,hashcode in specs['sha256'].items():
+        asset=ROOT/'ASTERIA/assets/unitree_g1'/rel
+        assert sha256(asset.read_bytes()).hexdigest()==hashcode,asset
+    manifest={}
+    with ZipFile(dst,'x',allowZip64=True) as z:
+        for p in files():
+            name=p.relative_to(ROOT).as_posix()
+            data=p.read_bytes()
+            typ=ZIP_STORED if p.suffix.lower() in {'.blend','.png','.mp4','.npz'} else ZIP_DEFLATED
+            assert name not in manifest
+            manifest[name]=sha256(data).hexdigest()
+            z.writestr(name,data,compress_type=typ)
+        z.writestr('SHA256.json',json.dumps(manifest,sort_keys=True,indent=2),compress_type=ZIP_DEFLATED)
+    with ZipFile(dst) as z:
+        assert json.loads(z.read('SHA256.json'))==manifest
+        assert len(z.namelist())==len(manifest)+1
+        for name,expected in manifest.items():
+            assert sha256(z.read(name)).hexdigest()==expected,name
+    print('Verified',len(manifest),'files,',dst.stat().st_size,'bytes,',sha256(dst.read_bytes()).hexdigest())
+if __name__=='__main__':archive()

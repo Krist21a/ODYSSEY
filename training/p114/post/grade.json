@@ -1,0 +1,8 @@
+{
+  "global": {"gain": 1.0, "power": 1.0, "balance": [1.0, 1.0, 1.0], "bloom": 0.082, "grain": 1.4},
+  "station": {},
+  "hall": {},
+  "corridor": {},
+  "recovery": {},
+  "city": {}
+}

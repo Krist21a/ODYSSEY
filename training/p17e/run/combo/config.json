@@ -1,0 +1,25 @@
+{
+  "stage": "combo",
+  "id": "combo",
+  "pop": 12,
+  "batch": 4,
+  "seed": 178409,
+  "valid": 13,
+  "sigma": 0.58,
+  "interval": 5,
+  "base": "",
+  "mask": "",
+  "task": "combo",
+  "mod": "combo",
+  "hashes": {
+    "training\\p17e\\tune.py": "d930cb65d3b6adb80d16b0d9412c0e0598e7e0faea6c049c7fa2f3561f95c517",
+    "training\\p17e\\sim17e.py": "5963822da71f4b6ec9f74f6b7a23847d850bee61c3c9d2a208f253ad9cf6e77a",
+    "training\\p17e\\combo.py": "b390d0762602316d78732bdfb9cd07364662eb37e22232e4803898294e3c0e0e",
+    "training\\p17\\reflex.py": "2088fca6c2d38733ae28f360b3dd35fcf42dbe80b8d4dad81bca55dd1bedd897",
+    "training\\p17\\run\\mixed\\best.npy": "e24b863371eb01e03c422331135e347ce476a81e615da17baf13363116bfb4a4",
+    "training\\p16\\cadence.py": "811518343b1b0eadffe004209288efd6d0a1061cf76d08ef6e16f5dfb3b3519a",
+    "training\\p16\\move.py": "791558893d26e10f376840ce3db03e3b5cc6805031f5410bc240cb2250498450",
+    "training\\g1_env.py": "c8261c97f7d0db1463942b00c8f77b9464c37544b0e350a47add0394e1c1f149",
+    "ASTERIA\\assets\\unitree_g1\\g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489"
+  }
+}

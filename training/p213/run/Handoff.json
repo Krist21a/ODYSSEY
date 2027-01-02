@@ -1,0 +1,74 @@
+{
+  "inputs": [
+    {
+      "path": "p213/run/film/2533100_P205_normal_P212.npz",
+      "sha256": "f0623aa63cc3f758fa837bf6eb166fd6b68ae9336f6dc814a58f485f5084090f",
+      "state": "ac303725202fb54e06b7d2d13c60b4d64830c3ee74801fb1e1d1815e144e15ca",
+      "case": {
+        "seed": 2533100,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 0.95254528656075,
+        "damping": 0.9917693113968669,
+        "split": "test",
+        "gait": "P205",
+        "condition": "normal"
+      },
+      "ticks": 897,
+      "policy": null
+    },
+    {
+      "path": "p213/run/film/2533100_P205_normal_P213.npz",
+      "sha256": "db25b2bfc31caa7d356ca743cb8e88175235658a5c3d8a3f8e6b86247c4ca92e",
+      "state": "bce9a0f5438193eed299888467219e1e6bd0584f889f7703cd6290ef73ca60cb",
+      "case": {
+        "seed": 2533100,
+        "group": "fixed_corridor",
+        "dist": 2.1705674394375287,
+        "side": 0.040030670685004516,
+        "mu": 0.7719956443188156,
+        "resistance": 1.0,
+        "g": 9.81,
+        "locked": false,
+        "mode": "work",
+        "friction": 0.95254528656075,
+        "damping": 0.9917693113968669,
+        "split": "test",
+        "gait": "P205",
+        "condition": "normal"
+      },
+      "ticks": 921,
+      "policy": null
+    }
+  ],
+  "shots": [
+    {
+      "start_tick": 327,
+      "frames": 300,
+      "columns": [
+        0,
+        1
+      ],
+      "end_cards": true
+    }
+  ],
+  "frames": 300,
+  "duration": 12.0,
+  "fps": 25,
+  "display": "1920x1080 h264 yuv420p bt709",
+  "sha256": "6b374ad94fb5f6a097ac3bb9ef710f40849f014e510a5ed5a8de5d2c75714dd4",
+  "software": {
+    "p204/film/studio.py": "bdd51e61b006856f91e4cd1b392024b993d835c649d0f9fdb445176d6d30a6d5",
+    "p213/movie213.py": "d9b738b9f0ad0e363b1ae01eafb1c4914b131d12b92ded143eedc3873220d26f",
+    "p203/film/make.py": "15928faeaea895b4406afdd570e92eb0f8c6727036e03cc6b44aa2566bffddd3",
+    "p201/film201.py": "5ed98a73ce61dfa00914abc610399647e60079177b299f16b80ecb9b5d178f68",
+    "p116/cabinet.py": "8daa685eae65f172955ac906e4c093e0ec4e54a2ba875a8d6a3394705d140732"
+  },
+  "mujoco": "3.3.7"
+}

@@ -1,0 +1,59 @@
+{
+  "camera_sha256": "f3da44ea34fd511c2a39718509c5ca0479cc2a58412ab1adf394cc1cb8c512fe",
+  "samples": 20125,
+  "peak_position_m": 6.098089968986642e-06,
+  "peak_rotation_element": 3.2144826096758283e-07,
+  "peak_foot_m": 6.018558707410193e-06,
+  "peak_z_m": 1.2200271563844733e-08,
+  "shots": [
+    {
+      "start": 75,
+      "last": 174,
+      "contact_samples": 118,
+      "physics_floor_min_mm": -4.386487283322279,
+      "visual_floor_min_mm": -4.952765137955673,
+      "visual_minus_contact_mm": [
+        -2.5149026952700675,
+        -1.0045338146820018,
+        -0.41322110079359836
+      ]
+    },
+    {
+      "start": 175,
+      "last": 274,
+      "contact_samples": 125,
+      "physics_floor_min_mm": -3.6051246906979957,
+      "visual_floor_min_mm": -4.513054023907344,
+      "visual_minus_contact_mm": [
+        -2.0768313124504876,
+        -0.8181870479365321,
+        -0.4019562550281368
+      ]
+    },
+    {
+      "start": 275,
+      "last": 474,
+      "contact_samples": 273,
+      "physics_floor_min_mm": -5.3299276825443425,
+      "visual_floor_min_mm": -5.770392226447727,
+      "visual_minus_contact_mm": [
+        -1.919011042490676,
+        -0.5988382381865929,
+        -0.3413160846791573
+      ]
+    },
+    {
+      "start": 475,
+      "last": 649,
+      "contact_samples": 226,
+      "physics_floor_min_mm": -5.948418400423555,
+      "visual_floor_min_mm": -6.376480925227551,
+      "visual_minus_contact_mm": [
+        -2.120826809234003,
+        -0.7032263009584477,
+        -0.3975866283147571
+      ]
+    }
+  ],
+  "rig": "standin"
+}

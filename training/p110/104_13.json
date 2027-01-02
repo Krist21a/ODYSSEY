@@ -1,0 +1,68 @@
+{
+  "id": "104_13",
+  "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/104/104_13.bvh",
+  "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=104&trinum=13",
+  "raw_sha256": "05b4bd8bbe394c1e5a04bce761e7069dc2066d1eb5ac0a472d3415df42321b37",
+  "bytes": 422073,
+  "header_dt": 0.0083333,
+  "count": 550,
+  "seconds": 4.583333333333333,
+  "last_sample_s": 4.575,
+  "rate_hz": 120.0,
+  "median_step_cadence_spm": 179.99999999999997,
+  "step_extrema": [
+    [
+      106,
+      1
+    ],
+    [
+      149,
+      -1
+    ],
+    [
+      209,
+      -1
+    ],
+    [
+      237,
+      1
+    ],
+    [
+      267,
+      -1
+    ],
+    [
+      369,
+      1
+    ],
+    [
+      438,
+      1
+    ],
+    [
+      465,
+      -1
+    ],
+    [
+      498,
+      1
+    ],
+    [
+      535,
+      -1
+    ]
+  ],
+  "yaw_change_deg": 346.8392492011411,
+  "pelvis_median_height_m": 0.9340059777777777,
+  "pelvis_net_m": 4.513316646122195,
+  "median_horizontal_speed_mps": 1.1557925505262014,
+  "end_speed_mps": 1.95384863783406,
+  "toe_low_p05_m": 0.03469289364408358,
+  "max_bone_length_error_m": 2.506636873375909e-16,
+  "title": "104_13\tStumbleWalk",
+  "credit": "Carnegie Mellon University Graphics Lab Motion Capture Database. NSF EIA-0196217. BVH conversion by Bruce Hahne.",
+  "purpose": "Visual reference for a stumble during gait. No matched push, no force labels, excluded from training, policy selection and scoring.",
+  "trunk_deg_max": 64.85098849153208,
+  "trunk_peak_s": 1.225,
+  "converted_sha256": "b5ed52f8025f1213f3f0d7ec9366ab8659789991e0f91bd126ebe4d5455a3743"
+}

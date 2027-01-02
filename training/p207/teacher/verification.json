@@ -1,0 +1,389 @@
+{
+  "geometry": {
+    "sha256": "5d604ecbde7005b29576017bf8756400d5be4cd1575a2dbad089b9cbb3280e45",
+    "train": {
+      "period_s": 1.5125,
+      "speed_mps": 0.9541890488663027,
+      "separation_over_leg": 0.7999573997022948,
+      "contralateral_r": 0.6910711715632232,
+      "duty": 0.5841306819855459
+    },
+    "holdout": {
+      "period_s": 1.3125,
+      "speed_mps": 1.0565333215485333,
+      "separation_over_leg": 0.8116977711977699,
+      "contralateral_r": 0.9412820793928711,
+      "duty": 0.5382350259656903
+    },
+    "projected": {
+      "leg_m": 0.6584914716195993,
+      "speed_mps": 0.45,
+      "period_s": 1.12,
+      "frames": 512,
+      "step_m": 0.25200000000000006,
+      "touchdown_separation_m": 0.24298079780099074,
+      "separation_over_leg": 0.3689961195751934,
+      "duty": 0.583984375,
+      "double_support": 0.16796875,
+      "wrist_diff_peak_to_peak_m": 0.3390285949118358,
+      "contralateral_r": 0.6966573066826671,
+      "cross_seam_max_abs_rad": 0.00686756074541206,
+      "jacobian_kinematic_slip_mm_per_m": 0.029778612265579495,
+      "self_contacts": 0
+    }
+  },
+  "paired_initial_state": [
+    {
+      "seed": 2176100,
+      "hash": "2d7003fa60a93563a580ebe56722a800f1bfd9b1769d5aea8c82ba325aebaeb9",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176101,
+      "hash": "a6a0af98d498cc7a6956be2f9c8e6525d421dcbf59c9cb8affc4dd9ea14c559b",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176102,
+      "hash": "353a71d150789b40423bdd695f03e93316bdb8c47de4d2f8f30d3d436525e960",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176103,
+      "hash": "e7fd4645f759964bbeed3666cccee4e40d7091e579c64677fe42cd5705096932",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176104,
+      "hash": "169cf6ecf97e6c0ef2e37d112b8e28d02818e5ad2bb0e07f5fb95ad108ee76b5",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176105,
+      "hash": "50979f296bcb7069c307086c90a09fc80d0e611151d8dd828e2a86e4a9fcf10b",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176106,
+      "hash": "49cabaae518c7d9614c29ec19c906793f082ad7fcf71f7f40630c02199f1dc68",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176107,
+      "hash": "aaad35628ef99db02f172a4b250e878d39dd32aa2602cd6ca4be75fa69db0a3e",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176108,
+      "hash": "454d0471400b7ff18621c1320fb3bdff0cf4f2251649465104dbebc7a048d368",
+      "request": 0.405,
+      "distance": 8.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176109,
+      "hash": "363d5668760ff3753121539c8ff60b7576f9185098317692ea304b85f85155b0",
+      "request": 0.405,
+      "distance": 8.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176110,
+      "hash": "54f8d7951e1b5e1c5271f50222aba94b04a9f49568804349edf7ace383b4d5e5",
+      "request": 0.405,
+      "distance": 8.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176111,
+      "hash": "372130d8517c196d2abc0d47c5ddf1520c488420e3a6561ba523b63a7fc73a83",
+      "request": 0.405,
+      "distance": 8.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176112,
+      "hash": "af3c46bcebfddf60182341c15ac1f224234f5d03a4febcc42ac714f08f7dc864",
+      "request": 0.405,
+      "distance": 8.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176113,
+      "hash": "481afc5a5b42fb1987af8c5c418d826e34d4c1f23f755a813796f4b4e43f0a08",
+      "request": 0.405,
+      "distance": 8.0,
+      "fall": true,
+      "success": false
+    },
+    {
+      "seed": 2176114,
+      "hash": "2bb3b61c5509c6cedf2a70e370361b33d8c32ee9271c65090024ca4c5a94ae58",
+      "request": 0.405,
+      "distance": 8.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176115,
+      "hash": "7e371b7cf71578806d937387c3028b3cfde8c59dae0703dc322a4bf5574136c3",
+      "request": 0.405,
+      "distance": 8.0,
+      "fall": false,
+      "success": false
+    },
+    {
+      "seed": 2176200,
+      "hash": "4ab02891a3865d2ea6a255c5cb451e7da061e1d84041a18c9449671c99544165",
+      "request": 0.38,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176201,
+      "hash": "cb1b8f8ed86ccbb1f20012921a11a9f43c9021b6bcdd2ec5af14055897903380",
+      "request": 0.38,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176202,
+      "hash": "2a1134877506d3aba0e6ced563c3e8d40cc8f7cfb6de01c13256bd22776de844",
+      "request": 0.38,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176203,
+      "hash": "43decfd948c8392f38607a4f041e109d0e2759277d12d9d15ef543447c0dd07c",
+      "request": 0.38,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176204,
+      "hash": "d7ee2882c58bab345ddf64e15ced3217f6f098914fedbcd4acdbdefab10a1b97",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176205,
+      "hash": "51169d6d796541ef155a80d360464193528af1ae0a80219ed7c8d6de4502b322",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176206,
+      "hash": "e44c2a7c0f19eaa8476ac2f70750025ed2ec38be3de35f4d86b96c012c039ced",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176207,
+      "hash": "4cc46031b9a5256fc59f9b265d47a1f793463cf1535dc38dad485beda05e01e7",
+      "request": 0.405,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176208,
+      "hash": "d7c287cbda00a331887326015fb39da9de2e2912c0cd17b2a65c0ac32b900e2d",
+      "request": 0.426,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176209,
+      "hash": "4ec434c39f12e7eee563cd41e6c7d871ab71101f9b7dfb7f49a5761cffe3170a",
+      "request": 0.426,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176210,
+      "hash": "0fb011a88f9ed23a39d0b1921125ccb791cf618c895e3a233c2724978699daf5",
+      "request": 0.426,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176211,
+      "hash": "0fddd3a653e82d0dd80c129f6202aee94fdfb302564d8749413eb2786b54da22",
+      "request": 0.426,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176212,
+      "hash": "76797e654f415d1ff6285831c00ced4abb34abb6f33905fbd2056d146f83aaaf",
+      "request": 0.448,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176213,
+      "hash": "1ed89a5756f1591311fc82d0df7e69e10e10d0ea58391ce46e4bdc706e423cad",
+      "request": 0.448,
+      "distance": 4.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2176214,
+      "hash": "0ba321befcf6a37dbbf2e7f5448a8b59d86e92add9f01db876382de5691fd3bc",
+      "request": 0.448,
+      "distance": 4.0,
+      "fall": false,
+      "success": false
+    },
+    {
+      "seed": 2176215,
+      "hash": "1610dde86b30e0413fffce877b0f8a87ce6da5855edc29b5e361675b607c4e90",
+      "request": 0.448,
+      "distance": 4.0,
+      "fall": true,
+      "success": false
+    },
+    {
+      "seed": 2176216,
+      "hash": "2a57a4d0f8d4196afa5fa5c7624a76eaf0b32a41c7a7c28ad4158be5b8a407bb",
+      "request": 0.6,
+      "distance": 4.0,
+      "fall": false,
+      "success": false
+    },
+    {
+      "seed": 2176217,
+      "hash": "dd62756f16b1fb948a5b20570ca667592e8b35ea1063e59d7714984dc476a03b",
+      "request": 0.6,
+      "distance": 4.0,
+      "fall": false,
+      "success": false
+    },
+    {
+      "seed": 2176218,
+      "hash": "26187fd0d53b736ec2f94dcf6a48a3ba090df5d1f7f9ab4bf4c045d8bafb9faf",
+      "request": 0.6,
+      "distance": 4.0,
+      "fall": false,
+      "success": false
+    },
+    {
+      "seed": 2176219,
+      "hash": "6a6d3e37931868d90756a20f6cc81579d555af4620b982a4f48069b674cb27c0",
+      "request": 0.6,
+      "distance": 4.0,
+      "fall": false,
+      "success": false
+    },
+    {
+      "seed": 2176220,
+      "hash": "099e125ecfe5f53b43bd4e64e2fdeb004712a06037d2bb4f01fa41342eeb26aa",
+      "request": 0.8,
+      "distance": 4.0,
+      "fall": true,
+      "success": false
+    },
+    {
+      "seed": 2176221,
+      "hash": "131cbb94e07f32a66d76074c42517de2f8e872019e966a326f4c1744956280af",
+      "request": 0.8,
+      "distance": 4.0,
+      "fall": true,
+      "success": false
+    },
+    {
+      "seed": 2176222,
+      "hash": "ed2cf1226779135cdda97119e59614b3e37e7037a4b68c669a81fbabb5888ac6",
+      "request": 0.8,
+      "distance": 4.0,
+      "fall": true,
+      "success": false
+    },
+    {
+      "seed": 2176223,
+      "hash": "9249bf5b8e51f84122670e0146e7b52f2a574b4577ea677f4f99626444b72579",
+      "request": 0.8,
+      "distance": 4.0,
+      "fall": false,
+      "success": false
+    },
+    {
+      "seed": 2177100,
+      "hash": "0c90eba8611f234906f415cb2e991852f5faa43b40b0c709417c19b1a41ed927",
+      "request": 0.405,
+      "distance": 20.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2177101,
+      "hash": "d270ce99808b15d337376419e220c48255f34141d408ff3b1a9cbb457b208863",
+      "request": 0.405,
+      "distance": 20.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2177102,
+      "hash": "a1961ffb4daa41b8a54a17f7136ece84a7842923b139febc571bcb1a4bf27756",
+      "request": 0.405,
+      "distance": 20.0,
+      "fall": false,
+      "success": true
+    },
+    {
+      "seed": 2177103,
+      "hash": "78ef99491029adca2e094a0e972dbd4888527ad4abd3ef366e2019c0226be91c",
+      "request": 0.405,
+      "distance": 20.0,
+      "fall": false,
+      "success": true
+    }
+  ]
+}

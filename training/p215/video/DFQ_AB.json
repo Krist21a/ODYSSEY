@@ -1,0 +1,13 @@
+{
+ "frames": 261,
+ "fps": 25,
+ "max_error": 1.2101236979166667,
+ "seconds": 10.44,
+ "sha256": "fd02f4af7a11731365cbaea948e218eb25c9fbe3d1cce8feb3ab0e3693618ef0",
+ "new": "48a521e2baf17dbaba1a91945cc9316809ed0ca2ca1ffbe53f3428cc9246c530",
+ "old": "54ef8d95380b28689957b2a7c62b0a2ea7ab6bbe2c32d370824ed8822a2d0fa5",
+ "first_time": 15.2,
+ "last_time": 25.6,
+ "first_power_new": 555,
+ "first_power_old": 563
+}

@@ -1,0 +1,46 @@
+{
+  "demo": {
+    "source": "dd5d23d55f16aee3af14453f212a541b70ed893de63e4db0b29d15f37d793a3f",
+    "duration_s": 11.4,
+    "ctrl_ticks": 570,
+    "physics_ticks": 5700,
+    "weights_sha": "db9c0880633a2d255000194b7dbfd32f4ea506aef728d1a93eff9512ba66a711",
+    "policy_replay_exact": true,
+    "max_q_err": 0.0,
+    "max_v_err": 0.0,
+    "finger_self_contact_pairs": 0,
+    "other_finger_contacts": 0,
+    "cabinet_finger_contacts": 0,
+    "external_force_samples": 0,
+    "min_thumb_ring_clearance_observed_m": 0.018669524969506204,
+    "peak_fingertip_excursion_m": [
+      0.06137157095402552,
+      0.08968763692288122,
+      0.08395702531620801,
+      0.0573249732128498,
+      0.07636936246215041
+    ]
+  },
+  "isolation": {
+    "source": "466a2961edc33b8b055c82075ed0dd8c940e167f2b7829f96f35cdbcdb78e00a",
+    "duration_s": 12.200000000000001,
+    "ctrl_ticks": 610,
+    "physics_ticks": 6100,
+    "weights_sha": "db9c0880633a2d255000194b7dbfd32f4ea506aef728d1a93eff9512ba66a711",
+    "policy_replay_exact": true,
+    "max_q_err": 0.0,
+    "max_v_err": 0.0,
+    "finger_self_contact_pairs": 0,
+    "other_finger_contacts": 0,
+    "cabinet_finger_contacts": 0,
+    "external_force_samples": 0,
+    "min_thumb_ring_clearance_observed_m": 0.022566337284616017,
+    "peak_fingertip_excursion_m": [
+      0.053779487556335395,
+      0.053440031517626566,
+      0.055833509498413786,
+      0.04640013393607543,
+      0.04590670578894669
+    ]
+  }
+}

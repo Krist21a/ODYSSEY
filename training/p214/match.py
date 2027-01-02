@@ -1,0 +1,16 @@
+from approach import *
+import concurrent.futures as cf
+def one(p):
+    m,d,a,feet,x,y,cmd,stop=approach(*p)
+    err=d.qpos[:36]-Z['qpos'][804,:36];key=round(float(np.linalg.norm(err[:2])+np.linalg.norm(err[3:7])*.85+np.linalg.norm(err[7:])*.13+np.linalg.norm(cmd[-1][:29]-Z['ctrl'][804])*.24+a.peak),6)
+    return (key,p,stop,err[:7].round(4).tolist(),np.linalg.norm(err[7:]),np.linalg.norm(cmd[-1][:29]-Z['ctrl'][804]),a.peak,cmd)
+if __name__=='__main__':
+    ps=[(float(np.round(d,5)),float(np.round(side,5)),None,float(np.round(f,5))) for d,side,f in np.random.default_rng(21421).uniform([5.138,-.008,.001],[5.191,.014,.28],(80,3))]
+    with cf.ProcessPoolExecutor(5) as ex:
+        results=[]
+        for z in ex.map(one,ps):
+            if not results or z[0]<min(r[0] for r in results):
+                print(z[:-1],flush=True)
+                np.savez_compressed(HERE/'match.npz',ctrl=z[-1],args=json.dumps(z[1]))
+            results.append(z[:-1])
+            (HERE/'match.json').write_text(json.dumps(results,indent=1))

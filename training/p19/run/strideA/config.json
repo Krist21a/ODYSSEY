@@ -1,0 +1,29 @@
+{
+  "stage": "stride",
+  "id": "strideA",
+  "pop": 12,
+  "batch": 3,
+  "seed": 193107,
+  "valid": 14,
+  "sigma": 0.58,
+  "interval": 4,
+  "base": "",
+  "mask": "",
+  "task": "stride",
+  "mod": "stride",
+  "hashes": {
+    "training\\p19\\train19.py": "dacbce9fe5d4906b712e50a838470fb13468f3fb57ac570748f08fbfd13cbca2",
+    "training\\p19\\stride19.py": "b0aad44ac339abee7272a2f3d25aef373086727bae02a1b6c4f9ba36eb4a1ba5",
+    "training\\p19\\sim19.py": "7525e30fd71b7592ae7bf8123ff09744df29ade443a952b2811b02bf79855cbc",
+    "training\\p19\\practice19.py": "c876f454972b4b85c5227c7dddb274109506c415a62ba39868a123d4b3eea368",
+    "training\\p19\\motion19.py": "6773457d5b785491f5868c262ebbf4eb245af9b26c3f7ac9559d94936fa8ce59",
+    "training\\p19\\space19.py": "6173e373bdbefc418b0bcfb16be0efa39060c587af5ba0f6254cb403ec137233",
+    "training\\p19\\run\\target.npy": "b516360b058e5606da04ad142707ad476bdb9f3f2003cb90cd0250fa43736aaa",
+    "training\\p18\\actor18.py": "2f89e29954145e3b3c51565f9273bd21a70b9d820763a1aa159939501810b734",
+    "training\\p18\\run\\chosen.npy": "8726fae4be4303ede30aac6ac846ff5e8c181d903870dd5baf91f0e625aebea5",
+    "training\\p18\\run\\fit\\human.npz": "d7dacebeae2c6feedb2fb7de461e5c4da8ebff5a6050b8906c97f6922591a181",
+    "training\\p18\\work_bridge\\best.npy": "753a602bdf4c7df80c03f9201f9659102fc7aa53d23c37a403a2c4899e65fa84",
+    "training\\p17e\\run\\guard\\best.npy": "a84dd9b2573007a0d0bf2d124f35277189bc8e801bc2dec91027634c679d10c1",
+    "ASTERIA\\assets\\unitree_g1\\g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489"
+  }
+}

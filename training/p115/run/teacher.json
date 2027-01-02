@@ -1,0 +1,158 @@
+{
+  "clips": [
+    {
+      "name": "07_04",
+      "sha256": "f505f65f5a80a471d9a276f15865e1aa99337afcc0f39c1141efa7035fd7c3f1",
+      "leg_m": 0.8075510314319863,
+      "fps": 120.0,
+      "left_virtual_sole": {
+        "quiet_frames": 99,
+        "quiet_speed_threshold_mps": 0.0270069647303163,
+        "floor_m": 0.04440712570622365,
+        "front_arm_m": 0.10997763697464627,
+        "back_arm_m": 0.04582401540610262,
+        "down_arm_m": 0.03207681078427183,
+        "neutral_up_in_ankle": [
+          0.006932013564060685,
+          -0.3956133682806752,
+          0.9183909897345284
+        ]
+      },
+      "right_virtual_sole": {
+        "quiet_frames": 99,
+        "quiet_speed_threshold_mps": 0.042295848309232886,
+        "floor_m": 0.03994395652187431,
+        "front_arm_m": 0.11449794194142576,
+        "back_arm_m": 0.0477074758089274,
+        "down_arm_m": 0.03339523306624918,
+        "neutral_up_in_ankle": [
+          0.009875845299840562,
+          0.4331048008896419,
+          0.901289464670456
+        ]
+      },
+      "frames": 449,
+      "cycles": [
+        {
+          "landmarks": [
+            60,
+            152,
+            236
+          ],
+          "stride_s": 1.4666666666666666,
+          "step_interval_s": 0.7333333333333333,
+          "step_rate_spm": 81.81818181818183,
+          "advance_per_step_m": 0.6749288283522704,
+          "advance_per_step_L": 0.8357723562750652,
+          "net_speed_mps": 0.9203574932076415,
+          "peak_to_peak_root_mid_y_m": 0.0988911473444079,
+          "peak_to_peak_root_mid_y_L": 0.1224580781836779,
+          "double_support_kinematic": 0.17045454545454544
+        },
+        {
+          "landmarks": [
+            236,
+            325,
+            407
+          ],
+          "stride_s": 1.425,
+          "step_interval_s": 0.7125,
+          "step_rate_spm": 84.21052631578947,
+          "advance_per_step_m": 0.6903013262225209,
+          "advance_per_step_L": 0.8548083023291385,
+          "net_speed_mps": 0.9688439666280996,
+          "peak_to_peak_root_mid_y_m": 0.08158870505929959,
+          "peak_to_peak_root_mid_y_L": 0.10103225911881109,
+          "double_support_kinematic": 0.12280701754385964
+        }
+      ]
+    },
+    {
+      "name": "07_05",
+      "sha256": "5662adf434c6e732c1d57121babec7e2af584c3e4890045530be8d8251f379ce",
+      "leg_m": 0.8075510314319863,
+      "fps": 120.0,
+      "left_virtual_sole": {
+        "quiet_frames": 114,
+        "quiet_speed_threshold_mps": 0.028048660815998126,
+        "floor_m": 0.04530614407773497,
+        "front_arm_m": 0.10915360883226057,
+        "back_arm_m": 0.04548067034677524,
+        "down_arm_m": 0.03183646924274267,
+        "neutral_up_in_ankle": [
+          -0.02341998516233495,
+          -0.39605043061087963,
+          0.9179300412928716
+        ]
+      },
+      "right_virtual_sole": {
+        "quiet_frames": 114,
+        "quiet_speed_threshold_mps": 0.07406288792474537,
+        "floor_m": 0.035207521218029926,
+        "front_arm_m": 0.1139019964102356,
+        "back_arm_m": 0.0474591651709315,
+        "down_arm_m": 0.03322141561965205,
+        "neutral_up_in_ankle": [
+          -0.007601264546033656,
+          0.43316983346819926,
+          0.901280265039923
+        ]
+      },
+      "frames": 517,
+      "cycles": [
+        {
+          "landmarks": [
+            36,
+            136,
+            230
+          ],
+          "stride_s": 1.6166666666666667,
+          "step_interval_s": 0.8083333333333333,
+          "step_rate_spm": 74.22680412371133,
+          "advance_per_step_m": 0.7596122957318868,
+          "advance_per_step_L": 0.940636896203213,
+          "net_speed_mps": 0.9397265514208909,
+          "peak_to_peak_root_mid_y_m": 0.06912304427018152,
+          "peak_to_peak_root_mid_y_L": 0.08559588382620154,
+          "double_support_kinematic": 0.14432989690721648
+        },
+        {
+          "landmarks": [
+            230,
+            323,
+            413
+          ],
+          "stride_s": 1.525,
+          "step_interval_s": 0.7625,
+          "step_rate_spm": 78.68852459016394,
+          "advance_per_step_m": 0.7540817856264601,
+          "advance_per_step_L": 0.933788400083259,
+          "net_speed_mps": 0.988959718854374,
+          "peak_to_peak_root_mid_y_m": 0.0963352855502567,
+          "peak_to_peak_root_mid_y_L": 0.11929312427405434,
+          "double_support_kinematic": 0.1092896174863388
+        }
+      ]
+    }
+  ],
+  "cycle_medians": {
+    "stride_s": 1.4958333333333331,
+    "step_interval_s": 0.7479166666666666,
+    "step_rate_spm": 80.25335320417288,
+    "advance_per_step_m": 0.7221915559244905,
+    "advance_per_step_L": 0.8942983512061988,
+    "net_speed_mps": 0.9542852590244952,
+    "peak_to_peak_root_mid_y_m": 0.08896199530477814,
+    "peak_to_peak_root_mid_y_L": 0.11016269169643271,
+    "double_support_kinematic": 0.13356845722553806
+  },
+  "split": {
+    "train": [
+      "07_04",
+      "07_05"
+    ],
+    "heldout": [
+      "08_04"
+    ]
+  }
+}

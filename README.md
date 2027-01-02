@@ -6,6 +6,44 @@
 <p align="center"><strong>人类消失后的第十二年，末班车还停在断桥前。</strong><br>
 一台 G1 要怎样穿过这座城，判断脚下能否站稳、手里的货物能否接住？</p>
 
+## 最新实验　｜　P2.1.5 · G1 与 Inspire DFQ
+
+[![同一供电箱前，P2.1.4 自建手与 P2.1.5 因时 DFQ 对照](training/p215/video/DFQ_AB_546.jpg)](training/p215/video/DFQ_AB.mp4)
+
+**能不能夹住拨板，跟着转过机械挡点，再松开？** 在标定工位上，G1 从站姿走近，推开柜门，五指同时承载 438 毫秒。拇指和中指连续对夹 616 毫秒，过挡后保持了 202 毫秒。夹持期间拨杆转了 24.42°，腕俯仰关节转了 24.25°。手离开后没有回碰。
+
+[Blender 原速对比](training/p215/video/DFQ_AB.mp4) · [MuJoCo 同机位对比](training/p215/video/Contact215.mp4) · [50 fps 微距与五指受力](training/p215/video/Macro215.mp4) · [独立核查](training/p215/checks/README.md) · [模型、轨迹和复跑说明](training/p215/README.md)
+
+**工位偏差仍会影响施力。** 在同一起步状态、32 种柜位及阻力扰动下，32 次都夹持过挡、复电、撤手并稳站，8 次同时满足载荷和碰撞限制。小扰动组通过 7/16，大扰动组通过 1/16。[逐例记录](training/p215/clean/sensitivity.json)
+
+新手来自[宇树发布的 G1 配套 Inspire DFQ](https://github.com/unitreerobotics/unitree_ros/blob/247d4bb35c692b82bd83e39a9ef710d6747c9c53/robots/g1_description/g1_29dof_rev_1_0_with_inspire_hand_DFQ.urdf)，有 6 个独立驱动、12 个运动关节。[原始文件及许可](training/p215/DFQ)随项目提供。对照为 [P2.1.4 自建手](training/p214/README.md)。两版的接近动作和控制器也有差异。全部证据来自本机 MuJoCo 仿真，尚未验证实机。
+
+### 从步态训练到供电箱作业
+
+| 阶段 | 研究问题 |
+| --- | --- |
+| [P1.7](training/p17) → [P1.13](training/p113) | 受推恢复、步态模仿和全身控制 |
+| [P1.14](training/p114) → [P2.0](training/p20) | 将连续仿真接入场景，完成开门、拨杆与复电 |
+| [P2.0.3](training/p203) → [P2.0.8](training/p208) | 步幅、换重、制动和独立运动学习 |
+| [P2.1.0](training/p210) → [P2.1.3](training/p213) | 阻力辨识、接触保护和步态切换 |
+| [P2.1.4](training/p214) → [P2.1.5](training/p215) | 分指控制、联动关节和持续过挡 |
+
+仓库包含 P2.1.4 与 P2.1.5 的完整交付清单及文件。此前阶段保留代码、实验说明、主要统计和部分权重。历史报告中的部分批量轨迹、动捕原始数据、影片和缓存仅在本地归档中。
+
+<details>
+<summary>复核 P2.1.5 标定回合</summary>
+
+使用 Python 3.12.3、NumPy 2.2.6、MuJoCo 3.3.7。在项目根目录执行下列命令。验证程序会重算步态和整段控制序列，按原始安装文件与记录逐项检查。不同平台的浮点结果可能有差异。
+
+~~~bash
+python -m pip install numpy==2.2.6 mujoco==3.3.7
+python -B training/p215/verify215.py
+~~~
+
+</details>
+
+## 早期实验　｜　P1.6
+
 <p align="center">
   <a href="training/p16/run/eval/G1_P16.mp4"><b>31 秒对比短片</b></a>　·　
   <a href="training/p16/README.md">实验报告</a>　·　

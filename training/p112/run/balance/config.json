@@ -1,0 +1,29 @@
+{
+  "stage": "balance",
+  "id": "balance",
+  "mod": "balance112",
+  "pop": 8,
+  "batch": 4,
+  "seed": 112045,
+  "valid": 14,
+  "sigma": 0.52,
+  "interval": 4,
+  "base": "",
+  "mask": "",
+  "task": "balance",
+  "hashes": {
+    "training\\p112\\train112.py": "7182b3c299b2658a8fc8aed9d0d7b6ba23247c311e30711cd8000a1837154e20",
+    "training\\p112\\core112.py": "b9539861190483e5bce771e13343b09e85f8a6cf67e1ebd7905a7e7c5f316843",
+    "training\\p112\\balance112.py": "fc4c3aecf9b5a676ae9e6f928058dba18247bf0e52cc47e8e42f2ff3a85c5c7f",
+    "training\\p112\\run\\free.npz": "caf097117b610749e698c07a8e7dae07b81b95b1b91d1baae64f807cb3e89b38",
+    "training\\p111\\run\\student.npz": "b3fbc2446b70fec41fd3c875d202420d1deff2cd7ebc046df20bcf1d7ebeff92",
+    "training\\p111\\run\\final.npz": "aaf63127c5870fc03e79ebf5f29807d115956708fee9ff79eccde7749fae508d",
+    "training\\p111\\student111.py": "c720c1eabca27f9a1a4ed6b055dd6d47fc3b070274b4b91eae02eb930b1d3a45",
+    "training\\p111\\release111.py": "532b3df5e9b0f01e6e19fa6580fbb95eb16abe9e8f604e648b518416bc511a77",
+    "training\\p110\\preview110.py": "1d778855d1e6f995583d73e0423a17325041380faaa962a9291645ca2b93dfce",
+    "training\\p110\\observer110.py": "98155d8919ae360b9735467f07dc258c7e5c165f607e2e3169918d0226396e5c",
+    "training\\p110\\run\\final.npz": "6ae64bc74fac82ff232c286a6a4e4919f941af1602e9366e0bd9c82915fa1948",
+    "training\\p19\\sim19.py": "7525e30fd71b7592ae7bf8123ff09744df29ade443a952b2811b02bf79855cbc",
+    "ASTERIA\\assets\\unitree_g1\\g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489"
+  }
+}

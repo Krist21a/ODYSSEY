@@ -1,0 +1,101 @@
+{
+ "platform": "Windows-11-10.0.26300-SP0",
+ "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+ "numpy": "2.2.6",
+ "mujoco": "3.3.7",
+ "cpu": 20,
+ "workers": 12,
+ "cuda_training": false,
+ "physics_step": 0.002,
+ "control_step": 0.02,
+ "gravity": 9.81,
+ "actuators": 29,
+ "samples": 1166863,
+ "physics_steps": 11668630,
+ "batch_seconds": 560.4796721000112,
+ "estimated_control_samples_per_s": 2081.900661317449,
+ "updates": 3137,
+ "ppo_worker_s": 3052.20012649996,
+ "runs": [
+  {
+   "name": "main",
+   "batches": 64,
+   "rollouts": 768,
+   "samples": 289979,
+   "optimizer_steps": 1443,
+   "worker_seconds": 642.5888495999843,
+   "seconds": 136.33925960000306,
+   "max_logprob_error": 1.1937117960769683e-12,
+   "gradcheck": {
+    "B": 1.798077242654017e-09,
+    "W": 3.5382350382917593e-09,
+    "bias": 2.6542585906952354e-09
+   },
+   "chosen": 48
+  },
+  {
+   "name": "nostyle",
+   "batches": 32,
+   "rollouts": 384,
+   "samples": 145039,
+   "optimizer_steps": 745,
+   "worker_seconds": 420.8921896000156,
+   "seconds": 96.63054540000121,
+   "max_logprob_error": 1.1226575225009583e-12,
+   "gradcheck": {
+    "B": 1.096671198297372e-09,
+    "W": 4.279797405359886e-09,
+    "bias": 1.7612062919170057e-09
+   },
+   "chosen": 24
+  },
+  {
+   "name": "phase",
+   "batches": 56,
+   "rollouts": 672,
+   "samples": 329638,
+   "optimizer_steps": 615,
+   "worker_seconds": 705.8707142999647,
+   "seconds": 126.80451240001094,
+   "max_logprob_error": 2.4158453015843406e-12,
+   "gradcheck": {
+    "B": 3.4546125959877827e-09,
+    "W": 5.755554255415518e-09,
+    "bias": 4.97889729444978e-10
+   },
+   "chosen": 44
+  },
+  {
+   "name": "fine",
+   "batches": 32,
+   "rollouts": 384,
+   "samples": 232522,
+   "optimizer_steps": 199,
+   "worker_seconds": 772.3983912000076,
+   "seconds": 122.51725689999512,
+   "max_logprob_error": 1.2505552149377763e-12,
+   "gradcheck": {
+    "B": 1.3063576886906958e-09,
+    "W": 4.465380953888598e-09,
+    "bias": 5.991937612748188e-09
+   },
+   "chosen": 8
+  },
+  {
+   "name": "rhythm",
+   "batches": 24,
+   "rollouts": 288,
+   "samples": 169685,
+   "optimizer_steps": 135,
+   "worker_seconds": 510.44998179998765,
+   "seconds": 78.18809780000083,
+   "max_logprob_error": 1.3642420526593924e-12,
+   "gradcheck": {
+    "B": 7.601965279491196e-09,
+    "W": 8.977372623064639e-09,
+    "bias": 5.847587747354055e-09
+   },
+   "chosen": 12
+  }
+ ]
+}

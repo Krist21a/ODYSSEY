@@ -1,0 +1,127 @@
+{
+  "cases": [
+    {
+      "seed": 8242002,
+      "title": "从真人步行到三代 G1",
+      "note": "左栏为真人独立行走记录。三台 G1 以 0.265 m/s 前进，没有姿态指令和外力，观察摆臂节奏与重心移动。",
+      "human": "08_04",
+      "view": "side",
+      "start_s": 1.08,
+      "end_s": 5.08,
+      "snapshot_s": 2.56
+    },
+    {
+      "seed": 8212025,
+      "title": "真人踉跄与机器人补步",
+      "note": "真人记录与机器人独立计时。右侧三台 G1 转弯时受到相同侧推，真人没有配对的外力测量。",
+      "human": "104_13",
+      "start_s": 0,
+      "end_s": 4.56,
+      "view": "oblique",
+      "snapshot_s": 2.22,
+      "anticipate": true
+    },
+    {
+      "seed": 8212025,
+      "title": "换手前受推，动作能否继续",
+      "note": "侧推冲量 7.88 N·s，左手前探很快换成右手前探。观察三条角动量曲线，以及恢复后原手势能否接上。",
+      "view": "front",
+      "anticipate": true,
+      "counter": "momentum",
+      "snapshot_s": 2.23
+    },
+    {
+      "seed": 8212025,
+      "title": "近看左脚的主动调整",
+      "note": "P1.12 的左脚在受推后 0.26 s 落下，沿推力方向比同版本无推时多移 6.47 cm。撤力后 1.28 s 确认重心恢复。",
+      "view": "feet",
+      "counter": "step",
+      "slow": true,
+      "start_s": 1.56,
+      "end_s": 3.58,
+      "snapshot_s": 2.38,
+      "anticipate": true
+    },
+    {
+      "seed": 8232000,
+      "title": "七段手势与中停重启",
+      "note": "看手臂收拢、右手前探、左臂示意、两臂展开和倾身查看怎样衔接。只给 P1.12 提前告知下一条手势，三版均完成精停。",
+      "view": "oblique",
+      "counter": "momentum",
+      "anticipate": true,
+      "snapshot_s": 5.8
+    },
+    {
+      "seed": 8232000,
+      "title": "放慢观察手势转换",
+      "note": "预告上限 0.24 s，实际准备从切换前 0.14 s 开始。这个回合双臂急动度从 P1.11 的 83.1 降至 61.0 rad/s³。",
+      "view": "upper",
+      "counter": "arm",
+      "anticipate": true,
+      "slow": true,
+      "start_s": 2.3,
+      "end_s": 5.08,
+      "snapshot_s": 3.14
+    },
+    {
+      "seed": 8212001,
+      "title": "重新选动作，来得及吗",
+      "view": "oblique",
+      "timings": [
+        682.9431,
+        1.12765,
+        1.5189
+      ],
+      "anticipate": true,
+      "snapshot_s": 2.9,
+      "note": "数字为本机八个配对场景中发生选动作时的完整控制调用中位数。影片按仿真时间播放，P1.10 试算时物理时钟等待。"
+    },
+    {
+      "seed": 8222009,
+      "title": "连续三次受推后换手前探",
+      "note": "全程只初始化一次。第二次受推后 P1.11 跌倒，另外两版中停、重启、承受第三次推力后都完成精停。",
+      "view": "oblique",
+      "counter": "momentum",
+      "anticipate": true,
+      "snapshot_s": 4.68
+    },
+    {
+      "seed": 8252011,
+      "title": "下坡时接住侧推",
+      "note": "三版都在修正后的 −3.5° 坡面受推。P1.12 仅从脚底运动估计坡度，走完并精停。P1.11 末段未稳，P1.10 跌倒。",
+      "view": "side",
+      "counter": "momentum",
+      "snapshot_s": 2.62
+    },
+    {
+      "seed": 8262007,
+      "title": "碎块地面上的落脚",
+      "note": "碎块高度从 1.1 到 2.1 cm 不等。注意脚掌的抬起与滑动，P1.10 跌倒。P1.11 与 P1.12 均精停。",
+      "view": "feet",
+      "slow": true,
+      "start_s": 1.55,
+      "end_s": 5.48,
+      "snapshot_s": 3.66,
+      "anticipate": true
+    },
+    {
+      "seed": 8263000,
+      "title": "看不见的矮坎",
+      "note": "3.2 cm 矮坎，三台 G1 都跌倒。主控制器没有地形地图和前向距离输入，内部用脚底运动推断接触变化。",
+      "view": "side",
+      "start_s": 0.84,
+      "end_s": 5.2,
+      "snapshot_s": 3.04
+    },
+    {
+      "seed": 8222021,
+      "title": "失衡发生在中停之后",
+      "note": "反例。P1.12 在中停到重新迈步的交界失衡，未等到第三次受推。前两版完成精停。",
+      "view": "front",
+      "counter": "momentum",
+      "anticipate": true,
+      "start_s": 2.9,
+      "snapshot_s": 7.44
+    }
+  ]
+}

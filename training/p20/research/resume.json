@@ -1,0 +1,20 @@
+{
+  "purpose": "Isolated restoration of the CEM state. Do not use this run for release selection.",
+  "training_steps_added": 19175,
+  "updates_before": 4,
+  "updates_after": 5,
+  "training_episodes_added": 21,
+  "elite_prefix_matches": true,
+  "input_state": "7df20fa9c9bed226f3fd6f4d807861339a4e1e97ebff971c19b32ad615aaf067",
+  "released_policy": "68dd9eabb41c5906f10b41292fa41e2ff97c14acc2edffc573c3bc49b9b187fb",
+  "additional_state": "d9453fbac07cb5ff3c24289cfc069cfb4c9b739e6ba5aaa15c8e1e96ed5f7968",
+  "score_by_option": [
+    19.967783079580872,
+    20.18024151956601,
+    19.828250182641444,
+    19.935867515610422,
+    19.831783823362713,
+    20.158683141222582,
+    19.585517655486903
+  ]
+}

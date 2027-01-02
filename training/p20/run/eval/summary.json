@@ -1,0 +1,269 @@
+{
+  "hard_learned": {
+    "n": 6,
+    "steps": 5456,
+    "arrival": 6,
+    "opened": 6,
+    "touched": 6,
+    "power": 6,
+    "stable": 6,
+    "cleared": 6,
+    "success": 6,
+    "fall": 0,
+    "false_on": 0,
+    "duration": {
+      "median": 18.2,
+      "max": 18.5
+    },
+    "door_peak_N": {
+      "median": 3.350521966727113,
+      "max": 3.5896674508455857
+    },
+    "lever_peak_N": {
+      "median": 5.4486416717859605,
+      "max": 5.749211188176916
+    },
+    "max_depth_mm": {
+      "median": 0.22912266229079692,
+      "max": 0.25218146527305607
+    },
+    "arm_work": {
+      "median": 49.507852439632764,
+      "max": 52.16899767474799
+    },
+    "position_error": {
+      "median": 0.01100100622995142,
+      "max": 0.030231387114511378
+    },
+    "power_on": {
+      "median": 14.227,
+      "max": 14.568
+    },
+    "extra_impact_N": {
+      "median": 0.0,
+      "max": 0.0
+    }
+  },
+  "low_g_learned": {
+    "n": 4,
+    "steps": 3626,
+    "arrival": 1,
+    "opened": 4,
+    "touched": 4,
+    "power": 4,
+    "stable": 4,
+    "cleared": 4,
+    "success": 1,
+    "fall": 0,
+    "false_on": 0,
+    "duration": {
+      "median": 18.09,
+      "max": 18.48
+    },
+    "door_peak_N": {
+      "median": 3.6351961474550825,
+      "max": 4.0205360755457535
+    },
+    "lever_peak_N": {
+      "median": 5.647613193175006,
+      "max": 6.884021215909974
+    },
+    "max_depth_mm": {
+      "median": 0.22707658782378104,
+      "max": 0.2646963833772898
+    },
+    "arm_work": {
+      "median": 57.327119521381746,
+      "max": 71.41089322686207
+    },
+    "position_error": {
+      "median": 0.06500986280617385,
+      "max": 0.08797578891627074
+    },
+    "power_on": {
+      "median": 14.163,
+      "max": 14.55
+    },
+    "extra_impact_N": {
+      "median": 0.0,
+      "max": 0.0
+    }
+  },
+  "negative_learned": {
+    "n": 4,
+    "steps": 3231,
+    "arrival": 4,
+    "opened": 2,
+    "touched": 1,
+    "power": 0,
+    "stable": 4,
+    "cleared": 4,
+    "success": 0,
+    "fall": 0,
+    "false_on": 0,
+    "duration": {
+      "median": 16.13,
+      "max": 17.38
+    },
+    "door_peak_N": {
+      "median": 1.6324587966237922,
+      "max": 3.337956765738978
+    },
+    "lever_peak_N": {
+      "median": 0.0,
+      "max": 26.53872351203187
+    },
+    "max_depth_mm": {
+      "median": 0.09060734340108674,
+      "max": 0.3807224465342225
+    },
+    "arm_work": {
+      "median": 47.68453185338983,
+      "max": 79.07205525797187
+    },
+    "position_error": {
+      "median": 0.017301956853407567,
+      "max": 0.022786743923562093
+    },
+    "power_on": {},
+    "extra_impact_N": {
+      "median": 0.0,
+      "max": 0.0
+    }
+  },
+  "test_base": {
+    "n": 16,
+    "steps": 14170,
+    "arrival": 16,
+    "opened": 16,
+    "touched": 16,
+    "power": 16,
+    "stable": 16,
+    "cleared": 16,
+    "success": 16,
+    "fall": 0,
+    "false_on": 0,
+    "duration": {
+      "median": 17.71,
+      "max": 18.04
+    },
+    "door_peak_N": {
+      "median": 4.157018395088453,
+      "max": 5.026524031471452
+    },
+    "lever_peak_N": {
+      "median": 5.589795328030862,
+      "max": 6.030498829001018
+    },
+    "max_depth_mm": {
+      "median": 0.28897520274983796,
+      "max": 0.3541118783173915
+    },
+    "arm_work": {
+      "median": 48.69796953881662,
+      "max": 53.39454485620596
+    },
+    "position_error": {
+      "median": 0.012710654770751718,
+      "max": 0.026217195709983966
+    },
+    "power_on": {
+      "median": 13.767,
+      "max": 14.098
+    },
+    "extra_impact_N": {
+      "median": 0.0,
+      "max": 0.0
+    }
+  },
+  "test_learned": {
+    "n": 16,
+    "steps": 14528,
+    "arrival": 16,
+    "opened": 16,
+    "touched": 16,
+    "power": 16,
+    "stable": 16,
+    "cleared": 16,
+    "success": 16,
+    "fall": 0,
+    "false_on": 0,
+    "duration": {
+      "median": 18.16,
+      "max": 18.48
+    },
+    "door_peak_N": {
+      "median": 3.4567064634822935,
+      "max": 3.6030447804753396
+    },
+    "lever_peak_N": {
+      "median": 4.436060268114305,
+      "max": 4.73106750479889
+    },
+    "max_depth_mm": {
+      "median": 0.22753128816721158,
+      "max": 0.254756933312368
+    },
+    "arm_work": {
+      "median": 48.94710637985165,
+      "max": 53.57564867253517
+    },
+    "position_error": {
+      "median": 0.012710654770751718,
+      "max": 0.026217195709983966
+    },
+    "power_on": {
+      "median": 14.251,
+      "max": 14.59
+    },
+    "extra_impact_N": {
+      "median": 0.0,
+      "max": 0.0
+    }
+  },
+  "test_legacy": {
+    "n": 16,
+    "steps": 14170,
+    "arrival": 16,
+    "opened": 16,
+    "touched": 16,
+    "power": 16,
+    "stable": 16,
+    "cleared": 16,
+    "success": 16,
+    "fall": 0,
+    "false_on": 0,
+    "duration": {
+      "median": 17.71,
+      "max": 18.04
+    },
+    "door_peak_N": {
+      "median": 4.226035489185332,
+      "max": 5.0311243299300585
+    },
+    "lever_peak_N": {
+      "median": 5.805809299309612,
+      "max": 6.26210075172297
+    },
+    "max_depth_mm": {
+      "median": 0.30650103177959953,
+      "max": 0.34417376086641355
+    },
+    "arm_work": {
+      "median": 44.27454731553402,
+      "max": 45.70287960155551
+    },
+    "position_error": {
+      "median": 0.009243672869865046,
+      "max": 0.032125757009257704
+    },
+    "power_on": {
+      "median": 13.765,
+      "max": 14.11
+    },
+    "extra_impact_N": {
+      "median": 0.0,
+      "max": 0.0
+    }
+  }
+}

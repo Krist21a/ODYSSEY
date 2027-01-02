@@ -1,0 +1,30 @@
+{
+  "id": "18_02",
+  "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/018/18_02.bvh",
+  "official": "https://mocap.cs.cmu.edu/search.php?subjectnumber=18&trinum=2",
+  "raw_sha256": "7bb21478d6fa641fbcd9a74b2cb0e4225fe7558dc65572127e0b1fe789f18b59",
+  "bytes": 231506,
+  "header_dt": 0.0083333,
+  "count": 301,
+  "seconds": 2.5083333333333333,
+  "last_sample_s": 2.5,
+  "rate_hz": 120.0,
+  "median_step_cadence_spm": null,
+  "step_extrema": [
+    [
+      52,
+      -1
+    ],
+    [
+      259,
+      1
+    ]
+  ],
+  "yaw_change_deg": 45.372226030506226,
+  "pelvis_median_height_m": 1.0112022222222221,
+  "pelvis_net_m": 0.262872026844308,
+  "median_horizontal_speed_mps": 0.3371253677648305,
+  "end_speed_mps": 0.5900900831139725,
+  "toe_low_p05_m": 0.039655606169622916,
+  "max_bone_length_error_m": 2.0053094987007271e-16
+}

@@ -1,0 +1,50 @@
+{
+  "P206": {
+    "hash": "20fd68d2efdd2e3e85ccd660a39448977f7967cb67afffc2a36aa83976014332",
+    "success": true,
+    "control": {
+      "calls": 800,
+      "p50_ms": 4.08695,
+      "p99_ms": 7.831958999999995,
+      "max_ms": 10.2969,
+      "over_20ms": 0
+    },
+    "cycle": {
+      "calls": 800,
+      "p50_ms": 6.74925,
+      "p99_ms": 12.300195999999998,
+      "max_ms": 17.5964,
+      "over_20ms": 0
+    }
+  },
+  "P205": {
+    "hash": "38d0cff0571ace4012b40b35e866f5698ec719944a46956ee04849ddacc55fb1",
+    "success": true,
+    "control": {
+      "calls": 800,
+      "p50_ms": 4.4176,
+      "p99_ms": 8.991153,
+      "max_ms": 14.5332,
+      "over_20ms": 0
+    },
+    "cycle": {
+      "calls": 800,
+      "p50_ms": 7.2458,
+      "p99_ms": 13.326335,
+      "max_ms": 31.0973,
+      "over_20ms": 3
+    }
+  },
+  "normal": {
+    "success": true,
+    "peak": 5.2986930254965365,
+    "impulse": 0.43098253886593135,
+    "action": "medium"
+  },
+  "locked": {
+    "success": false,
+    "peak": 4.546359622518535,
+    "impulse": 0.11632165191839268,
+    "action": "reject"
+  }
+}

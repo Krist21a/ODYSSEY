@@ -1,0 +1,283 @@
+{
+  "camera_sha256": "f3da44ea34fd511c2a39718509c5ca0479cc2a58412ab1adf394cc1cb8c512fe",
+  "min_above_deck_mm": 0.1,
+  "Receiver": {
+    "baked_sha256": "b7691af08b3dbe80786f9e52a7f12941d40c3bc0f79d1a1ea9642f2c5b7115d5",
+    "shots": [
+      {
+        "first": 75,
+        "last": 174,
+        "above_deck_triangles_in_shot_bounds": 39,
+        "triangle_pair_sets_tested": 8,
+        "overlaps": []
+      },
+      {
+        "first": 175,
+        "last": 274,
+        "above_deck_triangles_in_shot_bounds": 201,
+        "triangle_pair_sets_tested": 349,
+        "overlaps": [
+          {
+            "prop": "Wayfinding",
+            "link": "left_ankle_roll_link",
+            "frames": [
+              175,
+              176,
+              177,
+              178,
+              179,
+              180,
+              181
+            ],
+            "in_frame": [],
+            "line_of_sight_at_0_5_mm": [],
+            "intersecting_triangles": {
+              "min_z_mm": 0.49999915063381195,
+              "max_z_mm": 17.500000074505806,
+              "max_xyz_extent_mm": [
+                33970.001220703125,
+                60.00041961669922,
+                17.000000923871994
+              ]
+            }
+          },
+          {
+            "prop": "Fragments and airborne dust",
+            "link": "torso_link",
+            "frames": [
+              215,
+              216,
+              217,
+              218,
+              219,
+              220
+            ],
+            "in_frame": [
+              215,
+              216,
+              217,
+              218,
+              219,
+              220
+            ],
+            "line_of_sight_at_0_5_mm": [],
+            "intersecting_triangles": {
+              "min_z_mm": 860.3830337524414,
+              "max_z_mm": 866.3975596427917,
+              "max_xyz_extent_mm": [
+                0.0,
+                12.028694152832031,
+                6.014525890350342
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "first": 275,
+        "last": 474,
+        "above_deck_triangles_in_shot_bounds": 55,
+        "triangle_pair_sets_tested": 120,
+        "overlaps": [
+          {
+            "prop": "Fragments and airborne dust",
+            "link": "right_wrist_pitch_link",
+            "frames": [
+              284,
+              285,
+              286,
+              287,
+              288
+            ],
+            "in_frame": [
+              284,
+              285,
+              286,
+              287,
+              288
+            ],
+            "line_of_sight_at_0_5_mm": [],
+            "intersecting_triangles": {
+              "min_z_mm": 784.868007183075,
+              "max_z_mm": 789.3464021682739,
+              "max_xyz_extent_mm": [
+                0.0,
+                8.956819772720337,
+                4.478394985198975
+              ]
+            }
+          },
+          {
+            "prop": "Fragments and airborne dust",
+            "link": "right_wrist_roll_link",
+            "frames": [
+              292
+            ],
+            "in_frame": [
+              292
+            ],
+            "line_of_sight_at_0_5_mm": [],
+            "intersecting_triangles": {
+              "min_z_mm": 784.868007183075,
+              "max_z_mm": 789.3464021682739,
+              "max_xyz_extent_mm": [
+                0.0,
+                8.956819772720337,
+                4.478394985198975
+              ]
+            }
+          },
+          {
+            "prop": "Fragments and airborne dust",
+            "link": "head_link",
+            "frames": [
+              375,
+              376,
+              380,
+              381,
+              382
+            ],
+            "in_frame": [
+              375,
+              376,
+              380,
+              381,
+              382
+            ],
+            "line_of_sight_at_0_5_mm": [],
+            "intersecting_triangles": {
+              "min_z_mm": 1250.6470136642456,
+              "max_z_mm": 1259.4153337478638,
+              "max_xyz_extent_mm": [
+                0.0,
+                17.536595463752747,
+                8.768320083618164
+              ]
+            }
+          },
+          {
+            "prop": "Fragments and airborne dust",
+            "link": "torso_link",
+            "frames": [
+              378
+            ],
+            "in_frame": [
+              378
+            ],
+            "line_of_sight_at_0_5_mm": [],
+            "intersecting_triangles": {
+              "min_z_mm": 922.7699093818665,
+              "max_z_mm": 923.8929204940796,
+              "max_xyz_extent_mm": [
+                0.0,
+                2.2460706532001495,
+                1.1230111122131348
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Solitude": {
+    "baked_sha256": "53829be2b124ca1c1cc60230d63488bfd09153624d5ed8be061b3f3133c27ad6",
+    "shots": [
+      {
+        "first": 475,
+        "last": 649,
+        "above_deck_triangles_in_shot_bounds": 156,
+        "triangle_pair_sets_tested": 84,
+        "overlaps": [
+          {
+            "prop": "Oxalis and wild grass",
+            "link": "left_ankle_roll_link",
+            "frames": [
+              615,
+              616,
+              617,
+              618,
+              619,
+              620,
+              621,
+              622,
+              623,
+              624,
+              625,
+              626,
+              627,
+              628,
+              629,
+              630,
+              631,
+              632,
+              633,
+              634,
+              635,
+              636,
+              637,
+              638,
+              639,
+              640,
+              641,
+              642,
+              643,
+              644,
+              645,
+              646,
+              647,
+              648,
+              649
+            ],
+            "in_frame": [
+              615,
+              616,
+              617,
+              618,
+              619,
+              620,
+              621,
+              622,
+              623,
+              624,
+              625,
+              626,
+              627,
+              628,
+              629,
+              630,
+              631,
+              632,
+              633,
+              634,
+              635,
+              636,
+              637,
+              638,
+              639,
+              640,
+              641,
+              642,
+              643,
+              644,
+              645,
+              646,
+              647,
+              648,
+              649
+            ],
+            "line_of_sight_at_0_5_mm": [],
+            "intersecting_triangles": {
+              "min_z_mm": 3.7999998882412913,
+              "max_z_mm": 12.138262215256692,
+              "max_xyz_extent_mm": [
+                31.65292739868164,
+                32.78827667236328,
+                8.3382623270154
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

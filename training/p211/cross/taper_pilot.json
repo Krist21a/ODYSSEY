@@ -1,0 +1,218 @@
+[
+  {
+    "seed": 2521604,
+    "condition": "normal",
+    "mm": 3.0,
+    "success": true,
+    "peak": 2.8724236992406516,
+    "impulse": 0.3300584147912168,
+    "fall": false
+  },
+  {
+    "seed": 2521604,
+    "condition": "friction",
+    "mm": 3.0,
+    "success": true,
+    "peak": 6.441030752942629,
+    "impulse": 1.618615248384626,
+    "fall": false
+  },
+  {
+    "seed": 2521604,
+    "condition": "damping",
+    "mm": 3.0,
+    "success": true,
+    "peak": 4.596118122088628,
+    "impulse": 1.0854139138992764,
+    "fall": false
+  },
+  {
+    "seed": 2521604,
+    "condition": "ood",
+    "mm": 3.0,
+    "success": true,
+    "peak": 6.7175914143327375,
+    "impulse": 1.8533962165388003,
+    "fall": false
+  },
+  {
+    "seed": 2521606,
+    "condition": "normal",
+    "mm": 3.0,
+    "success": true,
+    "peak": 2.8437707949183313,
+    "impulse": 0.23083928228118522,
+    "fall": false
+  },
+  {
+    "seed": 2521606,
+    "condition": "friction",
+    "mm": 3.0,
+    "success": true,
+    "peak": 18.88778566584395,
+    "impulse": 1.4379683540883734,
+    "fall": false
+  },
+  {
+    "seed": 2521606,
+    "condition": "damping",
+    "mm": 3.0,
+    "success": true,
+    "peak": 4.974272182113406,
+    "impulse": 1.1052464438423175,
+    "fall": false
+  },
+  {
+    "seed": 2521606,
+    "condition": "ood",
+    "mm": 3.0,
+    "success": true,
+    "peak": 6.126981515059103,
+    "impulse": 1.6911707401210438,
+    "fall": false
+  },
+  {
+    "seed": 2521607,
+    "condition": "normal",
+    "mm": 3.0,
+    "success": true,
+    "peak": 3.2192983803097412,
+    "impulse": 0.3837220133700364,
+    "fall": false
+  },
+  {
+    "seed": 2521607,
+    "condition": "friction",
+    "mm": 3.0,
+    "success": true,
+    "peak": 5.74828770205189,
+    "impulse": 1.6046254876870627,
+    "fall": false
+  },
+  {
+    "seed": 2521607,
+    "condition": "damping",
+    "mm": 3.0,
+    "success": true,
+    "peak": 4.902178478745153,
+    "impulse": 1.1566926717241064,
+    "fall": false
+  },
+  {
+    "seed": 2521607,
+    "condition": "ood",
+    "mm": 3.0,
+    "success": true,
+    "peak": 5.903902016920512,
+    "impulse": 1.7242159230888097,
+    "fall": false
+  },
+  {
+    "seed": 2521604,
+    "condition": "normal",
+    "mm": 5.0,
+    "success": true,
+    "peak": 3.1710732348749344,
+    "impulse": 0.325859919487355,
+    "fall": false
+  },
+  {
+    "seed": 2521604,
+    "condition": "friction",
+    "mm": 5.0,
+    "success": true,
+    "peak": 6.433825196577681,
+    "impulse": 1.6154056544709097,
+    "fall": false
+  },
+  {
+    "seed": 2521604,
+    "condition": "damping",
+    "mm": 5.0,
+    "success": true,
+    "peak": 4.794501988711,
+    "impulse": 1.0531246380638157,
+    "fall": false
+  },
+  {
+    "seed": 2521604,
+    "condition": "ood",
+    "mm": 5.0,
+    "success": true,
+    "peak": 6.710196391502391,
+    "impulse": 1.8429829247642417,
+    "fall": false
+  },
+  {
+    "seed": 2521606,
+    "condition": "normal",
+    "mm": 5.0,
+    "success": true,
+    "peak": 2.8437707949183313,
+    "impulse": 0.2233270060085212,
+    "fall": false
+  },
+  {
+    "seed": 2521606,
+    "condition": "friction",
+    "mm": 5.0,
+    "success": true,
+    "peak": 5.621815993754134,
+    "impulse": 1.4303164956542327,
+    "fall": false
+  },
+  {
+    "seed": 2521606,
+    "condition": "damping",
+    "mm": 5.0,
+    "success": true,
+    "peak": 5.268947253544386,
+    "impulse": 1.072633361843618,
+    "fall": false
+  },
+  {
+    "seed": 2521606,
+    "condition": "ood",
+    "mm": 5.0,
+    "success": true,
+    "peak": 6.126981515059103,
+    "impulse": 1.6801961850522733,
+    "fall": false
+  },
+  {
+    "seed": 2521607,
+    "condition": "normal",
+    "mm": 5.0,
+    "success": true,
+    "peak": 3.2192983803097412,
+    "impulse": 0.3774210071599113,
+    "fall": false
+  },
+  {
+    "seed": 2521607,
+    "condition": "friction",
+    "mm": 5.0,
+    "success": true,
+    "peak": 5.690362792181865,
+    "impulse": 1.6031367015349591,
+    "fall": false
+  },
+  {
+    "seed": 2521607,
+    "condition": "damping",
+    "mm": 5.0,
+    "success": true,
+    "peak": 4.985574072784251,
+    "impulse": 1.1309171163838128,
+    "fall": false
+  },
+  {
+    "seed": 2521607,
+    "condition": "ood",
+    "mm": 5.0,
+    "success": true,
+    "peak": 5.903902016920512,
+    "impulse": 1.7140301375475566,
+    "fall": false
+  }
+]

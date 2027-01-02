@@ -1,0 +1,21 @@
+{
+  "camera_sha256": "f3da44ea34fd511c2a39718509c5ca0479cc2a58412ab1adf394cc1cb8c512fe",
+  "sets": {
+    "Receiver": {
+      "sha256": "b7691af08b3dbe80786f9e52a7f12941d40c3bc0f79d1a1ea9642f2c5b7115d5",
+      "samples": 14000,
+      "max_position_mm": 0.006098089968986642,
+      "max_basis_error": 2.853716891682012e-07,
+      "max_pivot_pixel_error": 0.005441224340368764,
+      "reveal_max_pivot_pixel_error": 0.0017548084110593717
+    },
+    "Solitude": {
+      "sha256": "53829be2b124ca1c1cc60230d63488bfd09153624d5ed8be061b3f3133c27ad6",
+      "samples": 6125,
+      "max_position_mm": 0.0009583580862226881,
+      "max_basis_error": 3.110613046655719e-07,
+      "max_pivot_pixel_error": 0.0005742075395760658,
+      "reveal_max_pivot_pixel_error": null
+    }
+  }
+}

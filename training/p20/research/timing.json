@@ -1,0 +1,104 @@
+{
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "mujoco": "3.3.7",
+  "numpy": "2.2.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "utc": "2026-12-31T15:27:01.968018+00:00",
+  "model_sha256": "68dd9eabb41c5906f10b41292fa41e2ff97c14acc2edffc573c3bc49b9b187fb",
+  "workers": 1,
+  "discarded_each": 25,
+  "episodes": [
+    {
+      "seed": 2016010,
+      "event_hash": "837448a59763e593aefcdc66a1ad87b653d9a4a1ee0fb5624df130a6146f4338",
+      "steps": 908,
+      "success": true,
+      "ctrl": {
+        "n": 883,
+        "p50_ms": 1.7696,
+        "p99_ms": 3.5812879999999967,
+        "maximum_ms": 4.874,
+        "over_20ms": 0
+      },
+      "cycle": {
+        "n": 883,
+        "p50_ms": 2.9693,
+        "p99_ms": 5.961543999999994,
+        "maximum_ms": 7.6686,
+        "over_20ms": 0
+      }
+    },
+    {
+      "seed": 2016011,
+      "event_hash": "a0212f8baa5c2321ece4cc63f0074af49f62ade574946ac5c76853a3085bdd8f",
+      "steps": 917,
+      "success": true,
+      "ctrl": {
+        "n": 892,
+        "p50_ms": 1.8498,
+        "p99_ms": 3.0883450000000017,
+        "maximum_ms": 4.2488,
+        "over_20ms": 0
+      },
+      "cycle": {
+        "n": 892,
+        "p50_ms": 3.01185,
+        "p99_ms": 5.1402980000000005,
+        "maximum_ms": 10.1706,
+        "over_20ms": 0
+      }
+    },
+    {
+      "seed": 2016012,
+      "event_hash": "8d6b825ac66160970db3d46ad4e34e325334a20a214446fa9a2fa455514939f1",
+      "steps": 924,
+      "success": true,
+      "ctrl": {
+        "n": 899,
+        "p50_ms": 2.0537,
+        "p99_ms": 3.7380339999999994,
+        "maximum_ms": 4.5125,
+        "over_20ms": 0
+      },
+      "cycle": {
+        "n": 899,
+        "p50_ms": 3.2648,
+        "p99_ms": 5.992223999999999,
+        "maximum_ms": 6.9053,
+        "over_20ms": 0
+      }
+    }
+  ],
+  "warm": {
+    "ctrl": {
+      "n": 2674,
+      "p50_ms": 1.8688500000000001,
+      "p99_ms": 3.6425229999999997,
+      "maximum_ms": 4.874,
+      "over_20ms": 0
+    },
+    "cycle": {
+      "n": 2674,
+      "p50_ms": 3.07645,
+      "p99_ms": 5.831819,
+      "maximum_ms": 10.1706,
+      "over_20ms": 0
+    }
+  },
+  "all": {
+    "ctrl": {
+      "n": 2749,
+      "p50_ms": 1.8507,
+      "p99_ms": 3.6382239999999997,
+      "maximum_ms": 4.874,
+      "over_20ms": 0
+    },
+    "cycle": {
+      "n": 2749,
+      "p50_ms": 3.0648,
+      "p99_ms": 5.82632,
+      "maximum_ms": 10.1706,
+      "over_20ms": 0
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "tests": [
+    "early",
+    "fixed",
+    "fast",
+    "passive"
+  ],
+  "force_auxiliary_excluded": true
+}

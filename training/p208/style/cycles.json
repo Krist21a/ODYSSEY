@@ -1,0 +1,110 @@
+[
+  {
+    "name": "07_04",
+    "cycle": 0,
+    "sha256": "320fceb9f8269b8d44f5142385e98e236eccc24cee3728d8227a4933abb82564",
+    "raw": {
+      "frames_clean_120Hz": [
+        57,
+        143,
+        234
+      ],
+      "right_off": 74,
+      "left_off": 162,
+      "duty": [
+        0.6043956043956044,
+        0.5988372093023255
+      ],
+      "period_s": 1.475,
+      "speed_mps": 0.9211926665155479,
+      "separation_over_leg": 0.7489641686585293,
+      "contralateral_r": 0.7351164763770477
+    },
+    "collisions": 0,
+    "margin": 0.15159480621279336,
+    "max_ankle_error": 4.2774214746361787e-16,
+    "seam_rad": 0.005889549406969619,
+    "period": 1.12
+  },
+  {
+    "name": "07_04",
+    "cycle": 1,
+    "sha256": "320fceb9f8269b8d44f5142385e98e236eccc24cee3728d8227a4933abb82564",
+    "raw": {
+      "frames_clean_120Hz": [
+        234,
+        320,
+        404
+      ],
+      "right_off": 244,
+      "left_off": 335,
+      "duty": [
+        0.5892857142857143,
+        0.5581395348837209
+      ],
+      "period_s": 1.4166666666666667,
+      "speed_mps": 0.964937822469841,
+      "separation_over_leg": 0.7679957155320876,
+      "contralateral_r": 0.6735370679478849
+    },
+    "collisions": 0,
+    "margin": 0.16238142171903897,
+    "max_ankle_error": 4.058511531260178e-16,
+    "seam_rad": 0.005674926231672983,
+    "period": 1.12
+  },
+  {
+    "name": "07_05",
+    "cycle": 0,
+    "sha256": "9931ac3f7582786117876b64afb2f73a9ef45776d81ff3460c861a9d7d82ae1e",
+    "raw": {
+      "frames_clean_120Hz": [
+        30,
+        131,
+        224
+      ],
+      "right_off": 45,
+      "left_off": 146,
+      "duty": [
+        0.5806451612903226,
+        0.5742574257425742
+      ],
+      "period_s": 1.6166666666666667,
+      "speed_mps": 0.9384249379783554,
+      "separation_over_leg": 0.8387742957358272,
+      "contralateral_r": 0.561646417966261
+    },
+    "collisions": 0,
+    "margin": 0.148137755536276,
+    "max_ankle_error": 5.013320832966251e-16,
+    "seam_rad": 0.008210679396352782,
+    "period": 1.12
+  },
+  {
+    "name": "07_05",
+    "cycle": 1,
+    "sha256": "9931ac3f7582786117876b64afb2f73a9ef45776d81ff3460c861a9d7d82ae1e",
+    "raw": {
+      "frames_clean_120Hz": [
+        224,
+        317,
+        409
+      ],
+      "right_off": 241,
+      "left_off": 331,
+      "duty": [
+        0.5760869565217391,
+        0.5913978494623656
+      ],
+      "period_s": 1.5416666666666667,
+      "speed_mps": 0.9922007685014667,
+      "separation_over_leg": 0.8440954188827352,
+      "contralateral_r": 0.793984723961699
+    },
+    "collisions": 0,
+    "margin": 0.15735472884087665,
+    "max_ankle_error": 4.791857652513983e-16,
+    "seam_rad": 0.0074608560186967265,
+    "period": 1.12
+  }
+]

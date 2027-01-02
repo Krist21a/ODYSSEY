@@ -1,0 +1,835 @@
+{
+  "frozen_sha256": {
+    "walk_fit.npz": "eb8a55ccfd0e98d8304803b60525f4294beca918f3d6129c8ab439250f445d9a",
+    "walk_fit.json": "68d5111a464e8e3f0ac52adfc3f45dc9e3a2ea761d37e4451b40cbaeec8ba578",
+    "maneuvers.npz": "c04fa3fe4cfd47db5c2c99526dc3072330cb69e242e3b3ede56ea3191a888eda",
+    "maneuvers.json": "4e3629a923ee85a4e063a78770e3f92c2dc685c8e33bac3b084209912df560d1"
+  },
+  "fit": [
+    "07_04",
+    "07_05"
+  ],
+  "holdout": [
+    "08_04"
+  ],
+  "holdout_medians": {
+    "stride_s": 1.3208333333333333,
+    "step_interval_s": 0.6604166666666667,
+    "step_rate_spm": 90.85263912108908,
+    "advance_per_step_m": 0.6982329552898814,
+    "advance_per_step_L": 0.8736533614277953,
+    "net_speed_mps": 1.0573086015146438,
+    "peak_to_peak_root_mid_y_m": 0.06049210942506686,
+    "peak_to_peak_root_mid_y_L": 0.0756898315077761
+  },
+  "holdout_clips": [
+    {
+      "name": "08_04",
+      "sha256": "b08f2ad4403210d5d174180235b9abb77de70b13b22fbbd3e2c3587dc75cba1e",
+      "leg_m": 0.7992105177146831,
+      "fps": 120.0,
+      "left_virtual_sole": {
+        "quiet_frames": 107,
+        "quiet_speed_threshold_mps": 0.05896644183840203,
+        "floor_m": 0.03028944103740419,
+        "front_arm_m": 0.1110412255930199,
+        "back_arm_m": 0.046267177330424965,
+        "down_arm_m": 0.03238702413129747,
+        "neutral_up_in_ankle": [
+          -0.007042529700957291,
+          -0.40866213088979153,
+          0.9126585700863309
+        ]
+      },
+      "right_virtual_sole": {
+        "quiet_frames": 107,
+        "quiet_speed_threshold_mps": 0.045060728424450615,
+        "floor_m": 0.011649136140472183,
+        "front_arm_m": 0.10571601297421003,
+        "back_arm_m": 0.044048338739254185,
+        "down_arm_m": 0.03083383711747793,
+        "neutral_up_in_ankle": [
+          -0.030037354896087665,
+          0.49120562177471455,
+          0.8705255851770026
+        ]
+      },
+      "frames": 484,
+      "cycles": [
+        {
+          "landmarks": [
+            43,
+            122,
+            201
+          ],
+          "stride_s": 1.3166666666666667,
+          "step_interval_s": 0.6583333333333333,
+          "step_rate_spm": 91.13924050632912,
+          "advance_per_step_m": 0.7059418554881305,
+          "advance_per_step_L": 0.8832990055070203,
+          "net_speed_mps": 1.072316742513616,
+          "peak_to_peak_root_mid_y_m": 0.05751267856977025,
+          "peak_to_peak_root_mid_y_L": 0.07196186398325427
+        },
+        {
+          "landmarks": [
+            201,
+            280,
+            360
+          ],
+          "stride_s": 1.325,
+          "step_interval_s": 0.6625,
+          "step_rate_spm": 90.56603773584906,
+          "advance_per_step_m": 0.6905240550916323,
+          "advance_per_step_L": 0.8640077173485701,
+          "net_speed_mps": 1.0423004605156714,
+          "peak_to_peak_root_mid_y_m": 0.06347154028036348,
+          "peak_to_peak_root_mid_y_L": 0.07941779903229793
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "root_mid_y_m": {
+      "train_fundamental": {
+        "sin": -0.006127517225250735,
+        "cos": -0.0414187860222025,
+        "peak_phase": 0.5233759127727622,
+        "amplitude": 0.04186958684891388
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.002326836930536994,
+        "cos": -0.02236747895986376,
+        "peak_phase": 0.5164971806636656,
+        "amplitude": 0.022488181009616113
+      },
+      "shape_corr": 0.9854132121039609,
+      "rmse": 0.014983558744017493,
+      "centered_rmse": 0.014983558744017493,
+      "train_ptp": 0.08217301589463412,
+      "diagnostic_ptp": 0.04260423410593911
+    },
+    "root_mid_y_L": {
+      "train_fundamental": {
+        "sin": -0.007587777102315318,
+        "cos": -0.051289372943722,
+        "peak_phase": 0.5233759127727623,
+        "amplitude": 0.05184760494289609
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.0029114193056299026,
+        "cos": -0.027986967718871943,
+        "peak_phase": 0.5164971806636656,
+        "amplitude": 0.02813799432209721
+      },
+      "shape_corr": 0.9854132121039613,
+      "rmse": 0.01835950324332231,
+      "centered_rmse": 0.01835950324332231,
+      "train_ptp": 0.10175581814182222,
+      "diagnostic_ptp": 0.05330789968551035
+    },
+    "root_mid_y_path_L": {
+      "train_fundamental": {
+        "sin": -0.01122053078014433,
+        "cos": -0.04601352816953695,
+        "peak_phase": 0.5380674449989072,
+        "amplitude": 0.04736185264109647
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.002931490644705868,
+        "cos": -0.026311823725954406,
+        "peak_phase": 0.5176591716109847,
+        "amplitude": 0.02647462379686811
+      },
+      "shape_corr": 0.9777944711255947,
+      "rmse": 0.01624712158172136,
+      "centered_rmse": 0.01624712158172136,
+      "train_ptp": 0.09749231518066699,
+      "diagnostic_ptp": 0.04940812369496698
+    },
+    "hip_mid_y_L": {
+      "train_fundamental": {
+        "sin": -0.016467905410296364,
+        "cos": -0.058131084237015594,
+        "peak_phase": 0.5439356958206509,
+        "amplitude": 0.06041866320246974
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.012240404999958859,
+        "cos": -0.03186857507903662,
+        "peak_phase": 0.5583646931054613,
+        "amplitude": 0.034138447418287955
+      },
+      "shape_corr": 0.9858183123933413,
+      "rmse": 0.020339585776734316,
+      "centered_rmse": 0.020339585776734316,
+      "train_ptp": 0.12117458692466421,
+      "diagnostic_ptp": 0.06332464330510226
+    },
+    "root_mid_x_L": {
+      "train_fundamental": {
+        "sin": -2.7755575615628914e-17,
+        "cos": 6.938893903907228e-18,
+        "peak_phase": 0.7889895651886847,
+        "amplitude": 2.8609792490763984e-17
+      },
+      "diagnostic_fundamental": {
+        "sin": -1.734723475976807e-17,
+        "cos": -6.938893903907228e-18,
+        "peak_phase": 0.6894405292045783,
+        "amplitude": 1.8683543625880677e-17
+      },
+      "shape_corr": 0.9806098301637858,
+      "rmse": 0.025679599154370937,
+      "centered_rmse": 0.01793463119131546,
+      "train_ptp": 0.22930737708773857,
+      "diagnostic_ptp": 0.19996164872761937
+    },
+    "root_height_m": {
+      "train_fundamental": {
+        "sin": -1.1102230246251565e-16,
+        "cos": -1.1102230246251565e-16,
+        "peak_phase": 0.625,
+        "amplitude": 1.5700924586837752e-16
+      },
+      "diagnostic_fundamental": {
+        "sin": 1.1102230246251565e-16,
+        "cos": 0.0,
+        "peak_phase": 0.25,
+        "amplitude": 1.1102230246251565e-16
+      },
+      "shape_corr": 0.978684286150715,
+      "rmse": 0.04316468407011751,
+      "centered_rmse": 0.003030746433780602,
+      "train_ptp": 0.03533894998601783,
+      "diagnostic_ptp": 0.027435662427048535
+    },
+    "body_speed_mps": {
+      "train_fundamental": {
+        "sin": 0.0,
+        "cos": -5.551115123125783e-17,
+        "peak_phase": 0.5,
+        "amplitude": 5.551115123125783e-17
+      },
+      "diagnostic_fundamental": {
+        "sin": 1.1102230246251565e-16,
+        "cos": -5.551115123125783e-17,
+        "peak_phase": 0.32379180882521663,
+        "amplitude": 1.2412670766236366e-16
+      },
+      "shape_corr": 0.9117451372264097,
+      "rmse": 0.11761146996004629,
+      "centered_rmse": 0.06617541088251032,
+      "train_ptp": 0.38947629012275653,
+      "diagnostic_ptp": 0.24487326722553848
+    },
+    "ankle_gap_x_L": {
+      "train_fundamental": {
+        "sin": 0.814197959326268,
+        "cos": -0.005751954476530374,
+        "peak_phase": 0.2511243417498974,
+        "amplitude": 0.8142182766011576
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.7997302946679193,
+        "cos": -0.05934871953216106,
+        "peak_phase": 0.26178942369083136,
+        "amplitude": 0.8019294325062176
+      },
+      "shape_corr": 0.9977297266174542,
+      "rmse": 0.039505455894811387,
+      "centered_rmse": 0.03950545589481139,
+      "train_ptp": 1.5923211195953422,
+      "diagnostic_ptp": 1.5686929577003452
+    },
+    "ankle_width_path_L": {
+      "train_fundamental": {
+        "sin": 1.3877787807814457e-17,
+        "cos": -2.0816681711721685e-17,
+        "peak_phase": 0.4064164790945006,
+        "amplitude": 2.5018537765542006e-17
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.0,
+        "cos": -6.938893903907228e-18,
+        "peak_phase": 0.5,
+        "amplitude": 6.938893903907228e-18
+      },
+      "shape_corr": 0.9228367986710898,
+      "rmse": 0.017618474269628936,
+      "centered_rmse": 0.015786655190434422,
+      "train_ptp": 0.08411461081959459,
+      "diagnostic_ptp": 0.04534001963563811
+    },
+    "left_anchor_proxy": {
+      "train_fundamental": {
+        "sin": 0.035559694843472656,
+        "cos": -1.1348115362954356,
+        "peak_phase": 0.4950144585612279,
+        "amplitude": 1.1353685369986997
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.0009029738516291574,
+        "cos": -1.135005800263237,
+        "peak_phase": 0.5001266184909506,
+        "amplitude": 1.1350061594515546
+      },
+      "shape_corr": 0.9992795135192578,
+      "rmse": 0.03129868608186159,
+      "centered_rmse": 0.03129868608186159,
+      "train_ptp": 1.9320565106188046,
+      "diagnostic_ptp": 1.9358635949224952
+    },
+    "hip_yaw_rad": {
+      "train_fundamental": {
+        "sin": -0.05745054538164479,
+        "cos": 0.03709199804686579,
+        "peak_phase": 0.8412434515795166,
+        "amplitude": 0.0683840733194296
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.024927346788196244,
+        "cos": 0.019779148119586188,
+        "peak_phase": 0.8567528074578803,
+        "amplitude": 0.031821177197513095
+      },
+      "shape_corr": 0.8108592060511105,
+      "rmse": 0.032113062360393664,
+      "centered_rmse": 0.032113062360393664,
+      "train_ptp": 0.16319613073778805,
+      "diagnostic_ptp": 0.08643061075372471
+    },
+    "shoulder_yaw_rad": {
+      "train_fundamental": {
+        "sin": 0.09864130698724731,
+        "cos": 0.06451318611368466,
+        "peak_phase": 0.15781831458016735,
+        "amplitude": 0.11786457748913064
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.13930129434377556,
+        "cos": -5.13216103426202e-05,
+        "peak_phase": 0.2500586361213827,
+        "amplitude": 0.13930130379777098
+      },
+      "shape_corr": 0.832260942002735,
+      "rmse": 0.05517257774339989,
+      "centered_rmse": 0.0551725777433999,
+      "train_ptp": 0.21708248063914565,
+      "diagnostic_ptp": 0.2847291774691041
+    },
+    "shoulder_hip_yaw_rad": {
+      "train_fundamental": {
+        "sin": 0.156091852368892,
+        "cos": 0.02742118806681888,
+        "peak_phase": 0.22232311585031778,
+        "amplitude": 0.15848213757691376
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.16422864113197178,
+        "cos": -0.019830469729928822,
+        "peak_phase": 0.26912523272702205,
+        "amplitude": 0.1654215647905786
+      },
+      "shape_corr": 0.9540761499878082,
+      "rmse": 0.03507392097788885,
+      "centered_rmse": 0.03507392097788885,
+      "train_ptp": 0.2976675734531871,
+      "diagnostic_ptp": 0.33450627229841756
+    },
+    "hip_tilt_rad": {
+      "train_fundamental": {
+        "sin": -0.07261490915170456,
+        "cos": -0.05602316870981626,
+        "peak_phase": 0.6454150964338508,
+        "amplitude": 0.09171434164512572
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.08086238187342557,
+        "cos": -0.033689421560084795,
+        "peak_phase": 0.6871724714700862,
+        "amplitude": 0.08759966853417203
+      },
+      "shape_corr": 0.9617596392116768,
+      "rmse": 0.01861286287874851,
+      "centered_rmse": 0.01861286287874851,
+      "train_ptp": 0.2229778340482349,
+      "diagnostic_ptp": 0.21615355393101532
+    },
+    "shoulder_tilt_rad": {
+      "train_fundamental": {
+        "sin": -0.02098077364214982,
+        "cos": -0.011068406876513483,
+        "peak_phase": 0.6727392015530171,
+        "amplitude": 0.023721351002992632
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.04377520047551624,
+        "cos": 0.054118307489856896,
+        "peak_phase": 0.8917536316774917,
+        "amplitude": 0.06960646077943008
+      },
+      "shape_corr": 0.20767896380106812,
+      "rmse": 0.049343542279197794,
+      "centered_rmse": 0.049343542279197794,
+      "train_ptp": 0.0437285204261041,
+      "diagnostic_ptp": 0.1627472726866616
+    },
+    "L_knee_rad": {
+      "train_fundamental": {
+        "sin": 0.14981796462037805,
+        "cos": 0.2526225365919542,
+        "peak_phase": 0.08519469081400953,
+        "amplitude": 0.29370660278098293
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.048589005902542504,
+        "cos": 0.21509154989488186,
+        "peak_phase": 0.0353594751840129,
+        "amplitude": 0.2205113746063449
+      },
+      "shape_corr": 0.9690991545553422,
+      "rmse": 0.11036714151355811,
+      "centered_rmse": 0.08646964371729629,
+      "train_ptp": 1.2181570773522739,
+      "diagnostic_ptp": 1.057645492600771
+    },
+    "L_thigh_rad": {
+      "train_fundamental": {
+        "sin": 0.511104595111648,
+        "cos": 0.11000303172806843,
+        "peak_phase": 0.21626038893004798,
+        "amplitude": 0.5228083531597482
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.4547453701197051,
+        "cos": 0.06156427454373967,
+        "peak_phase": 0.2285835163791905,
+        "amplitude": 0.45889379113843387
+      },
+      "shape_corr": 0.996071345336558,
+      "rmse": 0.07516621498877818,
+      "centered_rmse": 0.05739804550557751,
+      "train_ptp": 1.1328061556298157,
+      "diagnostic_ptp": 0.9677886351041718
+    },
+    "L_shoulder_swing_rad": {
+      "train_fundamental": {
+        "sin": -0.23386394707002126,
+        "cos": -0.15056325465981,
+        "peak_phase": 0.658961889830505,
+        "amplitude": 0.27813960414317934
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.5205289954363803,
+        "cos": -0.13649327998873453,
+        "peak_phase": 0.7091852460625921,
+        "amplitude": 0.5381271695167326
+      },
+      "shape_corr": 0.930971061851107,
+      "rmse": 0.20918500658388237,
+      "centered_rmse": 0.20636262556220217,
+      "train_ptp": 0.5997105194210719,
+      "diagnostic_ptp": 1.1051663511659258
+    },
+    "L_ankle_height_L": {
+      "train_fundamental": {
+        "sin": -0.03685012059378191,
+        "cos": 0.059779720083263294,
+        "peak_phase": 0.9120805533925864,
+        "amplitude": 0.07022496935570412
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.035304992100902405,
+        "cos": 0.06066523897219747,
+        "peak_phase": 0.9161170296922309,
+        "amplitude": 0.07019055268908066
+      },
+      "shape_corr": 0.9970799449656491,
+      "rmse": 0.008136315172459954,
+      "centered_rmse": 0.004582460826941735,
+      "train_ptp": 0.195301745627198,
+      "diagnostic_ptp": 0.1989764215538405
+    },
+    "L_fore_height_L": {
+      "train_fundamental": {
+        "sin": 0.014167410270237444,
+        "cos": 0.044109270026256205,
+        "peak_phase": 0.04946234598334967,
+        "amplitude": 0.04632864358055838
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.018494493266921465,
+        "cos": 0.03947532928344531,
+        "peak_phase": 0.0697318028530178,
+        "amplitude": 0.043592979976558595
+      },
+      "shape_corr": 0.9767573087406399,
+      "rmse": 0.01219834367725461,
+      "centered_rmse": 0.00894000899378759,
+      "train_ptp": 0.13133422971813202,
+      "diagnostic_ptp": 0.11495902958702871
+    },
+    "L_heel_height_L": {
+      "train_fundamental": {
+        "sin": -0.06244087157986916,
+        "cos": 0.07428606094930074,
+        "peak_phase": 0.8887538747116221,
+        "amplitude": 0.09704267769912853
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.06313398018554592,
+        "cos": 0.07786905687773635,
+        "peak_phase": 0.89157183395423,
+        "amplitude": 0.10024714196971923
+      },
+      "shape_corr": 0.9982229740766206,
+      "rmse": 0.0071953451048427505,
+      "centered_rmse": 0.00574279352022814,
+      "train_ptp": 0.266507496108542,
+      "diagnostic_ptp": 0.2785016253606497
+    },
+    "L_foot_pitch_rad": {
+      "train_fundamental": {
+        "sin": 0.4288603342696632,
+        "cos": -0.18430168815168962,
+        "peak_phase": 0.31459860454417854,
+        "amplitude": 0.4667850667764018
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.47394313979285885,
+        "cos": -0.24485068406484728,
+        "peak_phase": 0.3258944132553808,
+        "amplitude": 0.5334547377648239
+      },
+      "shape_corr": 0.9920960901713292,
+      "rmse": 0.0743361310932296,
+      "centered_rmse": 0.06609063780695722,
+      "train_ptp": 1.6866143737661936,
+      "diagnostic_ptp": 1.7268452776780183
+    },
+    "L_fore_x_ankle_L": {
+      "train_fundamental": {
+        "sin": 0.026191551901167495,
+        "cos": -0.02622618047619326,
+        "peak_phase": 0.37510514205471807,
+        "amplitude": 0.03706494210654336
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.03192733065848545,
+        "cos": -0.026973728434739594,
+        "peak_phase": 0.3616464302763985,
+        "amplitude": 0.041796369084495175
+      },
+      "shape_corr": 0.9962001816631769,
+      "rmse": 0.007051997032245837,
+      "centered_rmse": 0.00424715771972572,
+      "train_ptp": 0.11544156316916668,
+      "diagnostic_ptp": 0.1237217500263348
+    },
+    "L_heel_x_ankle_L": {
+      "train_fundamental": {
+        "sin": 0.011335525260743967,
+        "cos": 0.0013948850675550677,
+        "peak_phase": 0.2305132650422659,
+        "amplitude": 0.011421026104893234
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.01042866913703722,
+        "cos": 0.0002464275657908608,
+        "peak_phase": 0.24623989721289585,
+        "amplitude": 0.01043158025013345
+      },
+      "shape_corr": 0.9715971439404437,
+      "rmse": 0.0034577468109428344,
+      "centered_rmse": 0.0028725615943769696,
+      "train_ptp": 0.04321152123212658,
+      "diagnostic_ptp": 0.03913938031504083
+    },
+    "L_fore_z_ankle_L": {
+      "train_fundamental": {
+        "sin": 0.05101753086401935,
+        "cos": -0.015670450057007113,
+        "peak_phase": 0.29742990655339563,
+        "amplitude": 0.053369949039232936
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.05379948536782388,
+        "cos": -0.021189909688752145,
+        "peak_phase": 0.30971640580323145,
+        "amplitude": 0.05782211426833307
+      },
+      "shape_corr": 0.9881570417447877,
+      "rmse": 0.007812361565408658,
+      "centered_rmse": 0.007651745757089785,
+      "train_ptp": 0.1881434393926341,
+      "diagnostic_ptp": 0.17763174056677966
+    },
+    "L_heel_z_ankle_L": {
+      "train_fundamental": {
+        "sin": -0.0255907509860873,
+        "cos": 0.014506340866037465,
+        "peak_phase": 0.8320753102414562,
+        "amplitude": 0.02941632984166442
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.027828988084643513,
+        "cos": 0.017203817905538904,
+        "peak_phase": 0.8381229542279098,
+        "amplitude": 0.03271733375967809
+      },
+      "shape_corr": 0.9958425750486427,
+      "rmse": 0.0038384856408022524,
+      "centered_rmse": 0.00300521808208782,
+      "train_ptp": 0.10007874373902081,
+      "diagnostic_ptp": 0.1013168955870198
+    },
+    "R_knee_rad": {
+      "train_fundamental": {
+        "sin": -0.14981796462037789,
+        "cos": -0.2526225365919542,
+        "peak_phase": 0.5851946908140094,
+        "amplitude": 0.2937066027809829
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.048589005902542615,
+        "cos": -0.21509154989488205,
+        "peak_phase": 0.535359475184013,
+        "amplitude": 0.2205113746063451
+      },
+      "shape_corr": 0.9690991545553422,
+      "rmse": 0.1103671415135579,
+      "centered_rmse": 0.08646964371729611,
+      "train_ptp": 1.2181570773522739,
+      "diagnostic_ptp": 1.0576454926007712
+    },
+    "R_thigh_rad": {
+      "train_fundamental": {
+        "sin": -0.511104595111648,
+        "cos": -0.11000303172806847,
+        "peak_phase": 0.716260388930048,
+        "amplitude": 0.5228083531597483
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.45474537011970523,
+        "cos": -0.06156427454373958,
+        "peak_phase": 0.7285835163791905,
+        "amplitude": 0.4588937911384339
+      },
+      "shape_corr": 0.9960713453365577,
+      "rmse": 0.07516621498877804,
+      "centered_rmse": 0.057398045505577464,
+      "train_ptp": 1.1328061556298155,
+      "diagnostic_ptp": 0.9677886351041722
+    },
+    "R_shoulder_swing_rad": {
+      "train_fundamental": {
+        "sin": 0.23386394707002148,
+        "cos": 0.15056325465981005,
+        "peak_phase": 0.15896188983050494,
+        "amplitude": 0.27813960414317956
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.5205289954363802,
+        "cos": 0.13649327998873453,
+        "peak_phase": 0.20918524606259212,
+        "amplitude": 0.5381271695167325
+      },
+      "shape_corr": 0.930971061851107,
+      "rmse": 0.20918500658388217,
+      "centered_rmse": 0.20636262556220195,
+      "train_ptp": 0.5997105194210725,
+      "diagnostic_ptp": 1.1051663511659258
+    },
+    "R_ankle_height_L": {
+      "train_fundamental": {
+        "sin": 0.036850120593781864,
+        "cos": -0.059779720083263294,
+        "peak_phase": 0.41208055339258653,
+        "amplitude": 0.07022496935570409
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.03530499210090237,
+        "cos": -0.06066523897219745,
+        "peak_phase": 0.41611702969223097,
+        "amplitude": 0.07019055268908063
+      },
+      "shape_corr": 0.9970799449656492,
+      "rmse": 0.008136315172459963,
+      "centered_rmse": 0.004582460826941729,
+      "train_ptp": 0.1953017456271979,
+      "diagnostic_ptp": 0.19897642155384043
+    },
+    "R_fore_height_L": {
+      "train_fundamental": {
+        "sin": -0.014167410270237464,
+        "cos": -0.044109270026256205,
+        "peak_phase": 0.5494623459833498,
+        "amplitude": 0.04632864358055839
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.018494493266921472,
+        "cos": -0.039475329283445326,
+        "peak_phase": 0.5697318028530178,
+        "amplitude": 0.04359297997655861
+      },
+      "shape_corr": 0.9767573087406398,
+      "rmse": 0.012198343677254605,
+      "centered_rmse": 0.008940008993787583,
+      "train_ptp": 0.13133422971813213,
+      "diagnostic_ptp": 0.11495902958702878
+    },
+    "R_heel_height_L": {
+      "train_fundamental": {
+        "sin": 0.06244087157986912,
+        "cos": -0.07428606094930074,
+        "peak_phase": 0.38875387471162226,
+        "amplitude": 0.0970426776991285
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.06313398018554595,
+        "cos": -0.07786905687773635,
+        "peak_phase": 0.39157183395423,
+        "amplitude": 0.10024714196971925
+      },
+      "shape_corr": 0.9982229740766208,
+      "rmse": 0.007195345104842767,
+      "centered_rmse": 0.00574279352022817,
+      "train_ptp": 0.2665074961085419,
+      "diagnostic_ptp": 0.2785016253606499
+    },
+    "R_foot_pitch_rad": {
+      "train_fundamental": {
+        "sin": -0.4288603342696632,
+        "cos": 0.18430168815168974,
+        "peak_phase": 0.8145986045441785,
+        "amplitude": 0.46678506677640186
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.47394313979285885,
+        "cos": 0.24485068406484733,
+        "peak_phase": 0.8258944132553808,
+        "amplitude": 0.5334547377648239
+      },
+      "shape_corr": 0.9920960901713293,
+      "rmse": 0.07433613109322953,
+      "centered_rmse": 0.06609063780695718,
+      "train_ptp": 1.6866143737661938,
+      "diagnostic_ptp": 1.7268452776780183
+    },
+    "R_fore_x_ankle_L": {
+      "train_fundamental": {
+        "sin": -0.026191551901167467,
+        "cos": 0.026226180476193215,
+        "peak_phase": 0.875105142054718,
+        "amplitude": 0.03706494210654331
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.03192733065848542,
+        "cos": 0.026973728434739594,
+        "peak_phase": 0.8616464302763985,
+        "amplitude": 0.041796369084495154
+      },
+      "shape_corr": 0.9962001816631773,
+      "rmse": 0.00705199703224586,
+      "centered_rmse": 0.00424715771972572,
+      "train_ptp": 0.11544156316916661,
+      "diagnostic_ptp": 0.12372175002633466
+    },
+    "R_heel_x_ankle_L": {
+      "train_fundamental": {
+        "sin": -0.01133552526074396,
+        "cos": -0.0013948850675550677,
+        "peak_phase": 0.7305132650422659,
+        "amplitude": 0.011421026104893227
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.010428669137037223,
+        "cos": -0.00024642756579085386,
+        "peak_phase": 0.7462398972128959,
+        "amplitude": 0.010431580250133453
+      },
+      "shape_corr": 0.9715971439404435,
+      "rmse": 0.0034577468109428544,
+      "centered_rmse": 0.002872561594376975,
+      "train_ptp": 0.043211521232126585,
+      "diagnostic_ptp": 0.0391393803150408
+    },
+    "R_fore_z_ankle_L": {
+      "train_fundamental": {
+        "sin": -0.051017530864019334,
+        "cos": 0.015670450057007113,
+        "peak_phase": 0.7974299065533956,
+        "amplitude": 0.05336994903923293
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.05379948536782387,
+        "cos": 0.02118990968875213,
+        "peak_phase": 0.8097164058032313,
+        "amplitude": 0.057822114268333065
+      },
+      "shape_corr": 0.9881570417447879,
+      "rmse": 0.007812361565408639,
+      "centered_rmse": 0.007651745757089764,
+      "train_ptp": 0.1881434393926341,
+      "diagnostic_ptp": 0.17763174056677972
+    },
+    "R_heel_z_ankle_L": {
+      "train_fundamental": {
+        "sin": 0.025590750986087273,
+        "cos": -0.014506340866037463,
+        "peak_phase": 0.3320753102414562,
+        "amplitude": 0.029416329841664396
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.027828988084643503,
+        "cos": -0.0172038179055389,
+        "peak_phase": 0.3381229542279099,
+        "amplitude": 0.03271733375967808
+      },
+      "shape_corr": 0.9958425750486426,
+      "rmse": 0.003838485640802242,
+      "centered_rmse": 0.003005218082087818,
+      "train_ptp": 0.10007874373902079,
+      "diagnostic_ptp": 0.10131689558701981
+    },
+    "L_toe_measured_z_ankle_L": {
+      "train_fundamental": {
+        "sin": 0.05122022249489573,
+        "cos": -0.01598694657981541,
+        "peak_phase": 0.29815077674421314,
+        "amplitude": 0.053657186409394354
+      },
+      "diagnostic_fundamental": {
+        "sin": 0.05464978541572934,
+        "cos": -0.022606648421417675,
+        "peak_phase": 0.31242532793809774,
+        "amplitude": 0.05914101452321265
+      },
+      "shape_corr": 0.9878558636661788,
+      "rmse": 0.009213812733388432,
+      "centered_rmse": 0.007955677573287386,
+      "train_ptp": 0.18912184003452734,
+      "diagnostic_ptp": 0.18205873537145525
+    },
+    "R_toe_measured_z_ankle_L": {
+      "train_fundamental": {
+        "sin": -0.05122022249489571,
+        "cos": 0.01598694657981542,
+        "peak_phase": 0.7981507767442131,
+        "amplitude": 0.05365718640939434
+      },
+      "diagnostic_fundamental": {
+        "sin": -0.054649785415729346,
+        "cos": 0.022606648421417668,
+        "peak_phase": 0.8124253279380977,
+        "amplitude": 0.05914101452321265
+      },
+      "shape_corr": 0.9878558636661791,
+      "rmse": 0.009213812733388409,
+      "centered_rmse": 0.007955677573287384,
+      "train_ptp": 0.18912184003452742,
+      "diagnostic_ptp": 0.18205873537145528
+    }
+  }
+}

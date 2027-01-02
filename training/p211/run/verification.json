@@ -1,0 +1,37 @@
+{
+  "normal_P211": {
+    "frames": 845,
+    "ticks": 8440,
+    "proprio_only_decision": true,
+    "exact": true,
+    "peak": 2.6432709926559967
+  },
+  "locked_P211": {
+    "frames": 800,
+    "ticks": 7990,
+    "proprio_only_decision": true,
+    "exact": true,
+    "peak": 4.30386711518125
+  },
+  "failure_P211": {
+    "frames": 841,
+    "ticks": 8400,
+    "proprio_only_decision": true,
+    "exact": true,
+    "peak": 44.37051773841518
+  },
+  "guard_2521310": {
+    "frames": 850,
+    "ticks": 8490,
+    "proprio_only_decision": true,
+    "exact": true,
+    "peak": 2.6188224829384685
+  },
+  "2521316_locked_no_force": {
+    "frames": 916,
+    "ticks": 9150,
+    "proprio_only_decision": true,
+    "exact": true,
+    "peak": 23.566198209862907
+  }
+}

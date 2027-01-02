@@ -1,0 +1,4546 @@
+[
+ {
+  "index": 0,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.100556112099445,
+   "side": -0.00760451086737915,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9615692222897816,
+   "damping": 0.9695878997622727,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1063,
+  "before": {
+   "pwr": true,
+   "t": 22.47999999999842,
+   "door": 0.939016497949623,
+   "angle": 0.545065764036463,
+   "hand": 5.685493141928225,
+   "f": 4.33771419634645,
+   "imp": 2.028361653621452,
+   "side": 0.0,
+   "geom": "",
+   "hold": 536,
+   "pair": 330,
+   "arc": 0.18922821375347385,
+   "z": 0.7807582808878036,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.622000000001112,
+     "door": 0.0036709266136536528,
+     "lever": -6.0921604502455635e-05,
+     "fd": 5.005766425795278,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95200000000093,
+     "door": 0.5508787452209848,
+     "lever": -6.0921604502455554e-05,
+     "fd": 1.1205837893208321,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74599999999938,
+     "door": 0.9423678371716377,
+     "lever": -4.527649708586893e-05,
+     "fd": 0.0,
+     "fl": 0.23446181031227126
+    },
+    {
+     "kind": "power_on",
+     "t": 22.47999999999842,
+     "door": 0.9413974887358542,
+     "lever": 0.5450670024735972,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.89399999999819,
+   "door": 0.939016497949623,
+   "angle": 0.545065764036463,
+   "hand": 5.685493141928225,
+   "f": 4.222726347051742,
+   "imp": 1.1366560535241743,
+   "side": 0.0,
+   "geom": "",
+   "hold": 340,
+   "pair": 170,
+   "arc": 0.1380350056794709,
+   "z": 0.7807596414502712,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.622000000001112,
+     "door": 0.0036709266136536528,
+     "lever": -6.0921604502455635e-05,
+     "fd": 5.005766425795278,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95200000000093,
+     "door": 0.5508787452209848,
+     "lever": -6.0921604502455554e-05,
+     "fd": 1.1205837893208321,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74599999999938,
+     "door": 0.9423678371716377,
+     "lever": -4.527649708586893e-05,
+     "fd": 0.0,
+     "fl": 0.23446181031227126
+    },
+    {
+     "kind": "power_on",
+     "t": 22.89399999999819,
+     "door": 0.9411659151553093,
+     "lever": 0.5450668673411673,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.176,
+   "opposed_advance_rad": 0.08691307186354913,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 1,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.101588588890382,
+   "side": -0.010656531207278977,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.965427110409905,
+   "damping": 0.9740451114781752,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.509999999998403,
+   "door": 0.9343795971562209,
+   "angle": 0.545065764036463,
+   "hand": 5.0313200031929,
+   "f": 3.69507165018403,
+   "imp": 1.4490758050448793,
+   "side": 0.0,
+   "geom": "",
+   "hold": 428,
+   "pair": 340,
+   "arc": 0.18491837418799653,
+   "z": 0.7807585174488133,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62800000000111,
+     "door": 0.0032025837465098628,
+     "lever": -6.092160450245572e-05,
+     "fd": 4.342183698460415,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.960000000000925,
+     "door": 0.5509307927245324,
+     "lever": -6.0921604502455635e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.759999999999373,
+     "door": 0.9377117429948559,
+     "lever": -4.2521115228689636e-05,
+     "fd": 0.0,
+     "fl": 0.2654995907711942
+    },
+    {
+     "kind": "power_on",
+     "t": 22.509999999998403,
+     "door": 0.9367357705385654,
+     "lever": 0.5450668047023498,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.509999999998403,
+   "door": 0.9343795971562209,
+   "angle": 0.545065764036463,
+   "hand": 5.0313200031929,
+   "f": 3.69507165018403,
+   "imp": 1.4490758050448793,
+   "side": 0.0,
+   "geom": "",
+   "hold": 428,
+   "pair": 340,
+   "arc": 0.18491837418799653,
+   "z": 0.7807585174488133,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62800000000111,
+     "door": 0.0032025837465098628,
+     "lever": -6.092160450245572e-05,
+     "fd": 4.342183698460415,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.960000000000925,
+     "door": 0.5509307927245324,
+     "lever": -6.0921604502455635e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.759999999999373,
+     "door": 0.9377117429948559,
+     "lever": -4.2521115228689636e-05,
+     "fd": 0.0,
+     "fl": 0.2654995907711942
+    },
+    {
+     "kind": "power_on",
+     "t": 22.509999999998403,
+     "door": 0.9367357705385654,
+     "lever": 0.5450668047023498,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.314,
+   "opposed_advance_rad": 0.15168068428285492,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 2,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.101483330527372,
+   "side": -0.007747510450398974,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9191708062638729,
+   "damping": 0.9567765972565276,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.49599999999841,
+   "door": 0.935734390842877,
+   "angle": 0.545065764036463,
+   "hand": 5.382276383776707,
+   "f": 3.774140768789712,
+   "imp": 1.4936853566903139,
+   "side": 0.0,
+   "geom": "",
+   "hold": 438,
+   "pair": 340,
+   "arc": 0.1872151514118149,
+   "z": 0.7807585069958691,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62800000000111,
+     "door": 0.0034489898521122856,
+     "lever": -6.0921604502455635e-05,
+     "fd": 4.716638591073959,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.960000000000925,
+     "door": 0.5520780556720803,
+     "lever": -6.0921604502455534e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.757999999999374,
+     "door": 0.9390709790589292,
+     "lever": -4.315746518463757e-05,
+     "fd": 0.0,
+     "fl": 0.25775853671087007
+    },
+    {
+     "kind": "power_on",
+     "t": 22.49599999999841,
+     "door": 0.9381007300245146,
+     "lever": 0.545066989983438,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.49599999999841,
+   "door": 0.935734390842877,
+   "angle": 0.545065764036463,
+   "hand": 5.382276383776707,
+   "f": 3.774140768789712,
+   "imp": 1.4936853566903139,
+   "side": 0.0,
+   "geom": "",
+   "hold": 438,
+   "pair": 340,
+   "arc": 0.1872151514118149,
+   "z": 0.7807585069958691,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62800000000111,
+     "door": 0.0034489898521122856,
+     "lever": -6.0921604502455635e-05,
+     "fd": 4.716638591073959,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.960000000000925,
+     "door": 0.5520780556720803,
+     "lever": -6.0921604502455534e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.757999999999374,
+     "door": 0.9390709790589292,
+     "lever": -4.315746518463757e-05,
+     "fd": 0.0,
+     "fl": 0.25775853671087007
+    },
+    {
+     "kind": "power_on",
+     "t": 22.49599999999841,
+     "door": 0.9381007300245146,
+     "lever": 0.545066989983438,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.318,
+   "opposed_advance_rad": 0.1527061388297346,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 3,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.102800435018668,
+   "side": -0.010195368309782854,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9689340094461674,
+   "damping": 0.9876726525423166,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.559999999998375,
+   "door": 0.9296679216862149,
+   "angle": 0.545065764036463,
+   "hand": 4.735506098599088,
+   "f": 3.4785766459918532,
+   "imp": 1.3557365055062165,
+   "side": 0.0,
+   "geom": "",
+   "hold": 406,
+   "pair": 242,
+   "arc": 0.17352231172489277,
+   "z": 0.7807588963979772,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.636000000001104,
+     "door": 0.0029737003105853523,
+     "lever": -6.092160450245555e-05,
+     "fd": 4.024134671794405,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.97000000000092,
+     "door": 0.5514571695888906,
+     "lever": -6.092160450245571e-05,
+     "fd": 1.1187914875222327,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.775999999999364,
+     "door": 0.9329795592082929,
+     "lever": -4.629234885016551e-05,
+     "fd": 0.0,
+     "fl": 0.27149227438828916
+    },
+    {
+     "kind": "power_on",
+     "t": 22.559999999998375,
+     "door": 0.9319881004807149,
+     "lever": 0.5450668710178312,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.559999999998375,
+   "door": 0.9296679216862149,
+   "angle": 0.545065764036463,
+   "hand": 4.735506098599088,
+   "f": 3.4785766459918532,
+   "imp": 1.3557365055062165,
+   "side": 0.0,
+   "geom": "",
+   "hold": 406,
+   "pair": 242,
+   "arc": 0.17352231172489277,
+   "z": 0.7807588963979772,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.636000000001104,
+     "door": 0.0029737003105853523,
+     "lever": -6.092160450245555e-05,
+     "fd": 4.024134671794405,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.97000000000092,
+     "door": 0.5514571695888906,
+     "lever": -6.092160450245571e-05,
+     "fd": 1.1187914875222327,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.775999999999364,
+     "door": 0.9329795592082929,
+     "lever": -4.629234885016551e-05,
+     "fd": 0.0,
+     "fl": 0.27149227438828916
+    },
+    {
+     "kind": "power_on",
+     "t": 22.559999999998375,
+     "door": 0.9319881004807149,
+     "lever": 0.5450668710178312,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.3,
+   "opposed_advance_rad": 0.1430077086808604,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 4,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.100909475510246,
+   "side": -0.010173200359015483,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9155748418785153,
+   "damping": 0.9851219192761786,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.485999999998416,
+   "door": 0.9381887643418185,
+   "angle": 0.545065764036463,
+   "hand": 5.407179578394201,
+   "f": 4.047410155739873,
+   "imp": 1.7949437087288695,
+   "side": 0.0,
+   "geom": "",
+   "hold": 496,
+   "pair": 438,
+   "arc": 0.19155722418968482,
+   "z": 0.7807583132541442,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62400000000111,
+     "door": 0.0034758907230821217,
+     "lever": -6.09216045024557e-05,
+     "fd": 4.733148072714455,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.956000000000927,
+     "door": 0.5526980966264389,
+     "lever": -6.092160450245564e-05,
+     "fd": 1.1402336729998748,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74999999999938,
+     "door": 0.9415358390761205,
+     "lever": -4.452926291705892e-05,
+     "fd": 0.0,
+     "fl": 0.2409766279513077
+    },
+    {
+     "kind": "power_on",
+     "t": 22.485999999998416,
+     "door": 0.9405649599315405,
+     "lever": 0.5450670364623107,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.485999999998416,
+   "door": 0.9381887643418185,
+   "angle": 0.545065764036463,
+   "hand": 5.407179578394201,
+   "f": 4.047410155739873,
+   "imp": 1.7949437087288695,
+   "side": 0.0,
+   "geom": "",
+   "hold": 496,
+   "pair": 438,
+   "arc": 0.19155722418968482,
+   "z": 0.7807583132541442,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62400000000111,
+     "door": 0.0034758907230821217,
+     "lever": -6.09216045024557e-05,
+     "fd": 4.733148072714455,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.956000000000927,
+     "door": 0.5526980966264389,
+     "lever": -6.092160450245564e-05,
+     "fd": 1.1402336729998748,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74999999999938,
+     "door": 0.9415358390761205,
+     "lever": -4.452926291705892e-05,
+     "fd": 0.0,
+     "fl": 0.2409766279513077
+    },
+    {
+     "kind": "power_on",
+     "t": 22.485999999998416,
+     "door": 0.9405649599315405,
+     "lever": 0.5450670364623107,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.336,
+   "opposed_advance_rad": 0.1522533035266453,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 5,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.100971165781797,
+   "side": -0.008130388652190521,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9318223218698689,
+   "damping": 0.9451849410840452,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.47799999999842,
+   "door": 0.9391191120881731,
+   "angle": 0.545065764036463,
+   "hand": 5.193772524875922,
+   "f": 4.023014945151123,
+   "imp": 1.775563669351669,
+   "side": 0.0,
+   "geom": "",
+   "hold": 494,
+   "pair": 440,
+   "arc": 0.1915703161938161,
+   "z": 0.7807583096166885,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62400000000111,
+     "door": 0.003325929571917974,
+     "lever": -6.092160450245558e-05,
+     "fd": 4.505430077536629,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.956000000000927,
+     "door": 0.5521184394612842,
+     "lever": -6.092160450245561e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.751999999999377,
+     "door": 0.9424673433540361,
+     "lever": -4.398852164970283e-05,
+     "fd": 0.0,
+     "fl": 0.2515426413655265
+    },
+    {
+     "kind": "power_on",
+     "t": 22.47799999999842,
+     "door": 0.9415014002687531,
+     "lever": 0.5450669638996241,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.47799999999842,
+   "door": 0.9391191120881731,
+   "angle": 0.545065764036463,
+   "hand": 5.193772524875922,
+   "f": 4.023014945151123,
+   "imp": 1.775563669351669,
+   "side": 0.0,
+   "geom": "",
+   "hold": 494,
+   "pair": 440,
+   "arc": 0.1915703161938161,
+   "z": 0.7807583096166885,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62400000000111,
+     "door": 0.003325929571917974,
+     "lever": -6.092160450245558e-05,
+     "fd": 4.505430077536629,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.956000000000927,
+     "door": 0.5521184394612842,
+     "lever": -6.092160450245561e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.751999999999377,
+     "door": 0.9424673433540361,
+     "lever": -4.398852164970283e-05,
+     "fd": 0.0,
+     "fl": 0.2515426413655265
+    },
+    {
+     "kind": "power_on",
+     "t": 22.47799999999842,
+     "door": 0.9415014002687531,
+     "lever": 0.5450669638996241,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.338,
+   "opposed_advance_rad": 0.15393512835790246,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 6,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.10004381666982,
+   "side": -0.007898853487235001,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9106381677007409,
+   "damping": 0.9811531926242637,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.451999999998435,
+   "door": 0.9425144556223443,
+   "angle": 0.545065764036463,
+   "hand": 5.377621726225056,
+   "f": 3.983199705438617,
+   "imp": 1.6415100643139844,
+   "side": 0.0,
+   "geom": "",
+   "hold": 468,
+   "pair": 340,
+   "arc": 0.19694767873674526,
+   "z": 0.7807581790922027,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.618000000001114,
+     "door": 0.0034720321113939235,
+     "lever": -6.092160450245559e-05,
+     "fd": 4.709777305294213,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.94800000000093,
+     "door": 0.5506304175119637,
+     "lever": -6.092160450245556e-05,
+     "fd": 1.202921836945837,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.739999999999384,
+     "door": 0.9458777012107841,
+     "lever": -4.58409364834904e-05,
+     "fd": 0.0,
+     "fl": 0.21921685849441735
+    },
+    {
+     "kind": "power_on",
+     "t": 22.451999999998435,
+     "door": 0.9449172203686881,
+     "lever": 0.5450668500720577,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.451999999998435,
+   "door": 0.9425144556223443,
+   "angle": 0.545065764036463,
+   "hand": 5.377621726225056,
+   "f": 3.983199705438617,
+   "imp": 1.6415100643139844,
+   "side": 0.0,
+   "geom": "",
+   "hold": 468,
+   "pair": 340,
+   "arc": 0.19694767873674526,
+   "z": 0.7807581790922027,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.618000000001114,
+     "door": 0.0034720321113939235,
+     "lever": -6.092160450245559e-05,
+     "fd": 4.709777305294213,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.94800000000093,
+     "door": 0.5506304175119637,
+     "lever": -6.092160450245556e-05,
+     "fd": 1.202921836945837,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.739999999999384,
+     "door": 0.9458777012107841,
+     "lever": -4.58409364834904e-05,
+     "fd": 0.0,
+     "fl": 0.21921685849441735
+    },
+    {
+     "kind": "power_on",
+     "t": 22.451999999998435,
+     "door": 0.9449172203686881,
+     "lever": 0.5450668500720577,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.318,
+   "opposed_advance_rad": 0.15687784806053312,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 7,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.100841286746137,
+   "side": -0.007717390271373435,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9532860791115828,
+   "damping": 0.9980241219309139,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1065,
+  "before": {
+   "pwr": true,
+   "t": 22.491999999998413,
+   "door": 0.9383745543708397,
+   "angle": 0.545065764036463,
+   "hand": 5.696721645772313,
+   "f": 4.123154930103825,
+   "imp": 1.8535113456813952,
+   "side": 0.0,
+   "geom": "",
+   "hold": 508,
+   "pair": 450,
+   "arc": 0.19121049188155426,
+   "z": 0.7807583150962203,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62400000000111,
+     "door": 0.0036742154469874867,
+     "lever": -6.092160450245553e-05,
+     "fd": 5.026733812973395,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.954000000000928,
+     "door": 0.5504511228352518,
+     "lever": -6.092160450245558e-05,
+     "fd": 1.2163388651657212,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74999999999938,
+     "door": 0.9417220838957343,
+     "lever": -4.444908109246513e-05,
+     "fd": 0.0,
+     "fl": 0.24607486988674393
+    },
+    {
+     "kind": "power_on",
+     "t": 22.491999999998413,
+     "door": 0.9407477182084694,
+     "lever": 0.5450668808459271,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.89399999999819,
+   "door": 0.9383745543708397,
+   "angle": 0.545065764036463,
+   "hand": 5.696721645772313,
+   "f": 4.123154930103825,
+   "imp": 1.2605378075202782,
+   "side": 0.0,
+   "geom": "",
+   "hold": 380,
+   "pair": 342,
+   "arc": 0.15828620380239056,
+   "z": 0.7807593800856272,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.62400000000111,
+     "door": 0.0036742154469874867,
+     "lever": -6.092160450245553e-05,
+     "fd": 5.026733812973395,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.954000000000928,
+     "door": 0.5504511228352518,
+     "lever": -6.092160450245558e-05,
+     "fd": 1.2163388651657212,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74999999999938,
+     "door": 0.9417220838957343,
+     "lever": -4.444908109246513e-05,
+     "fd": 0.0,
+     "fl": 0.24607486988674393
+    },
+    {
+     "kind": "power_on",
+     "t": 22.89399999999819,
+     "door": 0.9405229628151773,
+     "lever": 0.5450668466891582,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.25,
+   "opposed_advance_rad": 0.12050913337752082,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 8,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.100594303947393,
+   "side": -0.010477055240670281,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9069351396675733,
+   "damping": 0.9823646323219756,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1063,
+  "before": {
+   "pwr": true,
+   "t": 22.473999999998423,
+   "door": 0.9386301732837377,
+   "angle": 0.545065764036463,
+   "hand": 5.5211194640449115,
+   "f": 4.28823576765256,
+   "imp": 1.989808674203856,
+   "side": 0.0,
+   "geom": "",
+   "hold": 528,
+   "pair": 322,
+   "arc": 0.19004214397590852,
+   "z": 0.7807582744955496,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.622000000001112,
+     "door": 0.003558303354037595,
+     "lever": -6.092160450245567e-05,
+     "fd": 4.839329149113442,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95200000000093,
+     "door": 0.5504085978563785,
+     "lever": -6.092160450245559e-05,
+     "fd": 1.1211176558664755,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74599999999938,
+     "door": 0.9419805669044533,
+     "lever": -4.5095566230830914e-05,
+     "fd": 0.0,
+     "fl": 0.23195883793821054
+    },
+    {
+     "kind": "power_on",
+     "t": 22.473999999998423,
+     "door": 0.9410138472916951,
+     "lever": 0.5450669663487518,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.851999999998213,
+   "door": 0.9386301732837377,
+   "angle": 0.545065764036463,
+   "hand": 5.5211194640449115,
+   "f": 4.186523159742562,
+   "imp": 1.1268814773807603,
+   "side": 0.0,
+   "geom": "",
+   "hold": 340,
+   "pair": 166,
+   "arc": 0.13838633920534246,
+   "z": 0.7807596431911151,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.622000000001112,
+     "door": 0.003558303354037595,
+     "lever": -6.092160450245567e-05,
+     "fd": 4.839329149113442,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95200000000093,
+     "door": 0.5504085978563785,
+     "lever": -6.092160450245559e-05,
+     "fd": 1.1211176558664755,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74599999999938,
+     "door": 0.9419805669044533,
+     "lever": -4.5095566230830914e-05,
+     "fd": 0.0,
+     "fl": 0.23195883793821054
+    },
+    {
+     "kind": "power_on",
+     "t": 22.851999999998213,
+     "door": 0.9408024680862814,
+     "lever": 0.5450668445501643,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.17400000000000002,
+   "opposed_advance_rad": 0.08611921274641633,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 9,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.099651732997048,
+   "side": -0.007952351687693362,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9635803486305472,
+   "damping": 0.9961889892760574,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1064,
+  "before": {
+   "pwr": true,
+   "t": 22.455999999998433,
+   "door": 0.9437416167786077,
+   "angle": 0.545065764036463,
+   "hand": 5.762528869053915,
+   "f": 4.230799400706557,
+   "imp": 1.9194047261329847,
+   "side": 0.0,
+   "geom": "",
+   "hold": 518,
+   "pair": 472,
+   "arc": 0.19853775882918834,
+   "z": 0.7807581535877276,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.616000000001115,
+     "door": 0.003743556204049165,
+     "lever": -6.092160450245548e-05,
+     "fd": 5.10880177875967,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.946000000000932,
+     "door": 0.5520114347049803,
+     "lever": -6.092160450245557e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.737999999999385,
+     "door": 0.9471089747049007,
+     "lever": -4.682097289463026e-05,
+     "fd": 0.0,
+     "fl": 0.2215964036743547
+    },
+    {
+     "kind": "power_on",
+     "t": 22.455999999998433,
+     "door": 0.9461442729417404,
+     "lever": 0.5450669063689207,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.757999999998265,
+   "door": 0.9437416167786077,
+   "angle": 0.545065764036463,
+   "hand": 5.762528869053915,
+   "f": 4.212581695340392,
+   "imp": 1.1679712971858163,
+   "side": 0.0,
+   "geom": "",
+   "hold": 362,
+   "pair": 328,
+   "arc": 0.1515304716281563,
+   "z": 0.7807591634687904,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.616000000001115,
+     "door": 0.003743556204049165,
+     "lever": -6.092160450245548e-05,
+     "fd": 5.10880177875967,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.946000000000932,
+     "door": 0.5520114347049803,
+     "lever": -6.092160450245557e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.737999999999385,
+     "door": 0.9471089747049007,
+     "lever": -4.682097289463026e-05,
+     "fd": 0.0,
+     "fl": 0.2215964036743547
+    },
+    {
+     "kind": "power_on",
+     "t": 22.757999999998265,
+     "door": 0.9459747613513719,
+     "lever": 0.5450670264312028,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.198,
+   "opposed_advance_rad": 0.10156000483720803,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 10,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.099113814846636,
+   "side": -0.011235065141392804,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9617432694105875,
+   "damping": 1.002867901006673,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1062,
+  "before": {
+   "pwr": true,
+   "t": 22.451999999998435,
+   "door": 0.9476003404732122,
+   "angle": 0.545065764036463,
+   "hand": 5.499402981380704,
+   "f": 4.655348833058979,
+   "imp": 2.2611742249777484,
+   "side": 0.0,
+   "geom": "",
+   "hold": 584,
+   "pair": 282,
+   "arc": 0.1927575378664647,
+   "z": 0.7807581320143969,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.612000000001117,
+     "door": 0.0035706093692063606,
+     "lever": -6.09216045024556e-05,
+     "fd": 4.836924403119919,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.942000000000935,
+     "door": 0.5521905818676779,
+     "lever": -6.092160450245571e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.733999999999387,
+     "door": 0.9509793198453027,
+     "lever": -4.802887899527503e-05,
+     "fd": 0.0,
+     "fl": 0.2106309532652504
+    },
+    {
+     "kind": "power_on",
+     "t": 22.451999999998435,
+     "door": 0.9500119371266844,
+     "lever": 0.5450670085376297,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.725999999998283,
+   "door": 0.9476003404732122,
+   "angle": 0.545065764036463,
+   "hand": 5.499402981380704,
+   "f": 4.228687294777419,
+   "imp": 1.0553052666468001,
+   "side": 0.0,
+   "geom": "",
+   "hold": 326,
+   "pair": 224,
+   "arc": 0.12886447314185223,
+   "z": 0.7807594908118173,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.612000000001117,
+     "door": 0.0035706093692063606,
+     "lever": -6.09216045024556e-05,
+     "fd": 4.836924403119919,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.942000000000935,
+     "door": 0.5521905818676779,
+     "lever": -6.092160450245571e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.733999999999387,
+     "door": 0.9509793198453027,
+     "lever": -4.802887899527503e-05,
+     "fd": 0.0,
+     "fl": 0.2106309532652504
+    },
+    {
+     "kind": "power_on",
+     "t": 22.725999999998283,
+     "door": 0.9498577132297488,
+     "lever": 0.5450669270720484,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": false,
+   "verified_pinch": false,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.12,
+   "opposed_advance_rad": 0.058065864540578764,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 11,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.100261035000104,
+   "side": -0.010796088883403363,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9915642898082236,
+   "damping": 0.9493774849802261,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.46399999999843,
+   "door": 0.9411176270592597,
+   "angle": 0.545065764036463,
+   "hand": 5.689768761547444,
+   "f": 3.8831705868186424,
+   "imp": 1.5473990579402024,
+   "side": 0.0,
+   "geom": "",
+   "hold": 442,
+   "pair": 310,
+   "arc": 0.19315859547759429,
+   "z": 0.7807582200205309,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.620000000001113,
+     "door": 0.0036845571693930913,
+     "lever": -6.09216045024556e-05,
+     "fd": 5.034321591656717,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95000000000093,
+     "door": 0.5510872951515472,
+     "lever": -6.092160450245545e-05,
+     "fd": 1.1503249918858702,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.741999999999383,
+     "door": 0.944476343009855,
+     "lever": -4.690387325225757e-05,
+     "fd": 0.0,
+     "fl": 0.17625671360193945
+    },
+    {
+     "kind": "power_on",
+     "t": 22.46399999999843,
+     "door": 0.9435112320445787,
+     "lever": 0.5450669237315277,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.46399999999843,
+   "door": 0.9411176270592597,
+   "angle": 0.545065764036463,
+   "hand": 5.689768761547444,
+   "f": 3.8831705868186424,
+   "imp": 1.5473990579402024,
+   "side": 0.0,
+   "geom": "",
+   "hold": 442,
+   "pair": 310,
+   "arc": 0.19315859547759429,
+   "z": 0.7807582200205309,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.620000000001113,
+     "door": 0.0036845571693930913,
+     "lever": -6.09216045024556e-05,
+     "fd": 5.034321591656717,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95000000000093,
+     "door": 0.5510872951515472,
+     "lever": -6.092160450245545e-05,
+     "fd": 1.1503249918858702,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.741999999999383,
+     "door": 0.944476343009855,
+     "lever": -4.690387325225757e-05,
+     "fd": 0.0,
+     "fl": 0.17625671360193945
+    },
+    {
+     "kind": "power_on",
+     "t": 22.46399999999843,
+     "door": 0.9435112320445787,
+     "lever": 0.5450669237315277,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": false,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.312,
+   "opposed_advance_rad": 0.1557483818480596,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": false,
+   "fall": false
+  }
+ },
+ {
+  "index": 12,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.0998501716793925,
+   "side": -0.008892075828978831,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.906264339063704,
+   "damping": 0.9598545691513293,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.44399999999844,
+   "door": 0.9429334323087066,
+   "angle": 0.545065764036463,
+   "hand": 5.076426350244663,
+   "f": 4.05066586937104,
+   "imp": 1.7587733327945205,
+   "side": 0.0,
+   "geom": "",
+   "hold": 490,
+   "pair": 424,
+   "arc": 0.19845594901800406,
+   "z": 0.7807580975995995,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.616000000001115,
+     "door": 0.0032569467363114746,
+     "lever": -6.092160450245559e-05,
+     "fd": 4.365722245691038,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.94800000000093,
+     "door": 0.5526257104934696,
+     "lever": -6.092160450245559e-05,
+     "fd": 1.19813413471226,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.739999999999384,
+     "door": 0.946297698936131,
+     "lever": -4.621037823750658e-05,
+     "fd": 0.0,
+     "fl": 0.22726288661920604
+    },
+    {
+     "kind": "power_on",
+     "t": 22.44399999999844,
+     "door": 0.9453414150281751,
+     "lever": 0.545067016394511,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.44399999999844,
+   "door": 0.9429334323087066,
+   "angle": 0.545065764036463,
+   "hand": 5.076426350244663,
+   "f": 4.05066586937104,
+   "imp": 1.7587733327945205,
+   "side": 0.0,
+   "geom": "",
+   "hold": 490,
+   "pair": 424,
+   "arc": 0.19845594901800406,
+   "z": 0.7807580975995995,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.616000000001115,
+     "door": 0.0032569467363114746,
+     "lever": -6.092160450245559e-05,
+     "fd": 4.365722245691038,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.94800000000093,
+     "door": 0.5526257104934696,
+     "lever": -6.092160450245559e-05,
+     "fd": 1.19813413471226,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.739999999999384,
+     "door": 0.946297698936131,
+     "lever": -4.621037823750658e-05,
+     "fd": 0.0,
+     "fl": 0.22726288661920604
+    },
+    {
+     "kind": "power_on",
+     "t": 22.44399999999844,
+     "door": 0.9453414150281751,
+     "lever": 0.545067016394511,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.32,
+   "opposed_advance_rad": 0.1539035260819737,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 13,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.09954231056125,
+   "side": -0.008816204148920908,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9193742081965636,
+   "damping": 0.9617587718976383,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1063,
+  "before": {
+   "pwr": true,
+   "t": 22.44199999999844,
+   "door": 0.9452032250265466,
+   "angle": 0.545065764036463,
+   "hand": 5.104659395455581,
+   "f": 4.295785951549374,
+   "imp": 1.963107323211719,
+   "side": 0.0,
+   "geom": "",
+   "hold": 526,
+   "pair": 314,
+   "arc": 0.19795697283689334,
+   "z": 0.7807581207136597,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.614000000001116,
+     "door": 0.003280867522625401,
+     "lever": -6.092160450245557e-05,
+     "fd": 4.394450843617235,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.944000000000933,
+     "door": 0.5500890325473129,
+     "lever": -6.092160450245562e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.735999999999386,
+     "door": 0.9485752620423207,
+     "lever": -4.659976757905751e-05,
+     "fd": 0.0,
+     "fl": 0.21218831431208712
+    },
+    {
+     "kind": "power_on",
+     "t": 22.44199999999844,
+     "door": 0.9476162859900324,
+     "lever": 0.5450669821510202,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.72999999999828,
+   "door": 0.9452032250265466,
+   "angle": 0.545065764036463,
+   "hand": 5.104659395455581,
+   "f": 4.191620185014814,
+   "imp": 1.0941951908987526,
+   "side": 0.0,
+   "geom": "",
+   "hold": 342,
+   "pair": 186,
+   "arc": 0.1402638145371909,
+   "z": 0.7807593094055357,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.614000000001116,
+     "door": 0.003280867522625401,
+     "lever": -6.092160450245557e-05,
+     "fd": 4.394450843617235,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.944000000000933,
+     "door": 0.5500890325473129,
+     "lever": -6.092160450245562e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.735999999999386,
+     "door": 0.9485752620423207,
+     "lever": -4.659976757905751e-05,
+     "fd": 0.0,
+     "fl": 0.21218831431208712
+    },
+    {
+     "kind": "power_on",
+     "t": 22.72999999999828,
+     "door": 0.9474544606947992,
+     "lever": 0.5450667840684154,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.156,
+   "opposed_advance_rad": 0.08086254056810435,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 14,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.09958755105491,
+   "side": -0.00948027247367297,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9476768491276155,
+   "damping": 1.0348693967813085,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1063,
+  "before": {
+   "pwr": true,
+   "t": 22.45999999999843,
+   "door": 0.945134323887675,
+   "angle": 0.545065764036463,
+   "hand": 5.001126711734939,
+   "f": 4.302088401437411,
+   "imp": 1.9744583354786467,
+   "side": 0.0,
+   "geom": "",
+   "hold": 528,
+   "pair": 322,
+   "arc": 0.19732447767250952,
+   "z": 0.7807581595903785,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.614000000001116,
+     "door": 0.0032020465242167473,
+     "lever": -6.0921604502455574e-05,
+     "fd": 4.265652981511401,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.946000000000932,
+     "door": 0.5524137806310283,
+     "lever": -6.092160450245566e-05,
+     "fd": 1.2323339043757227,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.735999999999386,
+     "door": 0.9485061934503248,
+     "lever": -4.6600645524676364e-05,
+     "fd": 0.0,
+     "fl": 0.21056318825061385
+    },
+    {
+     "kind": "power_on",
+     "t": 22.45999999999843,
+     "door": 0.9475371508096617,
+     "lever": 0.5450668186882953,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.78599999999825,
+   "door": 0.945134323887675,
+   "angle": 0.545065764036463,
+   "hand": 5.001126711734939,
+   "f": 4.193731763469046,
+   "imp": 1.0967531239713435,
+   "side": 0.0,
+   "geom": "",
+   "hold": 342,
+   "pair": 180,
+   "arc": 0.13984713680605015,
+   "z": 0.7807593363355987,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.614000000001116,
+     "door": 0.0032020465242167473,
+     "lever": -6.0921604502455574e-05,
+     "fd": 4.265652981511401,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.946000000000932,
+     "door": 0.5524137806310283,
+     "lever": -6.092160450245566e-05,
+     "fd": 1.2323339043757227,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.735999999999386,
+     "door": 0.9485061934503248,
+     "lever": -4.6600645524676364e-05,
+     "fd": 0.0,
+     "fl": 0.21056318825061385
+    },
+    {
+     "kind": "power_on",
+     "t": 22.78599999999825,
+     "door": 0.9473539853917667,
+     "lever": 0.5450670004963312,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.162,
+   "opposed_advance_rad": 0.08352612984212343,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 15,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.100447995331486,
+   "side": -0.00803121618453895,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9665599716395157,
+   "damping": 1.0113468026632755,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1063,
+  "before": {
+   "pwr": true,
+   "t": 22.491999999998413,
+   "door": 0.9396463188601553,
+   "angle": 0.545065764036463,
+   "hand": 5.0506508217976105,
+   "f": 4.4083605416294365,
+   "imp": 2.0848335163199136,
+   "side": 0.0,
+   "geom": "",
+   "hold": 546,
+   "pair": 324,
+   "arc": 0.1885498244130454,
+   "z": 0.7807582939820971,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.620000000001113,
+     "door": 0.0032326779298536934,
+     "lever": -6.092160450245559e-05,
+     "fd": 4.345434608008643,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95200000000093,
+     "door": 0.5518149503512897,
+     "lever": -6.092160450245557e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74599999999938,
+     "door": 0.9429991986092929,
+     "lever": -4.53033592271919e-05,
+     "fd": 0.0,
+     "fl": 0.2400014531184801
+    },
+    {
+     "kind": "power_on",
+     "t": 22.491999999998413,
+     "door": 0.942021688947493,
+     "lever": 0.5450670108043874,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.89199999999819,
+   "door": 0.9396463188601553,
+   "angle": 0.545065764036463,
+   "hand": 5.0506508217976105,
+   "f": 4.277826065262306,
+   "imp": 1.1462774395762314,
+   "side": 0.0,
+   "geom": "",
+   "hold": 342,
+   "pair": 178,
+   "arc": 0.13791883684832454,
+   "z": 0.780759626036272,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.620000000001113,
+     "door": 0.0032326779298536934,
+     "lever": -6.092160450245559e-05,
+     "fd": 4.345434608008643,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95200000000093,
+     "door": 0.5518149503512897,
+     "lever": -6.092160450245557e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74599999999938,
+     "door": 0.9429991986092929,
+     "lever": -4.53033592271919e-05,
+     "fd": 0.0,
+     "fl": 0.2400014531184801
+    },
+    {
+     "kind": "power_on",
+     "t": 22.89199999999819,
+     "door": 0.9417978440474911,
+     "lever": 0.5450669975419334,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.162,
+   "opposed_advance_rad": 0.08040352756325475,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 16,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.099497917746991,
+   "side": -0.008311150296886543,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 1.1201729812469663,
+   "damping": 0.9138935339779103,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1063,
+  "before": {
+   "pwr": true,
+   "t": 22.45999999999843,
+   "door": 0.9444624466838706,
+   "angle": 0.545065764036463,
+   "hand": 5.223782897215063,
+   "f": 4.33879273721808,
+   "imp": 2.0037237668027568,
+   "side": 0.0,
+   "geom": "",
+   "hold": 530,
+   "pair": 312,
+   "arc": 0.1971604790862308,
+   "z": 0.7807581572438109,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.614000000001116,
+     "door": 0.0033689231649213698,
+     "lever": -6.092160450245548e-05,
+     "fd": 4.534335394671266,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.944000000000933,
+     "door": 0.5506260167747163,
+     "lever": -6.092160450245557e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.735999999999386,
+     "door": 0.9478326825151153,
+     "lever": -4.766320300275212e-05,
+     "fd": 0.0,
+     "fl": 0.21385485376927912
+    },
+    {
+     "kind": "power_on",
+     "t": 22.45999999999843,
+     "door": 0.9468641086102954,
+     "lever": 0.5450670591371194,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.80599999999824,
+   "door": 0.9444624466838706,
+   "angle": 0.545065764036463,
+   "hand": 5.223782897215063,
+   "f": 4.221956001079197,
+   "imp": 1.1007411274978172,
+   "side": 0.0,
+   "geom": "",
+   "hold": 342,
+   "pair": 184,
+   "arc": 0.1407343406960105,
+   "z": 0.7807593188558176,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.614000000001116,
+     "door": 0.0033689231649213698,
+     "lever": -6.092160450245548e-05,
+     "fd": 4.534335394671266,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.944000000000933,
+     "door": 0.5506260167747163,
+     "lever": -6.092160450245557e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.735999999999386,
+     "door": 0.9478326825151153,
+     "lever": -4.766320300275212e-05,
+     "fd": 0.0,
+     "fl": 0.21385485376927912
+    },
+    {
+     "kind": "power_on",
+     "t": 22.80599999999824,
+     "door": 0.9466698009457319,
+     "lever": 0.545067048071381,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.152,
+   "opposed_advance_rad": 0.07873709931864721,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 17,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.097627867600695,
+   "side": -0.015327914240403095,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9373494801609205,
+   "damping": 1.0428772017623196,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1060,
+  "before": {
+   "pwr": true,
+   "t": 22.44399999999844,
+   "door": 0.9515618168497665,
+   "angle": 0.545065764036463,
+   "hand": 5.347748051027476,
+   "f": 6.299532333927967,
+   "imp": 3.2637689247889217,
+   "side": 0.0,
+   "geom": "",
+   "hold": 756,
+   "pair": 370,
+   "arc": 0.2054348120273721,
+   "z": 0.7807590380934822,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.602000000001123,
+     "door": 0.0034784951043346822,
+     "lever": -6.092160450245551e-05,
+     "fd": 4.629742480283269,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.93000000000094,
+     "door": 0.5507700418139884,
+     "lever": -6.092160450245552e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.72799999999939,
+     "door": 0.9549537571237601,
+     "lever": -5.193283817283284e-05,
+     "fd": 0.0,
+     "fl": 0.1782543600523035
+    },
+    {
+     "kind": "power_on",
+     "t": 22.44399999999844,
+     "door": 0.9539847653844098,
+     "lever": 0.545066849093042,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": false,
+   "aggregate": false
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.635999999998333,
+   "door": 0.9515618168497665,
+   "angle": 0.545065764036463,
+   "hand": 5.347748051027476,
+   "f": 4.302702978415734,
+   "imp": 1.0800055436799552,
+   "side": 0.0,
+   "geom": "",
+   "hold": 306,
+   "pair": 296,
+   "arc": 0.10955399026761944,
+   "z": 0.7807596041253292,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.602000000001123,
+     "door": 0.0034784951043346822,
+     "lever": -6.092160450245551e-05,
+     "fd": 4.629742480283269,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.93000000000094,
+     "door": 0.5507700418139884,
+     "lever": -6.092160450245552e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.72799999999939,
+     "door": 0.9549537571237601,
+     "lever": -5.193283817283284e-05,
+     "fd": 0.0,
+     "fl": 0.1782543600523035
+    },
+    {
+     "kind": "power_on",
+     "t": 22.635999999998333,
+     "door": 0.9538763881073125,
+     "lever": 0.5450667900789031,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.304,
+   "opposed_advance_rad": 0.1084635964659824,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 18,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.0964281474324515,
+   "side": -0.00713261481620105,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9984106260978952,
+   "damping": 0.8558222258122486,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1060,
+  "before": {
+   "pwr": true,
+   "t": 22.35199999999849,
+   "door": 0.9571579489749755,
+   "angle": 0.545065764036463,
+   "hand": 5.1732656201423675,
+   "f": 5.364042693223593,
+   "imp": 3.2354068386497725,
+   "side": 0.0,
+   "geom": "",
+   "hold": 758,
+   "pair": 368,
+   "arc": 0.21838591329285448,
+   "z": 0.7807587758546337,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.594000000001127,
+     "door": 0.0033588306110196443,
+     "lever": -6.092160450245558e-05,
+     "fd": 4.409643721646196,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.922000000000946,
+     "door": 0.5515775551411762,
+     "lever": -6.092160450245566e-05,
+     "fd": 1.1046741471758676,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.7099999999994,
+     "door": 0.9605735409339312,
+     "lever": 0.00032175302274475447,
+     "fd": 0.0,
+     "fl": 0.577916279061687
+    },
+    {
+     "kind": "power_on",
+     "t": 22.35199999999849,
+     "door": 0.9596426466539314,
+     "lever": 0.545067016735878,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": false,
+   "aggregate": false
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.523999999998395,
+   "door": 0.9571579489749755,
+   "angle": 0.545065764036463,
+   "hand": 5.1732656201423675,
+   "f": 4.499289011817005,
+   "imp": 1.0765918782542203,
+   "side": 0.0,
+   "geom": "",
+   "hold": 308,
+   "pair": 302,
+   "arc": 0.11156363315870504,
+   "z": 0.7807595170508514,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.594000000001127,
+     "door": 0.0033588306110196443,
+     "lever": -6.092160450245558e-05,
+     "fd": 4.409643721646196,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.922000000000946,
+     "door": 0.5515775551411762,
+     "lever": -6.092160450245566e-05,
+     "fd": 1.1046741471758676,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.7099999999994,
+     "door": 0.9605735409339312,
+     "lever": 0.00032175302274475447,
+     "fd": 0.0,
+     "fl": 0.577916279061687
+    },
+    {
+     "kind": "power_on",
+     "t": 22.523999999998395,
+     "door": 0.9595451702950549,
+     "lever": 0.5450670370816311,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.306,
+   "opposed_advance_rad": 0.1103953375372741,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 19,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.0996061208854035,
+   "side": -0.006935841332327482,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 1.0707857094400106,
+   "damping": 0.826980195937556,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1064,
+  "before": {
+   "pwr": true,
+   "t": 22.435999999998444,
+   "door": 0.9439774322319134,
+   "angle": 0.545065764036463,
+   "hand": 4.96352082381406,
+   "f": 4.232000532854125,
+   "imp": 1.9158091995570004,
+   "side": 0.0,
+   "geom": "",
+   "hold": 518,
+   "pair": 470,
+   "arc": 0.1991045122860852,
+   "z": 0.7807581124774112,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.614000000001116,
+     "door": 0.00317266419601583,
+     "lever": -6.092160450245546e-05,
+     "fd": 4.216472464976017,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.946000000000932,
+     "door": 0.5522033191577308,
+     "lever": -6.0921604502455554e-05,
+     "fd": 1.2326329238201486,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.735999999999386,
+     "door": 0.9473464877567361,
+     "lever": -4.70510828294143e-05,
+     "fd": 0.0,
+     "fl": 0.2100051731352312
+    },
+    {
+     "kind": "power_on",
+     "t": 22.435999999998444,
+     "door": 0.9463917267768739,
+     "lever": 0.5450670808300588,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.73399999999828,
+   "door": 0.9439774322319134,
+   "angle": 0.545065764036463,
+   "hand": 4.96352082381406,
+   "f": 4.214949458683483,
+   "imp": 1.165874486606777,
+   "side": 0.0,
+   "geom": "",
+   "hold": 362,
+   "pair": 326,
+   "arc": 0.15187075371612793,
+   "z": 0.7807591271611599,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.614000000001116,
+     "door": 0.00317266419601583,
+     "lever": -6.092160450245546e-05,
+     "fd": 4.216472464976017,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.946000000000932,
+     "door": 0.5522033191577308,
+     "lever": -6.0921604502455554e-05,
+     "fd": 1.2326329238201486,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.735999999999386,
+     "door": 0.9473464877567361,
+     "lever": -4.70510828294143e-05,
+     "fd": 0.0,
+     "fl": 0.2100051731352312
+    },
+    {
+     "kind": "power_on",
+     "t": 22.73399999999828,
+     "door": 0.9462244303985307,
+     "lever": 0.5450670206932631,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.196,
+   "opposed_advance_rad": 0.1009087971231304,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 20,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.1030718504738,
+   "side": -0.00820050462060415,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9929755281448372,
+   "damping": 1.1053987897932567,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.617999999998343,
+   "door": 0.929515499885624,
+   "angle": 0.545065764036463,
+   "hand": 4.723509785309318,
+   "f": 3.337810579398485,
+   "imp": 1.2808198296986433,
+   "side": 0.0,
+   "geom": "",
+   "hold": 380,
+   "pair": 212,
+   "arc": 0.16594364628827746,
+   "z": 0.7807589702324309,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.638000000001103,
+     "door": 0.0029626571177426295,
+     "lever": -6.0921604502455656e-05,
+     "fd": 4.0170509301313775,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.972000000000918,
+     "door": 0.5508387649945887,
+     "lever": -6.092160450245566e-05,
+     "fd": 1.2264973455494568,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.77999999999936,
+     "door": 0.932824537934167,
+     "lever": -4.650097859014767e-05,
+     "fd": 0.0,
+     "fl": 0.2698440051294817
+    },
+    {
+     "kind": "power_on",
+     "t": 22.617999999998343,
+     "door": 0.9318031975108683,
+     "lever": 0.5450669771543079,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.617999999998343,
+   "door": 0.929515499885624,
+   "angle": 0.545065764036463,
+   "hand": 4.723509785309318,
+   "f": 3.337810579398485,
+   "imp": 1.2808198296986433,
+   "side": 0.0,
+   "geom": "",
+   "hold": 380,
+   "pair": 212,
+   "arc": 0.16594364628827746,
+   "z": 0.7807589702324309,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.638000000001103,
+     "door": 0.0029626571177426295,
+     "lever": -6.0921604502455656e-05,
+     "fd": 4.0170509301313775,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.972000000000918,
+     "door": 0.5508387649945887,
+     "lever": -6.092160450245566e-05,
+     "fd": 1.2264973455494568,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.77999999999936,
+     "door": 0.932824537934167,
+     "lever": -4.650097859014767e-05,
+     "fd": 0.0,
+     "fl": 0.2698440051294817
+    },
+    {
+     "kind": "power_on",
+     "t": 22.617999999998343,
+     "door": 0.9318031975108683,
+     "lever": 0.5450669771543079,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.28600000000000003,
+   "opposed_advance_rad": 0.1370289023661594,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 21,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.104176034099538,
+   "side": -0.009031863943719501,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.8056165919793778,
+   "damping": 0.973533999033307,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.575999999998366,
+   "door": 0.9237713646727088,
+   "angle": 0.545065764036463,
+   "hand": 4.580688688229912,
+   "f": 3.0641126232945863,
+   "imp": 1.190854914186368,
+   "side": 0.0,
+   "geom": "",
+   "hold": 380,
+   "pair": 164,
+   "arc": 0.1547231805434721,
+   "z": 0.7807593148669018,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.6460000000011,
+     "door": 0.0028476736919546405,
+     "lever": -6.0921604502455466e-05,
+     "fd": 3.8746082831215385,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.980000000000913,
+     "door": 0.5502026801710986,
+     "lever": -6.092160450245555e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.80199999999935,
+     "door": 0.9270540125214828,
+     "lever": -2.1914003388161287e-05,
+     "fd": 0.0,
+     "fl": 0.24954154748343838
+    },
+    {
+     "kind": "power_on",
+     "t": 22.575999999998366,
+     "door": 0.9260724592487234,
+     "lever": 0.5450667971535508,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.575999999998366,
+   "door": 0.9237713646727088,
+   "angle": 0.545065764036463,
+   "hand": 4.580688688229912,
+   "f": 3.0641126232945863,
+   "imp": 1.190854914186368,
+   "side": 0.0,
+   "geom": "",
+   "hold": 380,
+   "pair": 164,
+   "arc": 0.1547231805434721,
+   "z": 0.7807593148669018,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.6460000000011,
+     "door": 0.0028476736919546405,
+     "lever": -6.0921604502455466e-05,
+     "fd": 3.8746082831215385,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.980000000000913,
+     "door": 0.5502026801710986,
+     "lever": -6.092160450245555e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.80199999999935,
+     "door": 0.9270540125214828,
+     "lever": -2.1914003388161287e-05,
+     "fd": 0.0,
+     "fl": 0.24954154748343838
+    },
+    {
+     "kind": "power_on",
+     "t": 22.575999999998366,
+     "door": 0.9260724592487234,
+     "lever": 0.5450667971535508,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.268,
+   "opposed_advance_rad": 0.1289540005151778,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 22,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.093565198144889,
+   "side": -0.014321105108295096,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.8021817910316612,
+   "damping": 0.8842801402244834,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1061,
+  "before": {
+   "pwr": true,
+   "t": 22.273999999998534,
+   "door": 0.96932288495167,
+   "angle": 0.545065764036463,
+   "hand": 5.773932365833265,
+   "f": 5.329304388408942,
+   "imp": 2.6999817510235062,
+   "side": 0.0,
+   "geom": "",
+   "hold": 642,
+   "pair": 286,
+   "arc": 0.22900371499978825,
+   "z": 0.7807581099696403,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.578000000001136,
+     "door": 0.0038402684796969354,
+     "lever": -6.0921604502455635e-05,
+     "fd": 5.110129954677642,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.902000000000957,
+     "door": 0.5521929073112058,
+     "lever": -6.092160450245558e-05,
+     "fd": 0.9992633068665105,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.65599999999943,
+     "door": 0.972798300703444,
+     "lever": 0.0006854948491418955,
+     "fd": 0.0,
+     "fl": 0.6729735061196176
+    },
+    {
+     "kind": "power_on",
+     "t": 22.273999999998534,
+     "door": 0.9718732306707435,
+     "lever": 0.5450667639979346,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": false,
+   "aggregate": false
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.401999999998463,
+   "door": 0.96932288495167,
+   "angle": 0.545065764036463,
+   "hand": 5.773932365833265,
+   "f": 4.296150128188848,
+   "imp": 1.0959061542643416,
+   "side": 0.0,
+   "geom": "",
+   "hold": 322,
+   "pair": 264,
+   "arc": 0.13159252602589194,
+   "z": 0.7807596630184068,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.578000000001136,
+     "door": 0.0038402684796969354,
+     "lever": -6.0921604502455635e-05,
+     "fd": 5.110129954677642,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.902000000000957,
+     "door": 0.5521929073112058,
+     "lever": -6.092160450245558e-05,
+     "fd": 0.9992633068665105,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.65599999999943,
+     "door": 0.972798300703444,
+     "lever": 0.0006854948491418955,
+     "fd": 0.0,
+     "fl": 0.6729735061196176
+    },
+    {
+     "kind": "power_on",
+     "t": 22.401999999998463,
+     "door": 0.9718000732796271,
+     "lever": 0.5450668693973222,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.27,
+   "opposed_advance_rad": 0.09903579335094857,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 23,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.098528244808679,
+   "side": -0.012127807567520618,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.8428507082627715,
+   "damping": 1.0935602811146368,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1064,
+  "before": {
+   "pwr": true,
+   "t": 22.44599999999844,
+   "door": 0.9486476794685134,
+   "angle": 0.545065764036463,
+   "hand": 5.418747960690123,
+   "f": 5.043017116750404,
+   "imp": 2.6627762988948516,
+   "side": 0.0,
+   "geom": "",
+   "hold": 668,
+   "pair": 300,
+   "arc": 0.19198466741773346,
+   "z": 0.7807583783452035,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.60800000000112,
+     "door": 0.0035219657207612486,
+     "lever": -6.092160450245556e-05,
+     "fd": 4.7444147641729755,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.938000000000937,
+     "door": 0.5524866058055653,
+     "lever": -6.0921604502455635e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.72999999999939,
+     "door": 0.9520314493999816,
+     "lever": -4.8735113929133455e-05,
+     "fd": 0.0,
+     "fl": 0.19299436999054093
+    },
+    {
+     "kind": "power_on",
+     "t": 22.44599999999844,
+     "door": 0.9510644670110999,
+     "lever": 0.5450667927538299,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": false,
+   "aggregate": false
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.667999999998315,
+   "door": 0.9486476794685134,
+   "angle": 0.545065764036463,
+   "hand": 5.418747960690123,
+   "f": 5.043017116750404,
+   "imp": 1.3149495372968614,
+   "side": 0.0,
+   "geom": "",
+   "hold": 366,
+   "pair": 280,
+   "arc": 0.14715378791928865,
+   "z": 0.780758704986847,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.60800000000112,
+     "door": 0.0035219657207612486,
+     "lever": -6.092160450245556e-05,
+     "fd": 4.7444147641729755,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.938000000000937,
+     "door": 0.5524866058055653,
+     "lever": -6.0921604502455635e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.72999999999939,
+     "door": 0.9520314493999816,
+     "lever": -4.8735113929133455e-05,
+     "fd": 0.0,
+     "fl": 0.19299436999054093
+    },
+    {
+     "kind": "power_on",
+     "t": 22.667999999998315,
+     "door": 0.9509394165867283,
+     "lever": 0.545066758723033,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": false,
+   "verified_pinch": false,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.212,
+   "opposed_advance_rad": 0.0747029998973812,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 24,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.103799282682598,
+   "side": -0.01659062852858345,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 1.1249967986374314,
+   "damping": 0.8943151321316357,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.633999999998334,
+   "door": 0.9242518457201823,
+   "angle": 0.545065764036463,
+   "hand": 4.870654261399897,
+   "f": 3.5933947114352804,
+   "imp": 1.4105471465329902,
+   "side": 0.0,
+   "geom": "",
+   "hold": 456,
+   "pair": 210,
+   "arc": 0.16946043398272262,
+   "z": 0.7807591830828896,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.6440000000011,
+     "door": 0.003058905154446354,
+     "lever": -6.092160450245552e-05,
+     "fd": 4.193585089753207,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.978000000000915,
+     "door": 0.5515202611266826,
+     "lever": -6.092160450245551e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.793999999999354,
+     "door": 0.927540111876314,
+     "lever": -3.5822888553282917e-05,
+     "fd": 0.0,
+     "fl": 0.28408493151457787
+    },
+    {
+     "kind": "power_on",
+     "t": 22.633999999998334,
+     "door": 0.9265216833267955,
+     "lever": 0.5450671084685834,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.633999999998334,
+   "door": 0.9242518457201823,
+   "angle": 0.545065764036463,
+   "hand": 4.870654261399897,
+   "f": 3.5933947114352804,
+   "imp": 1.4105471465329902,
+   "side": 0.0,
+   "geom": "",
+   "hold": 456,
+   "pair": 210,
+   "arc": 0.16946043398272262,
+   "z": 0.7807591830828896,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.6440000000011,
+     "door": 0.003058905154446354,
+     "lever": -6.092160450245552e-05,
+     "fd": 4.193585089753207,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.978000000000915,
+     "door": 0.5515202611266826,
+     "lever": -6.092160450245551e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.793999999999354,
+     "door": 0.927540111876314,
+     "lever": -3.5822888553282917e-05,
+     "fd": 0.0,
+     "fl": 0.28408493151457787
+    },
+    {
+     "kind": "power_on",
+     "t": 22.633999999998334,
+     "door": 0.9265216833267955,
+     "lever": 0.5450671084685834,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.304,
+   "opposed_advance_rad": 0.1420365098490184,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 25,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.100144808578116,
+   "side": -0.01705665293271967,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 1.0394421214711826,
+   "damping": 1.006336721071664,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.47999999999842,
+   "door": 0.9406169277241034,
+   "angle": 0.545065764036463,
+   "hand": 5.07623441990615,
+   "f": 3.953950067927373,
+   "imp": 1.6320800668321085,
+   "side": 0.0,
+   "geom": "",
+   "hold": 466,
+   "pair": 344,
+   "arc": 0.1961114580455697,
+   "z": 0.780758217591557,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.618000000001114,
+     "door": 0.0032541832460784847,
+     "lever": -6.092160450245561e-05,
+     "fd": 4.370715833271268,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95000000000093,
+     "door": 0.552398219278845,
+     "lever": -6.0921604502455676e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.741999999999383,
+     "door": 0.9439744207499583,
+     "lever": -4.70572560186103e-05,
+     "fd": 0.0,
+     "fl": 0.18689673727819972
+    },
+    {
+     "kind": "power_on",
+     "t": 22.47999999999842,
+     "door": 0.9430006996822532,
+     "lever": 0.5450669983512845,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.47999999999842,
+   "door": 0.9406169277241034,
+   "angle": 0.545065764036463,
+   "hand": 5.07623441990615,
+   "f": 3.953950067927373,
+   "imp": 1.6320800668321085,
+   "side": 0.0,
+   "geom": "",
+   "hold": 466,
+   "pair": 344,
+   "arc": 0.1961114580455697,
+   "z": 0.780758217591557,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.618000000001114,
+     "door": 0.0032541832460784847,
+     "lever": -6.092160450245561e-05,
+     "fd": 4.370715833271268,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95000000000093,
+     "door": 0.552398219278845,
+     "lever": -6.0921604502455676e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.741999999999383,
+     "door": 0.9439744207499583,
+     "lever": -4.70572560186103e-05,
+     "fd": 0.0,
+     "fl": 0.18689673727819972
+    },
+    {
+     "kind": "power_on",
+     "t": 22.47999999999842,
+     "door": 0.9430006996822532,
+     "lever": 0.5450669983512845,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.324,
+   "opposed_advance_rad": 0.1589789995172261,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 26,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.097144534029129,
+   "side": -0.008058208235368267,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.9424654351468364,
+   "damping": 1.1691643844809056,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1059,
+  "before": {
+   "pwr": true,
+   "t": 22.45999999999843,
+   "door": 0.9541829907384526,
+   "angle": 0.545065764036463,
+   "hand": 5.958072613108548,
+   "f": 6.279206582686864,
+   "imp": 3.375798098946851,
+   "side": 0.0,
+   "geom": "",
+   "hold": 766,
+   "pair": 376,
+   "arc": 0.21086372292309596,
+   "z": 0.7807590706945411,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.600000000001124,
+     "door": 0.003924855026411943,
+     "lever": -6.092160450245548e-05,
+     "fd": 5.322445269758961,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.926000000000943,
+     "door": 0.5500148721814128,
+     "lever": -6.092160450245559e-05,
+     "fd": 1.0486714612525139,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.72599999999939,
+     "door": 0.9575823730595447,
+     "lever": 0.0002504339022707708,
+     "fd": 0.0,
+     "fl": 0.6984539272220481
+    },
+    {
+     "kind": "power_on",
+     "t": 22.45999999999843,
+     "door": 0.9566014013560735,
+     "lever": 0.5450669576368172,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": false,
+   "aggregate": false
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.663999999998317,
+   "door": 0.9541829907384526,
+   "angle": 0.545065764036463,
+   "hand": 5.958072613108548,
+   "f": 4.3626838367094365,
+   "imp": 1.0368430770033141,
+   "side": 0.0,
+   "geom": "",
+   "hold": 290,
+   "pair": 282,
+   "arc": 0.10208712359320456,
+   "z": 0.7807598865960605,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.600000000001124,
+     "door": 0.003924855026411943,
+     "lever": -6.092160450245548e-05,
+     "fd": 5.322445269758961,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.926000000000943,
+     "door": 0.5500148721814128,
+     "lever": -6.092160450245559e-05,
+     "fd": 1.0486714612525139,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.72599999999939,
+     "door": 0.9575823730595447,
+     "lever": 0.0002504339022707708,
+     "fd": 0.0,
+     "fl": 0.6984539272220481
+    },
+    {
+     "kind": "power_on",
+     "t": 22.663999999998317,
+     "door": 0.956486037494153,
+     "lever": 0.5450669345712387,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.28400000000000003,
+   "opposed_advance_rad": 0.09863871186990424,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 27,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.1006094192722475,
+   "side": -0.013657677479832734,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 1.0887737821332582,
+   "damping": 0.9371557849056391,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1063,
+  "before": {
+   "pwr": true,
+   "t": 22.49999999999841,
+   "door": 0.9386657699062774,
+   "angle": 0.545065764036463,
+   "hand": 5.461312899741846,
+   "f": 4.302691931557154,
+   "imp": 2.0076423217580555,
+   "side": 0.0,
+   "geom": "",
+   "hold": 534,
+   "pair": 320,
+   "arc": 0.18952249162711365,
+   "z": 0.7807583844717783,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.622000000001112,
+     "door": 0.0035169134340475193,
+     "lever": -6.0921604502455445e-05,
+     "fd": 4.777545177295857,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95200000000093,
+     "door": 0.5500941475852728,
+     "lever": -6.092160450245561e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74599999999938,
+     "door": 0.9420162506773254,
+     "lever": -4.60043068645922e-05,
+     "fd": 0.0,
+     "fl": 0.2307775576733479
+    },
+    {
+     "kind": "power_on",
+     "t": 22.49999999999841,
+     "door": 0.9410349652280096,
+     "lever": 0.5450671269401708,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 23.00199999999813,
+   "door": 0.9386657699062774,
+   "angle": 0.545065764036463,
+   "hand": 5.461312899741846,
+   "f": 4.195488462977069,
+   "imp": 1.1333378221803811,
+   "side": 0.0,
+   "geom": "",
+   "hold": 342,
+   "pair": 172,
+   "arc": 0.13814923566329676,
+   "z": 0.7807596911405773,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.622000000001112,
+     "door": 0.0035169134340475193,
+     "lever": -6.0921604502455445e-05,
+     "fd": 4.777545177295857,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.95200000000093,
+     "door": 0.5500941475852728,
+     "lever": -6.092160450245561e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.74599999999938,
+     "door": 0.9420162506773254,
+     "lever": -4.60043068645922e-05,
+     "fd": 0.0,
+     "fl": 0.2307775576733479
+    },
+    {
+     "kind": "power_on",
+     "t": 23.00199999999813,
+     "door": 0.9407542474698007,
+     "lever": 0.5450668875669454,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.17,
+   "opposed_advance_rad": 0.08416957281523246,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 28,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.09880201091964,
+   "side": -0.00722554013963872,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.7695721824067422,
+   "damping": 0.9649162734850056,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1063,
+  "before": {
+   "pwr": true,
+   "t": 22.411999999998457,
+   "door": 0.947446127831322,
+   "angle": 0.545065764036463,
+   "hand": 5.530815734594943,
+   "f": 4.810604626024912,
+   "imp": 2.3990792723648746,
+   "side": 0.0,
+   "geom": "",
+   "hold": 612,
+   "pair": 294,
+   "arc": 0.1913586037909954,
+   "z": 0.7807581163251792,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.61000000000112,
+     "door": 0.003597520107343255,
+     "lever": -6.092160450245564e-05,
+     "fd": 4.869747107274823,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.940000000000936,
+     "door": 0.5525059786284096,
+     "lever": -6.0921604502455554e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.73199999999939,
+     "door": 0.950825859958319,
+     "lever": -4.78910184083149e-05,
+     "fd": 0.0,
+     "fl": 0.20281244967091644
+    },
+    {
+     "kind": "power_on",
+     "t": 22.411999999998457,
+     "door": 0.9498799709776398,
+     "lever": 0.545066721315273,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.609999999998347,
+   "door": 0.947446127831322,
+   "angle": 0.545065764036463,
+   "hand": 5.530815734594943,
+   "f": 4.492025941889649,
+   "imp": 1.1710145497552729,
+   "side": 0.0,
+   "geom": "",
+   "hold": 344,
+   "pair": 232,
+   "arc": 0.13926291451853576,
+   "z": 0.7807590909749341,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.61000000000112,
+     "door": 0.003597520107343255,
+     "lever": -6.092160450245564e-05,
+     "fd": 4.869747107274823,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.940000000000936,
+     "door": 0.5525059786284096,
+     "lever": -6.0921604502455554e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.73199999999939,
+     "door": 0.950825859958319,
+     "lever": -4.78910184083149e-05,
+     "fd": 0.0,
+     "fl": 0.20281244967091644
+    },
+    {
+     "kind": "power_on",
+     "t": 22.609999999998347,
+     "door": 0.9497685333260553,
+     "lever": 0.545066821602768,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": false,
+   "verified_pinch": false,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.16,
+   "opposed_advance_rad": 0.06590284382409617,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 29,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.102137455716365,
+   "side": -0.007776251896831098,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 1.142600295694408,
+   "damping": 0.9597789921079161,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.575999999998366,
+   "door": 0.9326845365528462,
+   "angle": 0.545065764036463,
+   "hand": 5.044256207325498,
+   "f": 3.992265818718918,
+   "imp": 1.78550627179118,
+   "side": 0.0,
+   "geom": "",
+   "hold": 506,
+   "pair": 436,
+   "arc": 0.18444445957848002,
+   "z": 0.7807585783856057,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.632000000001106,
+     "door": 0.003203965255735239,
+     "lever": -6.092160450245545e-05,
+     "fd": 4.365589410473978,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.964000000000922,
+     "door": 0.5506480726971771,
+     "lever": -6.092160450245555e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.76599999999937,
+     "door": 0.936009169853418,
+     "lever": -4.895009633619015e-05,
+     "fd": 0.0,
+     "fl": 0.2652811160333859
+    },
+    {
+     "kind": "power_on",
+     "t": 22.575999999998366,
+     "door": 0.9350010114240711,
+     "lever": 0.5450670678080208,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.575999999998366,
+   "door": 0.9326845365528462,
+   "angle": 0.545065764036463,
+   "hand": 5.044256207325498,
+   "f": 3.992265818718918,
+   "imp": 1.78550627179118,
+   "side": 0.0,
+   "geom": "",
+   "hold": 506,
+   "pair": 436,
+   "arc": 0.18444445957848002,
+   "z": 0.7807585783856057,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.632000000001106,
+     "door": 0.003203965255735239,
+     "lever": -6.092160450245545e-05,
+     "fd": 4.365589410473978,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.964000000000922,
+     "door": 0.5506480726971771,
+     "lever": -6.092160450245555e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.76599999999937,
+     "door": 0.936009169853418,
+     "lever": -4.895009633619015e-05,
+     "fd": 0.0,
+     "fl": 0.2652811160333859
+    },
+    {
+     "kind": "power_on",
+     "t": 22.575999999998366,
+     "door": 0.9350010114240711,
+     "lever": 0.5450670678080208,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.37,
+   "opposed_advance_rad": 0.1589279119992505,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 30,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.1028525135591645,
+   "side": -0.006200169718243614,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.7901257971652572,
+   "damping": 0.8530691047216435,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": null,
+  "before": {
+   "pwr": true,
+   "t": 22.489999999998414,
+   "door": 0.9293426488331489,
+   "angle": 0.545065764036463,
+   "hand": 5.415465923357117,
+   "f": 3.3372510814909404,
+   "imp": 1.2632163952211208,
+   "side": 0.0,
+   "geom": "",
+   "hold": 384,
+   "pair": 212,
+   "arc": 0.16887410163256197,
+   "z": 0.7807588656209002,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.638000000001103,
+     "door": 0.0034448308669329086,
+     "lever": -6.09216045024555e-05,
+     "fd": 4.7462371791199685,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.97000000000092,
+     "door": 0.5509086612723342,
+     "lever": -6.0921604502455595e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.777999999999363,
+     "door": 0.9326523724219413,
+     "lever": -4.021943095077103e-05,
+     "fd": 0.0,
+     "fl": 0.28076548820349406
+    },
+    {
+     "kind": "power_on",
+     "t": 22.489999999998414,
+     "door": 0.931701144523552,
+     "lever": 0.5450669130132507,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.489999999998414,
+   "door": 0.9293426488331489,
+   "angle": 0.545065764036463,
+   "hand": 5.415465923357117,
+   "f": 3.3372510814909404,
+   "imp": 1.2632163952211208,
+   "side": 0.0,
+   "geom": "",
+   "hold": 384,
+   "pair": 212,
+   "arc": 0.16887410163256197,
+   "z": 0.7807588656209002,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.638000000001103,
+     "door": 0.0034448308669329086,
+     "lever": -6.09216045024555e-05,
+     "fd": 4.7462371791199685,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.97000000000092,
+     "door": 0.5509086612723342,
+     "lever": -6.0921604502455595e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.777999999999363,
+     "door": 0.9326523724219413,
+     "lever": -4.021943095077103e-05,
+     "fd": 0.0,
+     "fl": 0.28076548820349406
+    },
+    {
+     "kind": "power_on",
+     "t": 22.489999999998414,
+     "door": 0.931701144523552,
+     "lever": 0.5450669130132507,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.28600000000000003,
+   "opposed_advance_rad": 0.1386599419194039,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ },
+ {
+  "index": 31,
+  "case": {
+   "seed": 2188005,
+   "group": "independent",
+   "dist": 5.093327827514172,
+   "side": -0.0023132395874380113,
+   "mu": 0.6915933669828118,
+   "resistance": 1.0,
+   "g": 9.81,
+   "locked": false,
+   "mode": "work",
+   "friction": 0.8570380360061771,
+   "damping": 0.8232949331393951,
+   "split": "test",
+   "gait": "P208_Balance",
+   "condition": "normal",
+   "request": 0.405,
+   "right": true,
+   "flat": false,
+   "approach_dx": 0.049,
+   "approach_dy": 0.022
+  },
+  "trigger": 1060,
+  "before": {
+   "pwr": true,
+   "t": 22.251999999998546,
+   "door": 0.9702998040485589,
+   "angle": 0.545065764036463,
+   "hand": 5.456801141885744,
+   "f": 6.349515913226215,
+   "imp": 3.202599842956785,
+   "side": 0.0,
+   "geom": "",
+   "hold": 714,
+   "pair": 370,
+   "arc": 0.23140265097204174,
+   "z": 0.7807586189304507,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.576000000001137,
+     "door": 0.003604399732938688,
+     "lever": -6.092160450245559e-05,
+     "fd": 4.727096198086152,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.900000000000958,
+     "door": 0.5514773496858401,
+     "lever": -6.092160450245558e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.65399999999943,
+     "door": 0.9737786869585254,
+     "lever": 0.0007109951668836496,
+     "fd": 0.0,
+     "fl": 0.6490171705014166
+    },
+    {
+     "kind": "power_on",
+     "t": 22.251999999998546,
+     "door": 0.9728644379630526,
+     "lever": 0.5450667684217103,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": false,
+   "aggregate": false
+  },
+  "after": {
+   "pwr": true,
+   "t": 22.393999999998467,
+   "door": 0.9702998040485589,
+   "angle": 0.545065764036463,
+   "hand": 5.456801141885744,
+   "f": 4.419146879111613,
+   "imp": 1.0942672300481369,
+   "side": 0.0,
+   "geom": "",
+   "hold": 314,
+   "pair": 302,
+   "arc": 0.11702651213550572,
+   "z": 0.7807596724529378,
+   "events": [
+    {
+     "kind": "door_contact",
+     "t": 17.576000000001137,
+     "door": 0.003604399732938688,
+     "lever": -6.092160450245559e-05,
+     "fd": 4.727096198086152,
+     "fl": 0.0
+    },
+    {
+     "kind": "door_open",
+     "t": 17.900000000000958,
+     "door": 0.5514773496858401,
+     "lever": -6.092160450245558e-05,
+     "fd": 0.0,
+     "fl": 0.0
+    },
+    {
+     "kind": "lever_contact",
+     "t": 20.65399999999943,
+     "door": 0.9737786869585254,
+     "lever": 0.0007109951668836496,
+     "fd": 0.0,
+     "fl": 0.6490171705014166
+    },
+    {
+     "kind": "power_on",
+     "t": 22.393999999998467,
+     "door": 0.9727832243321884,
+     "lever": 0.5450669179062697,
+     "fd": 0.0,
+     "fl": 0.0
+    }
+   ],
+   "stable": true,
+   "task": true,
+   "aggregate": true
+  },
+  "audit": {
+   "verified_thumb_pinch": true,
+   "verified_pinch": true,
+   "powered_stable": true,
+   "inside_load_budget": true,
+   "total_opposed_s": 0.314,
+   "opposed_advance_rad": 0.11702651213550572,
+   "qpos_max_error": 0.0,
+   "qvel_max_error": 0.0,
+   "stable": true,
+   "clear": true,
+   "fall": false
+  }
+ }
+]

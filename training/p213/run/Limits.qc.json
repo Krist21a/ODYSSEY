@@ -1,0 +1,10 @@
+{
+  "frames": 180,
+  "seconds": 7.2,
+  "sha256": "5c8bb47c03916ab64ba1f6c089637a2ef8fc46632bdfe329e5779f5b4ee064ae",
+  "manifest": "7352f0f183de17fd6715b98c4616be3189e2f9667fff3143d462bd8c9eb77f18",
+  "mean_mae": 2.530854150591564,
+  "max_mae": 2.5601490162037037,
+  "worst_frame": 82,
+  "source_hashes": true
+}

@@ -1,0 +1,28 @@
+{
+  "stage": "mixed",
+  "mod": "mixed",
+  "seed": 17302,
+  "pop": 14,
+  "batch": 4,
+  "sigma": 0.64,
+  "valid": 12,
+  "task": "mixed",
+  "id": "mixed",
+  "interval": 5,
+  "base": "",
+  "mask": "",
+  "hashes": {
+    "training\\p17\\train.py": "b09459bf69e8f9e1dc64e0142f0de3a0d102506f86e5e5369f66f6eca940c662",
+    "training\\p17\\lab.py": "c5fdc810966eefec017de1099d42a5cf14e9ac8caa88214688696781d3f3320b",
+    "training\\p17\\reflex.py": "2088fca6c2d38733ae28f360b3dd35fcf42dbe80b8d4dad81bca55dd1bedd897",
+    "training\\p17\\mixed.py": "ff1b8873ee01fe252eefb934416397435301477490f8e909eed4e85f7a1c6677",
+    "training\\g1_env.py": "c8261c97f7d0db1463942b00c8f77b9464c37544b0e350a47add0394e1c1f149",
+    "ASTERIA\\assets\\unitree_g1\\g1.xml": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489",
+    "training\\p16\\move.py": "791558893d26e10f376840ce3db03e3b5cc6805031f5410bc240cb2250498450",
+    "training\\p16\\cadence.py": "811518343b1b0eadffe004209288efd6d0a1061cf76d08ef6e16f5dfb3b3519a",
+    "training\\p16\\run\\stride\\best.npy": "580d96bc155e175069ec35c9612603f11097d6f402d79bdb34352cdf2f10dc12",
+    "training\\p16\\run\\turn\\best.npy": "fa66dd78306d6f5c37a2d70948f0b77c1071add0034b0a33822cc789439a730c",
+    "training\\p17\\mixed_task.py": "3e1ed68074e87e1fa19953c8cf5b24273dd48121601fbf37e3ab077c29b85fb8",
+    "training\\p17\\run\\joint\\best.npy": "8b1bd9b590915ef07750dec8e0e9955eb44bdc8f44e2e96eba3903d74ace2fed"
+  }
+}

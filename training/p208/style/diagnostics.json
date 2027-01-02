@@ -1,0 +1,71 @@
+{
+  "seed": 208172,
+  "fit_clip": "07_04",
+  "diagnostic_clip": "07_05",
+  "clip_validation_before_refit": [
+    {
+      "normal": 0.8472683818136145,
+      "static": 0.0,
+      "reverse": 0.14578754599967705,
+      "shuffle": 0.08211573482356894,
+      "arms_shifted": 0.4661815025881218,
+      "torso_inverted": 0.301674194569487,
+      "flat_transfer": 0.6440294489259203
+    },
+    {
+      "normal": 0.8046508026440229,
+      "static": 4.2021410211925986e-17,
+      "reverse": 0.14631221492464574,
+      "shuffle": 0.11035672908373308,
+      "arms_shifted": 0.32387738540747685,
+      "torso_inverted": 0.20683715310124928,
+      "flat_transfer": 0.599822189136041
+    }
+  ],
+  "production_fit": [
+    "07_04",
+    "07_05"
+  ],
+  "production_in_sample": [
+    {
+      "normal": 0.8700682243454625,
+      "static": 9.222229423086238e-17,
+      "reverse": 0.1497572092000869,
+      "shuffle": 0.1332796803085049,
+      "arms_shifted": 0.4438943532777667,
+      "torso_inverted": 0.3024877702008304,
+      "flat_transfer": 0.6543405168798649
+    },
+    {
+      "normal": 0.8857519332201566,
+      "static": 0.0,
+      "reverse": 0.1781700246536867,
+      "shuffle": 0.14032380756887383,
+      "arms_shifted": 0.5067519782064878,
+      "torso_inverted": 0.36448444875126684,
+      "flat_transfer": 0.6658867742588209
+    },
+    {
+      "normal": 0.8723682234576521,
+      "static": 0.0,
+      "reverse": 0.15418182515588227,
+      "shuffle": 0.12642070092825142,
+      "arms_shifted": 0.5082836393802687,
+      "torso_inverted": 0.3343026240442018,
+      "flat_transfer": 0.654639511040633
+    },
+    {
+      "normal": 0.844775191071929,
+      "static": 4.132132337982337e-17,
+      "reverse": 0.16111050185268178,
+      "shuffle": 0.10726659049783853,
+      "arms_shifted": 0.3689067216394514,
+      "torso_inverted": 0.2424855232295055,
+      "flat_transfer": 0.6317676495757416
+    }
+  ],
+  "sha256": {
+    "cycles.npz": "2c7e03525994149d18429877a30bd97e0a6a84817e3b041826df2ab4d645cc64",
+    "weights.npz": "b0f172461c84a34037776a45049781331ebca832eaae9868ac50e120431c59ea"
+  }
+}

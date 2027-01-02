@@ -1,0 +1,10 @@
+{
+ "version": "main",
+ "from_epoch": 1,
+ "to_epoch": 2,
+ "all_episode_endpoints_exact": true,
+ "policy_loss": -0.021430124101158934,
+ "weight_delta": 0.003910576117487607,
+ "samples": 2738,
+ "updates": 16
+}

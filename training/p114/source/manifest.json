@@ -1,0 +1,357 @@
+{
+  "frame_rate": 25,
+  "physics_dt_s": 0.002,
+  "control_dt_s": 0.02,
+  "frames": 700,
+  "xml_sha256": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489",
+  "p113_lock_sha256": "73e02dd8e60023305eed82314631bb402ea6a4739636b87bdbeb0639c2d0efba",
+  "p113_gains_sha256": "97c614a7622f05099f430a5c261a65234d3406d7f6eed38253db4531f409c4b1",
+  "reference_sha256": "dc4afbb2f2d28128e3f46a825ee0f4deef04a3ba9d05f58db1eaf57d821dad37",
+  "transfer_choice_sha256": "1b402fc993e1d2837f185c5db64f3de21b4443f2cbcb0b7aae517245aa8916f4",
+  "no_robot": [
+    [
+      0,
+      74
+    ],
+    [
+      650,
+      699
+    ]
+  ],
+  "cuts": [
+    {
+      "shot": "hall",
+      "first": 75,
+      "last": 174,
+      "seed": 9760000,
+      "policy": "transfer",
+      "trace": "p113/film/transfer/traces/9760000_transfer.npz",
+      "file_sha256": "323919f01398296cd1c819ac928495377f2e0c09895eaa9cfe20d0a324d8f41e",
+      "motion_sha256": "8dcc3bb7c6ef9c17ea9b6f47086cbcb858ee570e2ac20f94899fde4934fa31e8",
+      "first_tick": 40,
+      "last_tick": 238,
+      "first_time_s": 0.8,
+      "last_time_s": 4.76,
+      "root_xyz_yaw_start": [
+        0.020646670335521967,
+        0.03646225376555318,
+        0.7808138269348855,
+        0.04233259828833754
+      ],
+      "root_xyz_yaw_end": [
+        0.911893617504429,
+        -0.016105946390158547,
+        0.7896201682174135,
+        -0.001824120706490793
+      ],
+      "pushes": [],
+      "scenario": {
+        "a": 25,
+        "b": 296,
+        "g": 9.81,
+        "mu": 0.5967081947389705,
+        "n": 391,
+        "pulses": [],
+        "seed": 9760000,
+        "segments": [
+          [
+            25,
+            296,
+            0.22,
+            0.0
+          ]
+        ],
+        "terrain": "flat",
+        "v": 0.22,
+        "w": 0.0
+      },
+      "full_episode": {
+        "alive": 1,
+        "reason": "pass",
+        "precise": 1,
+        "error_cm": 0.37055871651699607
+      },
+      "fk_foot_error_m": 0.0,
+      "fk_com_error_m": 0.0,
+      "min_foot_clearance_mm": -4.386488867832691,
+      "slip_mm": 35.80233183882623
+    },
+    {
+      "shot": "inspection",
+      "first": 175,
+      "last": 274,
+      "seed": 9133012,
+      "policy": "p113",
+      "trace": "p113/run/eval/traces/9133012_p113.npz",
+      "file_sha256": "37da5a08da96c54c53084f5cc712b9627551b579f778ac73805414d4150de30a",
+      "motion_sha256": "a563c2dccba9fd4787627e02cfbed01092449a754016cbb98ef19ec35045a263",
+      "first_tick": 24,
+      "last_tick": 222,
+      "first_time_s": 0.48,
+      "last_time_s": 4.44,
+      "root_xyz_yaw_start": [
+        -0.0015074954066315147,
+        0.004531732758262789,
+        0.784120799642413,
+        -0.0029030207971807694
+      ],
+      "root_xyz_yaw_end": [
+        0.7591869358325245,
+        -0.14888204370510144,
+        0.7877808142417106,
+        -0.37231840464930077
+      ],
+      "pushes": [],
+      "scenario": {
+        "a": 29,
+        "b": 441,
+        "cues": [
+          [
+            32,
+            95,
+            3
+          ],
+          [
+            95,
+            144,
+            6
+          ],
+          [
+            144,
+            197,
+            7
+          ],
+          [
+            197,
+            258,
+            2
+          ],
+          [
+            258,
+            315,
+            1
+          ],
+          [
+            315,
+            372,
+            5
+          ],
+          [
+            372,
+            444,
+            4
+          ]
+        ],
+        "g": 9.81,
+        "mu": 0.7079054214618713,
+        "n": 546,
+        "pulses": [],
+        "seed": 9133012,
+        "segments": [
+          [
+            29,
+            133,
+            0.198,
+            -0.16375064851755694
+          ],
+          [
+            133,
+            220,
+            0.234,
+            0.0
+          ],
+          [
+            220,
+            298,
+            0.0,
+            0.0
+          ],
+          [
+            298,
+            441,
+            0.208,
+            0.16375064851755694
+          ]
+        ],
+        "terrain": "flat",
+        "v": 0.198,
+        "w": -0.16375064851755694
+      },
+      "full_episode": {
+        "alive": 1,
+        "reason": "pass",
+        "precise": 1,
+        "error_cm": 1.670920019169543
+      },
+      "fk_foot_error_m": 0.0,
+      "fk_com_error_m": 0.0,
+      "min_foot_clearance_mm": -4.07702273352278,
+      "slip_mm": 47.388433495875915
+    },
+    {
+      "shot": "recovery",
+      "first": 275,
+      "last": 474,
+      "seed": 9113019,
+      "policy": "p113",
+      "trace": "p113/run/eval/traces/9113019_p113.npz",
+      "file_sha256": "3bf48e50f9803260790fea8c662eee0b8380e02626211bcf12c42a18f520fa74",
+      "motion_sha256": "02764d5149042a49a2830da291a1a883642e8600c1b5d7361f4803e601e4c1c8",
+      "first_tick": 0,
+      "last_tick": 398,
+      "first_time_s": 0.0,
+      "last_time_s": 7.96,
+      "root_xyz_yaw_start": [
+        0.0,
+        0.0,
+        0.792515417625641,
+        -0.00753220432345287
+      ],
+      "root_xyz_yaw_end": [
+        1.2647327979198357,
+        -0.11752822233740859,
+        0.7840498339304177,
+        -0.4391198755949322
+      ],
+      "pushes": [
+        {
+          "start_frame": 327.5,
+          "end_frame_exclusive": 330.0,
+          "duration_s": 0.1,
+          "impulse_Ns": 8.636198888761186,
+          "direction_degrees": 150.34538920653978,
+          "force_N": [
+            -75.05061855813068,
+            42.7293549994142
+          ]
+        }
+      ],
+      "scenario": {
+        "a": 25,
+        "b": 306,
+        "cues": [
+          [
+            27,
+            66,
+            6
+          ],
+          [
+            66,
+            128,
+            4
+          ],
+          [
+            128,
+            314,
+            7
+          ]
+        ],
+        "g": 9.81,
+        "mu": 0.638080408057993,
+        "n": 410,
+        "pulses": [
+          [
+            105,
+            8.636198888761186,
+            150.34538920653978
+          ]
+        ],
+        "seed": 9113019,
+        "segments": [
+          [
+            25,
+            185,
+            0.23134312823081793,
+            0.0
+          ],
+          [
+            185,
+            306,
+            0.22172624628212534,
+            -0.18
+          ]
+        ],
+        "terrain": "flat",
+        "v": 0.23134312823081793,
+        "w": 0.0
+      },
+      "full_episode": {
+        "alive": 1,
+        "reason": "pass",
+        "precise": 1,
+        "error_cm": 0.8902317563811977,
+        "step_adjusted": 1,
+        "step_foot": "right",
+        "step_kind": "redirected",
+        "step_t": 115,
+        "step_world_cm": 10.5083219655354,
+        "step_delay_s": 0.2,
+        "recovery_s": 1.0,
+        "step_resumed": 1
+      },
+      "fk_foot_error_m": 0.0,
+      "fk_com_error_m": 0.0,
+      "min_foot_clearance_mm": -5.3299281078947285,
+      "slip_mm": 102.84363417596104
+    },
+    {
+      "shot": "overlook",
+      "first": 475,
+      "last": 649,
+      "seed": 9143002,
+      "policy": "p113",
+      "trace": "p113/run/eval/traces/9143002_p113.npz",
+      "file_sha256": "ac33fe67ee1f2771b360225dbeed16b77ecd2bafd7ff4fdc9227c879bf984cd4",
+      "motion_sha256": "1b33900c4c13483aca032035623b514874f28cc506302b211bdc4b8f48dff5ac",
+      "first_tick": 46,
+      "last_tick": 394,
+      "first_time_s": 0.92,
+      "last_time_s": 7.88,
+      "root_xyz_yaw_start": [
+        0.04664531983791158,
+        0.04955670785741769,
+        0.7976095749383161,
+        0.08554068075829631
+      ],
+      "root_xyz_yaw_end": [
+        1.4485756269671506,
+        0.0018353460202580449,
+        0.7832818545234093,
+        0.0030427240358269297
+      ],
+      "pushes": [],
+      "scenario": {
+        "a": 25,
+        "b": 296,
+        "g": 9.81,
+        "mu": 0.51,
+        "n": 395,
+        "pulses": [],
+        "seed": 9143002,
+        "segments": [
+          [
+            25,
+            296,
+            0.265,
+            0.0
+          ]
+        ],
+        "terrain": "flat",
+        "v": 0.265,
+        "w": 0.0
+      },
+      "full_episode": {
+        "alive": 1,
+        "reason": "pass",
+        "precise": 1,
+        "error_cm": 1.3697613932420656
+      },
+      "fk_foot_error_m": 0.0,
+      "fk_com_error_m": 0.0,
+      "min_foot_clearance_mm": -5.94841814998798,
+      "slip_mm": 73.34085150858584
+    }
+  ],
+  "step_count": 43,
+  "npz_sha256": "4acb0880c37ffbd0c0b0fcd0c1892346c3ad71cc00db4bb75ca800a92b909e93"
+}

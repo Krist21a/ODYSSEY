@@ -1,0 +1,682 @@
+{
+  "p17e": {
+    "stride_s": 0.7800000000000007,
+    "step_rate_spm": 153.8461538461537,
+    "advance_per_step_m": 0.10357371278119772,
+    "advance_per_step_L": 0.16613433985310627,
+    "net_speed_mps": 0.262257719589579,
+    "root_mid_y_pp_m": 0.029102180416320456,
+    "root_mid_y_pp_L": 0.046680488725601585,
+    "leg_m": 0.6234334988947872,
+    "leg_range_m": [
+      0.6226934933200494,
+      0.6237063724342587
+    ],
+    "intervals": [
+      {
+        "landmarks": [
+          80,
+          99,
+          119
+        ],
+        "stride_s": 0.7800000000000007,
+        "step_rate_spm": 153.8461538461537,
+        "advance_per_step_m": 0.10923128298534124,
+        "advance_per_step_L": 0.17520919741878596,
+        "net_speed_mps": 0.280080212782926,
+        "root_mid_y_pp_m": 0.02851875622920643,
+        "root_mid_y_pp_L": 0.04574466447466173
+      },
+      {
+        "landmarks": [
+          119,
+          139,
+          158
+        ],
+        "stride_s": 0.7800000000000007,
+        "step_rate_spm": 153.8461538461537,
+        "advance_per_step_m": 0.10369125426145094,
+        "advance_per_step_L": 0.16632287877580065,
+        "net_speed_mps": 0.26587501092679705,
+        "root_mid_y_pp_m": 0.030473760511736676,
+        "root_mid_y_pp_L": 0.04888053106828566
+      },
+      {
+        "landmarks": [
+          158,
+          178,
+          198
+        ],
+        "stride_s": 0.8000000000000007,
+        "step_rate_spm": 149.99999999999986,
+        "advance_per_step_m": 0.10345617130094449,
+        "advance_per_step_L": 0.16594580093041186,
+        "net_speed_mps": 0.258640428252361,
+        "root_mid_y_pp_m": 0.029524026232066472,
+        "root_mid_y_pp_L": 0.047357137985697254
+      },
+      {
+        "landmarks": [
+          198,
+          218,
+          237
+        ],
+        "stride_s": 0.7800000000000007,
+        "step_rate_spm": 153.8461538461537,
+        "advance_per_step_m": 0.09959481305210406,
+        "advance_per_step_L": 0.1597521038389245,
+        "net_speed_mps": 0.2553713155182153,
+        "root_mid_y_pp_m": 0.028680334600574443,
+        "root_mid_y_pp_L": 0.04600383946550591
+      }
+    ],
+    "trace": "1790006_p17e.npz",
+    "max_to_min": {
+      "root_mid_y_m": 0.029231026874075083,
+      "root_mid_y_L": 0.046887161061918196,
+      "root_mid_y_path_L": 0.04591569440877813,
+      "hip_mid_y_L": 0.03851569891021566,
+      "root_mid_x_L": 0.04493045518662789,
+      "root_height_m": 0.009211441072010884,
+      "body_speed_mps": 0.15935486586107506,
+      "ankle_gap_x_L": 0.3383115219488552,
+      "ankle_width_path_L": 0.02957114271841088,
+      "left_anchor_proxy": 1.789789701623624,
+      "hip_yaw_rad": 0.05503322428054199,
+      "shoulder_yaw_rad": 0.07225033025394467,
+      "shoulder_hip_yaw_rad": 0.04263504399450693,
+      "hip_tilt_rad": 0.07235262860079372,
+      "shoulder_tilt_rad": 0.12180689929335728,
+      "L_knee_rad": 0.2714379035872908,
+      "L_thigh_rad": 0.25453532006563057,
+      "L_shoulder_swing_rad": 0.3452227614310339,
+      "L_ankle_height_L": 0.046486279869507215,
+      "L_fore_height_L": 0.04836191503589453,
+      "L_heel_height_L": 0.04619531568005337,
+      "L_foot_pitch_rad": 0.07427833214926613,
+      "L_fore_x_ankle_L": 0.0037631192545040104,
+      "L_heel_x_ankle_L": 0.0035270490322702047,
+      "L_fore_z_ankle_L": 0.014247369176910857,
+      "L_heel_z_ankle_L": 0.005999981377544809,
+      "R_knee_rad": 0.2706677934063103,
+      "R_thigh_rad": 0.25294762325724757,
+      "R_shoulder_swing_rad": 0.4781904162549513,
+      "R_ankle_height_L": 0.046582168511088956,
+      "R_fore_height_L": 0.04622996620923145,
+      "R_heel_height_L": 0.04717516319599066,
+      "R_foot_pitch_rad": 0.0693754843473001,
+      "R_fore_x_ankle_L": 0.0035802353636015527,
+      "R_heel_x_ankle_L": 0.003262951024063085,
+      "R_fore_z_ankle_L": 0.013280580375414935,
+      "R_heel_z_ankle_L": 0.005629352696829508
+    },
+    "peak_phase": {
+      "root_mid_y_m": 0.349609375,
+      "root_mid_y_L": 0.349609375,
+      "root_mid_y_path_L": 0.330078125,
+      "hip_mid_y_L": 0.32421875,
+      "root_mid_x_L": 0.375,
+      "root_height_m": 0.935546875,
+      "body_speed_mps": 0.650390625,
+      "ankle_gap_x_L": 0.25,
+      "ankle_width_path_L": 0.775390625,
+      "left_anchor_proxy": 0.55078125,
+      "hip_yaw_rad": 0.92578125,
+      "shoulder_yaw_rad": 0.0,
+      "shoulder_hip_yaw_rad": 0.091796875,
+      "hip_tilt_rad": 0.013671875,
+      "shoulder_tilt_rad": 0.0,
+      "L_knee_rad": 0.0390625,
+      "L_thigh_rad": 0.099609375,
+      "L_shoulder_swing_rad": 0.75,
+      "L_ankle_height_L": 0.0234375,
+      "L_fore_height_L": 0.0390625,
+      "L_heel_height_L": 0.01171875,
+      "L_foot_pitch_rad": 0.14453125,
+      "L_fore_x_ankle_L": 0.14453125,
+      "L_heel_x_ankle_L": 0.14453125,
+      "L_fore_z_ankle_L": 0.14453125,
+      "L_heel_z_ankle_L": 0.802734375,
+      "R_knee_rad": 0.5390625,
+      "R_thigh_rad": 0.599609375,
+      "R_shoulder_swing_rad": 0.25,
+      "R_ankle_height_L": 0.5234375,
+      "R_fore_height_L": 0.525390625,
+      "R_heel_height_L": 0.5,
+      "R_foot_pitch_rad": 0.6484375,
+      "R_fore_x_ankle_L": 0.6484375,
+      "R_heel_x_ankle_L": 0.64453125,
+      "R_fore_z_ankle_L": 0.6484375,
+      "R_heel_z_ankle_L": 0.330078125
+    },
+    "mean": {
+      "root_mid_y_m": -0.00012364310676556047,
+      "root_mid_y_L": -0.00019832605560136376,
+      "root_mid_y_path_L": -0.0002474623053303226,
+      "hip_mid_y_L": -0.0001083912732111978,
+      "root_mid_x_L": 0.032443417353026235,
+      "root_height_m": 0.7850998838680163,
+      "body_speed_mps": 0.2885823147828138,
+      "ankle_gap_x_L": -0.0006021208864647673,
+      "ankle_width_path_L": 0.29600204734516733,
+      "left_anchor_proxy": -0.0011943980997113635,
+      "hip_yaw_rad": -8.409542593661862e-05,
+      "shoulder_yaw_rad": -5.100060618039651e-05,
+      "shoulder_hip_yaw_rad": 3.3094819756220376e-05,
+      "hip_tilt_rad": 0.0004283746516744475,
+      "shoulder_tilt_rad": 0.001019109247741146,
+      "L_knee_rad": 0.3671780519600418,
+      "L_thigh_rad": 0.14369255784515056,
+      "L_shoulder_swing_rad": -0.06370288230501886,
+      "L_ankle_height_L": 0.06826598978548307,
+      "L_fore_height_L": 0.01075924239651925,
+      "L_heel_height_L": 0.01279500357195007,
+      "L_foot_pitch_rad": -0.007469049714895128,
+      "L_fore_x_ankle_L": 0.19207288281197232,
+      "L_heel_x_ankle_L": -0.08049407607932302,
+      "L_fore_z_ankle_L": -0.05750674738896382,
+      "L_heel_z_ankle_L": -0.055470986213533004,
+      "R_knee_rad": 0.36726785642290993,
+      "R_thigh_rad": 0.14428207263070542,
+      "R_shoulder_swing_rad": 0.18000085741154948,
+      "R_ankle_height_L": 0.068091826979498,
+      "R_fore_height_L": 0.0102110896290383,
+      "R_heel_height_L": 0.012778949698770732,
+      "R_foot_pitch_rad": -0.009421386656618087,
+      "R_fore_x_ankle_L": 0.19197434342422268,
+      "R_heel_x_ankle_L": -0.08058962208299161,
+      "R_fore_z_ankle_L": -0.05788073735045972,
+      "R_heel_z_ankle_L": -0.05531287728072728
+    },
+    "fundamental": {
+      "root_mid_y_m": {
+        "amplitude": 0.013767647306149119,
+        "peak_phase": 0.4092254909480124
+      },
+      "root_mid_y_L": {
+        "amplitude": 0.022083586028912763,
+        "peak_phase": 0.4092254909480124
+      },
+      "root_mid_y_path_L": {
+        "amplitude": 0.021182755923042168,
+        "peak_phase": 0.406684188022267
+      },
+      "hip_mid_y_L": {
+        "amplitude": 0.015753959544413634,
+        "peak_phase": 0.37621646260247465
+      },
+      "root_mid_x_L": {
+        "amplitude": 0.0020487191137685493,
+        "peak_phase": 0.52512253570086
+      },
+      "root_height_m": {
+        "amplitude": 0.00011635721681379187,
+        "peak_phase": 0.8703675397425069
+      },
+      "body_speed_mps": {
+        "amplitude": 0.006032805784133492,
+        "peak_phase": 0.4366351155568574
+      },
+      "ankle_gap_x_L": {
+        "amplitude": 0.1748519116123888,
+        "peak_phase": 0.27013219469464356
+      },
+      "ankle_width_path_L": {
+        "amplitude": 0.002520203398787551,
+        "peak_phase": 0.7895739645374372
+      },
+      "left_anchor_proxy": {
+        "amplitude": 1.0104741871281953,
+        "peak_phase": 0.5137517290481706
+      },
+      "hip_yaw_rad": {
+        "amplitude": 0.029120914213475745,
+        "peak_phase": 0.8641896467733999
+      },
+      "shoulder_yaw_rad": {
+        "amplitude": 0.03325234103355319,
+        "peak_phase": 0.9589779762804238
+      },
+      "shoulder_hip_yaw_rad": {
+        "amplitude": 0.01872195071093689,
+        "peak_phase": 0.12775420676528507
+      },
+      "hip_tilt_rad": {
+        "amplitude": 0.036607270136532366,
+        "peak_phase": 0.9965698538035141
+      },
+      "shoulder_tilt_rad": {
+        "amplitude": 0.0632688026625338,
+        "peak_phase": 0.005394853442795263
+      },
+      "L_knee_rad": {
+        "amplitude": 0.10326535850523831,
+        "peak_phase": 0.027443935693362394
+      },
+      "L_thigh_rad": {
+        "amplitude": 0.10119874181285643,
+        "peak_phase": 0.18512733935955786
+      },
+      "L_shoulder_swing_rad": {
+        "amplitude": 0.15980475158354326,
+        "peak_phase": 0.7983523390849248
+      },
+      "L_ankle_height_L": {
+        "amplitude": 0.018360523677856084,
+        "peak_phase": 0.9848731138373635
+      },
+      "L_fore_height_L": {
+        "amplitude": 0.016297952594606955,
+        "peak_phase": 0.014673658217637662
+      },
+      "L_heel_height_L": {
+        "amplitude": 0.019320453169337504,
+        "peak_phase": 0.9742754718813138
+      },
+      "L_foot_pitch_rad": {
+        "amplitude": 0.01986234724809895,
+        "peak_phase": 0.3378765321707971
+      },
+      "L_fore_x_ankle_L": {
+        "amplitude": 0.0010439133394683873,
+        "peak_phase": 0.34430910901919826
+      },
+      "L_heel_x_ankle_L": {
+        "amplitude": 0.0009208788653441658,
+        "peak_phase": 0.3340490013086999
+      },
+      "L_fore_z_ankle_L": {
+        "amplitude": 0.0038359887589252996,
+        "peak_phase": 0.3396806758526065
+      },
+      "L_heel_z_ankle_L": {
+        "amplitude": 0.0015791482739368277,
+        "peak_phase": 0.8334962983145012
+      },
+      "R_knee_rad": {
+        "amplitude": 0.10148614862468777,
+        "peak_phase": 0.5227681212011273
+      },
+      "R_thigh_rad": {
+        "amplitude": 0.09800783720122785,
+        "peak_phase": 0.690385583089207
+      },
+      "R_shoulder_swing_rad": {
+        "amplitude": 0.22826618435762747,
+        "peak_phase": 0.31388507414729094
+      },
+      "R_ankle_height_L": {
+        "amplitude": 0.01820959778168388,
+        "peak_phase": 0.48366837488112163
+      },
+      "R_fore_height_L": {
+        "amplitude": 0.015260165720532827,
+        "peak_phase": 0.5124299650525649
+      },
+      "R_heel_height_L": {
+        "amplitude": 0.019515573155743763,
+        "peak_phase": 0.47414290142096405
+      },
+      "R_foot_pitch_rad": {
+        "amplitude": 0.0217846027075697,
+        "peak_phase": 0.8692627351256358
+      },
+      "R_fore_x_ankle_L": {
+        "amplitude": 0.0011541383617010743,
+        "peak_phase": 0.8728196028374315
+      },
+      "R_heel_x_ankle_L": {
+        "amplitude": 0.0010037428168743869,
+        "peak_phase": 0.8671838753355028
+      },
+      "R_fore_z_ankle_L": {
+        "amplitude": 0.004213009325215226,
+        "peak_phase": 0.8708394348833952
+      },
+      "R_heel_z_ankle_L": {
+        "amplitude": 0.001725732050778255,
+        "peak_phase": 0.3654340598316062
+      }
+    }
+  },
+  "actor18": {
+    "stride_s": 0.7900000000000007,
+    "step_rate_spm": 151.9230769230768,
+    "advance_per_step_m": 0.10402403144346332,
+    "advance_per_step_L": 0.16685606176177778,
+    "net_speed_mps": 0.2600600786086581,
+    "root_mid_y_pp_m": 0.028588501957660856,
+    "root_mid_y_pp_L": 0.04585637359110363,
+    "leg_m": 0.623435734639234,
+    "leg_range_m": [
+      0.6226652161070938,
+      0.6237063738373684
+    ],
+    "intervals": [
+      {
+        "landmarks": [
+          80,
+          100,
+          119
+        ],
+        "stride_s": 0.7800000000000007,
+        "step_rate_spm": 153.8461538461537,
+        "advance_per_step_m": 0.10827611995874838,
+        "advance_per_step_L": 0.17367647368081163,
+        "net_speed_mps": 0.27763107681730326,
+        "root_mid_y_pp_m": 0.026721775556732497,
+        "root_mid_y_pp_L": 0.04286211725126038
+      },
+      {
+        "landmarks": [
+          119,
+          139,
+          159
+        ],
+        "stride_s": 0.8000000000000007,
+        "step_rate_spm": 149.99999999999986,
+        "advance_per_step_m": 0.10553584765543432,
+        "advance_per_step_L": 0.16928103698852803,
+        "net_speed_mps": 0.26383961913858556,
+        "root_mid_y_pp_m": 0.028876107393000887,
+        "root_mid_y_pp_L": 0.046317696898960634
+      },
+      {
+        "landmarks": [
+          159,
+          179,
+          199
+        ],
+        "stride_s": 0.8000000000000007,
+        "step_rate_spm": 149.99999999999986,
+        "advance_per_step_m": 0.10251221523149233,
+        "advance_per_step_L": 0.16443108653502753,
+        "net_speed_mps": 0.2562805380787306,
+        "root_mid_y_pp_m": 0.028300896522320828,
+        "root_mid_y_pp_L": 0.04539505028324663
+      },
+      {
+        "landmarks": [
+          199,
+          218,
+          238
+        ],
+        "stride_s": 0.7800000000000007,
+        "step_rate_spm": 153.8461538461537,
+        "advance_per_step_m": 0.099238404701641,
+        "advance_per_step_L": 0.15917984675528374,
+        "net_speed_mps": 0.2544574479529254,
+        "root_mid_y_pp_m": 0.029155305175302917,
+        "root_mid_y_pp_L": 0.04676553420886971
+      }
+    ],
+    "trace": "1790006_actor18.npz",
+    "max_to_min": {
+      "root_mid_y_m": 0.028093348544375334,
+      "root_mid_y_L": 0.04506214030325391,
+      "root_mid_y_path_L": 0.04395598560155605,
+      "hip_mid_y_L": 0.035400578140460257,
+      "root_mid_x_L": 0.04893825827458049,
+      "root_height_m": 0.008885629737278355,
+      "body_speed_mps": 0.19114397817402068,
+      "ankle_gap_x_L": 0.3395551011653707,
+      "ankle_width_path_L": 0.026897057632644494,
+      "left_anchor_proxy": 1.7844309808836367,
+      "hip_yaw_rad": 0.05864853553192684,
+      "shoulder_yaw_rad": 0.09037870822820793,
+      "shoulder_hip_yaw_rad": 0.084003528623252,
+      "hip_tilt_rad": 0.08146547362962611,
+      "shoulder_tilt_rad": 0.1269369241763746,
+      "L_knee_rad": 0.2822368776863098,
+      "L_thigh_rad": 0.26628620621092747,
+      "L_shoulder_swing_rad": 0.33722670471923594,
+      "L_ankle_height_L": 0.04831137654873137,
+      "L_fore_height_L": 0.05167654625704234,
+      "L_heel_height_L": 0.04756003048134582,
+      "L_foot_pitch_rad": 0.09288817975619043,
+      "L_fore_x_ankle_L": 0.004828816974462247,
+      "L_heel_x_ankle_L": 0.004378766872961556,
+      "L_fore_z_ankle_L": 0.017798094482085622,
+      "L_heel_z_ankle_L": 0.007515585795529835,
+      "R_knee_rad": 0.28229525371317515,
+      "R_thigh_rad": 0.26683959861350937,
+      "R_shoulder_swing_rad": 0.4441604346526058,
+      "R_ankle_height_L": 0.04785533200117934,
+      "R_fore_height_L": 0.050319499156593596,
+      "R_heel_height_L": 0.047429075839370616,
+      "R_foot_pitch_rad": 0.09238709559762164,
+      "R_fore_x_ankle_L": 0.004850283420758356,
+      "R_heel_x_ankle_L": 0.0043408592252501405,
+      "R_fore_z_ankle_L": 0.017692969820278452,
+      "R_heel_z_ankle_L": 0.00748258388984574
+    },
+    "peak_phase": {
+      "root_mid_y_m": 0.375,
+      "root_mid_y_L": 0.375,
+      "root_mid_y_path_L": 0.3515625,
+      "hip_mid_y_L": 0.349609375,
+      "root_mid_x_L": 0.375,
+      "root_height_m": 0.94921875,
+      "body_speed_mps": 0.673828125,
+      "ankle_gap_x_L": 0.25,
+      "ankle_width_path_L": 0.80078125,
+      "left_anchor_proxy": 0.57421875,
+      "hip_yaw_rad": 0.92578125,
+      "shoulder_yaw_rad": 0.076171875,
+      "shoulder_hip_yaw_rad": 0.171875,
+      "hip_tilt_rad": 0.0390625,
+      "shoulder_tilt_rad": 0.974609375,
+      "L_knee_rad": 0.0390625,
+      "L_thigh_rad": 0.099609375,
+      "L_shoulder_swing_rad": 0.69921875,
+      "L_ankle_height_L": 0.0234375,
+      "L_fore_height_L": 0.0390625,
+      "L_heel_height_L": 0.0,
+      "L_foot_pitch_rad": 0.119140625,
+      "L_fore_x_ankle_L": 0.119140625,
+      "L_heel_x_ankle_L": 0.119140625,
+      "L_fore_z_ankle_L": 0.119140625,
+      "L_heel_z_ankle_L": 0.826171875,
+      "R_knee_rad": 0.5390625,
+      "R_thigh_rad": 0.599609375,
+      "R_shoulder_swing_rad": 0.22265625,
+      "R_ankle_height_L": 0.5234375,
+      "R_fore_height_L": 0.5390625,
+      "R_heel_height_L": 0.5,
+      "R_foot_pitch_rad": 0.625,
+      "R_fore_x_ankle_L": 0.625,
+      "R_heel_x_ankle_L": 0.625,
+      "R_fore_z_ankle_L": 0.625,
+      "R_heel_z_ankle_L": 0.326171875
+    },
+    "mean": {
+      "root_mid_y_m": -3.141776932496761e-05,
+      "root_mid_y_L": -5.039455966242973e-05,
+      "root_mid_y_path_L": -9.606441289233174e-05,
+      "hip_mid_y_L": 5.705802832032571e-06,
+      "root_mid_x_L": 0.034104320021056025,
+      "root_height_m": 0.7854613807455022,
+      "body_speed_mps": 0.2852285269933115,
+      "ankle_gap_x_L": 0.0004909046577471557,
+      "ankle_width_path_L": 0.29255471658939725,
+      "left_anchor_proxy": -0.0004187205610992062,
+      "hip_yaw_rad": -0.0006334850159978303,
+      "shoulder_yaw_rad": -0.0005256837909666089,
+      "shoulder_hip_yaw_rad": 0.00010780122503121874,
+      "hip_tilt_rad": 0.000272239006208686,
+      "shoulder_tilt_rad": 0.0007578184382720475,
+      "L_knee_rad": 0.36536941644400556,
+      "L_thigh_rad": 0.1420131936990392,
+      "L_shoulder_swing_rad": -0.06624374996748561,
+      "L_ankle_height_L": 0.06892314184350556,
+      "L_fore_height_L": 0.011468295755133584,
+      "L_heel_height_L": 0.01344366750613038,
+      "L_foot_pitch_rad": -0.007249816838071155,
+      "L_fore_x_ankle_L": 0.19206540148345908,
+      "L_heel_x_ankle_L": -0.08047047070924732,
+      "L_fore_z_ankle_L": -0.05745484608837198,
+      "L_heel_z_ankle_L": -0.055479474337375184,
+      "R_knee_rad": 0.36571253606317256,
+      "R_thigh_rad": 0.141682632365499,
+      "R_shoulder_swing_rad": 0.18005431459857515,
+      "R_ankle_height_L": 0.06888801009209758,
+      "R_fore_height_L": 0.011225612706871935,
+      "R_heel_height_L": 0.013496247118301274,
+      "R_foot_pitch_rad": -0.008333553758908464,
+      "R_fore_x_ankle_L": 0.1920097056382644,
+      "R_heel_x_ankle_L": -0.08052340359560743,
+      "R_fore_z_ankle_L": -0.057662397385225654,
+      "R_heel_z_ankle_L": -0.05539176297379632
+    },
+    "fundamental": {
+      "root_mid_y_m": {
+        "amplitude": 0.013822738592046337,
+        "peak_phase": 0.44725755777451315
+      },
+      "root_mid_y_L": {
+        "amplitude": 0.022171874058591133,
+        "peak_phase": 0.44725755777451315
+      },
+      "root_mid_y_path_L": {
+        "amplitude": 0.021199697702325056,
+        "peak_phase": 0.4455405239235663
+      },
+      "hip_mid_y_L": {
+        "amplitude": 0.014739534113083581,
+        "peak_phase": 0.4177875535471617
+      },
+      "root_mid_x_L": {
+        "amplitude": 0.0012219633885810028,
+        "peak_phase": 0.49812463695547016
+      },
+      "root_height_m": {
+        "amplitude": 0.00011440092353528602,
+        "peak_phase": 0.8710095617884541
+      },
+      "body_speed_mps": {
+        "amplitude": 0.0032521419656765457,
+        "peak_phase": 0.5236060146560076
+      },
+      "ankle_gap_x_L": {
+        "amplitude": 0.17678119307330278,
+        "peak_phase": 0.2697812807426634
+      },
+      "ankle_width_path_L": {
+        "amplitude": 0.0025422731525279515,
+        "peak_phase": 0.7915325797825237
+      },
+      "left_anchor_proxy": {
+        "amplitude": 1.0026155707575102,
+        "peak_phase": 0.5193066124251771
+      },
+      "hip_yaw_rad": {
+        "amplitude": 0.027678064987690702,
+        "peak_phase": 0.8934776579936998
+      },
+      "shoulder_yaw_rad": {
+        "amplitude": 0.042309802382400556,
+        "peak_phase": 0.11031131490583244
+      },
+      "shoulder_hip_yaw_rad": {
+        "amplitude": 0.04551535155276941,
+        "peak_phase": 0.21172494596087274
+      },
+      "hip_tilt_rad": {
+        "amplitude": 0.040559050749581216,
+        "peak_phase": 0.01386596275167245
+      },
+      "shoulder_tilt_rad": {
+        "amplitude": 0.06513094839521504,
+        "peak_phase": 0.9915540161182766
+      },
+      "L_knee_rad": {
+        "amplitude": 0.10513588074748835,
+        "peak_phase": 0.023616995697392208
+      },
+      "L_thigh_rad": {
+        "amplitude": 0.10117822764586394,
+        "peak_phase": 0.1843778560231407
+      },
+      "L_shoulder_swing_rad": {
+        "amplitude": 0.1426863680131849,
+        "peak_phase": 0.7704441783185134
+      },
+      "L_ankle_height_L": {
+        "amplitude": 0.01938933476683893,
+        "peak_phase": 0.9879034012477519
+      },
+      "L_fore_height_L": {
+        "amplitude": 0.017497405968048323,
+        "peak_phase": 0.018996877049358388
+      },
+      "L_heel_height_L": {
+        "amplitude": 0.020315836168467938,
+        "peak_phase": 0.9765049425557168
+      },
+      "L_foot_pitch_rad": {
+        "amplitude": 0.02112021171011377,
+        "peak_phase": 0.3283982594356229
+      },
+      "L_fore_x_ankle_L": {
+        "amplitude": 0.0011267489501094654,
+        "peak_phase": 0.3365081815379393
+      },
+      "L_heel_x_ankle_L": {
+        "amplitude": 0.0009694847208635883,
+        "peak_phase": 0.3232111387445861
+      },
+      "L_fore_z_ankle_L": {
+        "amplitude": 0.00406044576746371,
+        "peak_phase": 0.33019294242885183
+      },
+      "L_heel_z_ankle_L": {
+        "amplitude": 0.0016964664323282587,
+        "peak_phase": 0.8240885739308543
+      },
+      "R_knee_rad": {
+        "amplitude": 0.10485798617453147,
+        "peak_phase": 0.5238597272964793
+      },
+      "R_thigh_rad": {
+        "amplitude": 0.10044862137634908,
+        "peak_phase": 0.6879048381838053
+      },
+      "R_shoulder_swing_rad": {
+        "amplitude": 0.1788979142751114,
+        "peak_phase": 0.28950366002915245
+      },
+      "R_ankle_height_L": {
+        "amplitude": 0.019276254720985576,
+        "peak_phase": 0.48913777406611797
+      },
+      "R_fore_height_L": {
+        "amplitude": 0.01697072678725439,
+        "peak_phase": 0.5212309689560615
+      },
+      "R_heel_height_L": {
+        "amplitude": 0.02037789430313985,
+        "peak_phase": 0.47777708757533566
+      },
+      "R_foot_pitch_rad": {
+        "amplitude": 0.022388856077246007,
+        "peak_phase": 0.8428052198442195
+      },
+      "R_fore_x_ankle_L": {
+        "amplitude": 0.0012028920481306857,
+        "peak_phase": 0.8492353557366292
+      },
+      "R_heel_x_ankle_L": {
+        "amplitude": 0.001024821846535814,
+        "peak_phase": 0.8386436925921521
+      },
+      "R_fore_z_ankle_L": {
+        "amplitude": 0.004309547103903424,
+        "peak_phase": 0.8445138026418346
+      },
+      "R_heel_z_ankle_L": {
+        "amplitude": 0.001792829663096277,
+        "peak_phase": 0.3386935065319046
+      }
+    }
+  }
+}

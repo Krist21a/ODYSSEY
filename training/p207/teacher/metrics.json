@@ -1,0 +1,239 @@
+{
+  "raw": [
+    {
+      "id": "07_04",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/007/07_04.bvh",
+      "sha256": "320fceb9f8269b8d44f5142385e98e236eccc24cee3728d8227a4933abb82564",
+      "leg_m": 0.8088316612183506,
+      "events": [
+        [
+          57,
+          1,
+          74
+        ],
+        [
+          143,
+          -1,
+          162
+        ],
+        [
+          234,
+          1,
+          244
+        ],
+        [
+          320,
+          -1,
+          335
+        ],
+        [
+          404,
+          1,
+          416
+        ]
+      ],
+      "cycles": [
+        {
+          "frames_clean_120Hz": [
+            57,
+            143,
+            234
+          ],
+          "right_off": 74,
+          "left_off": 162,
+          "duty": [
+            0.6043956043956044,
+            0.5988372093023255
+          ],
+          "period_s": 1.475,
+          "speed_mps": 0.9211926665155479,
+          "separation_over_leg": 0.7489641686585293,
+          "contralateral_r": 0.7351164763770477
+        },
+        {
+          "frames_clean_120Hz": [
+            234,
+            320,
+            404
+          ],
+          "right_off": 244,
+          "left_off": 335,
+          "duty": [
+            0.5892857142857143,
+            0.5581395348837209
+          ],
+          "period_s": 1.4166666666666667,
+          "speed_mps": 0.964937822469841,
+          "separation_over_leg": 0.7679957155320876,
+          "contralateral_r": 0.6735370679478849
+        }
+      ]
+    },
+    {
+      "id": "07_05",
+      "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/007/07_05.bvh",
+      "sha256": "9931ac3f7582786117876b64afb2f73a9ef45776d81ff3460c861a9d7d82ae1e",
+      "leg_m": 0.8088316612183506,
+      "events": [
+        [
+          30,
+          1,
+          45
+        ],
+        [
+          131,
+          -1,
+          146
+        ],
+        [
+          224,
+          1,
+          241
+        ],
+        [
+          317,
+          -1,
+          331
+        ],
+        [
+          409,
+          1,
+          420
+        ],
+        [
+          504,
+          -1,
+          null
+        ]
+      ],
+      "cycles": [
+        {
+          "frames_clean_120Hz": [
+            30,
+            131,
+            224
+          ],
+          "right_off": 45,
+          "left_off": 146,
+          "duty": [
+            0.5806451612903226,
+            0.5742574257425742
+          ],
+          "period_s": 1.6166666666666667,
+          "speed_mps": 0.9384249379783554,
+          "separation_over_leg": 0.8387742957358272,
+          "contralateral_r": 0.561646417966261
+        },
+        {
+          "frames_clean_120Hz": [
+            224,
+            317,
+            409
+          ],
+          "right_off": 241,
+          "left_off": 331,
+          "duty": [
+            0.5760869565217391,
+            0.5913978494623656
+          ],
+          "period_s": 1.5416666666666667,
+          "speed_mps": 0.9922007685014667,
+          "separation_over_leg": 0.8440954188827352,
+          "contralateral_r": 0.793984723961699
+        }
+      ]
+    }
+  ],
+  "model_sha256": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489",
+  "g1_leg_m": 0.6584914716195993,
+  "scale": 0.814126725241823,
+  "duty": 0.583984375,
+  "max_ankle_residual_mm": 4.339999407385578e-13,
+  "max_seam_rad": 0.00686756074541206,
+  "max_step_rad": 0.008552235054127277,
+  "max_speed_rad_s": 3.8890060644209457,
+  "min_limit_margin_rad": 0.15580760965401344,
+  "max_contact_err_mm": 4.4842601854000463e-13,
+  "min_gap_mm": -3.9811903773667723e-13,
+  "apex_mm": [
+    45.10277463357721,
+    44.8935453998935
+  ],
+  "stance_slip_mm_per_m": 5.027684947135618e-05,
+  "self_contact_frames": 0,
+  "contra_r": 0.6966573066826671,
+  "holdout": {
+    "id": "08_04",
+    "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/008/08_04.bvh",
+    "sha256": "1acf07634f97a864cb764f4adf22e5ef950ccff32748ea2f62b772bd81010176",
+    "leg_m": 0.7877769810450117,
+    "events": [
+      [
+        41,
+        1,
+        44
+      ],
+      [
+        121,
+        -1,
+        128
+      ],
+      [
+        198,
+        1,
+        205
+      ],
+      [
+        280,
+        -1,
+        287
+      ],
+      [
+        356,
+        1,
+        364
+      ],
+      [
+        436,
+        -1,
+        444
+      ]
+    ],
+    "cycles": [
+      {
+        "frames_clean_120Hz": [
+          41,
+          121,
+          198
+        ],
+        "right_off": 44,
+        "left_off": 128,
+        "duty": [
+          0.5454545454545454,
+          0.51875
+        ],
+        "period_s": 1.3083333333333333,
+        "speed_mps": 1.071284901851084,
+        "separation_over_leg": 0.8289173464620805,
+        "contralateral_r": 0.9299424653076472
+      },
+      {
+        "frames_clean_120Hz": [
+          198,
+          280,
+          356
+        ],
+        "right_off": 205,
+        "left_off": 287,
+        "duty": [
+          0.5460526315789473,
+          0.5426829268292683
+        ],
+        "period_s": 1.3166666666666667,
+        "speed_mps": 1.0417817412459827,
+        "separation_over_leg": 0.7944781959334593,
+        "contralateral_r": 0.952621693478095
+      }
+    ]
+  }
+}

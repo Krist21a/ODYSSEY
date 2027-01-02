@@ -1,0 +1,54 @@
+[
+  {
+    "gait": "P203",
+    "operator": "old",
+    "cruise": 0.4395495759812156,
+    "normal": 4,
+    "tight": 4,
+    "safe": 0,
+    "false_power": 0,
+    "peak_locked": 22.105195293947286,
+    "peak_unlocked": 4.042756499355738,
+    "impulse_locked": 0.08609021401664034,
+    "falls": 0
+  },
+  {
+    "gait": "P203",
+    "operator": "new",
+    "cruise": 0.4395495759812156,
+    "normal": 4,
+    "tight": 2,
+    "safe": 3,
+    "false_power": 0,
+    "peak_locked": 8.182117614162125,
+    "peak_unlocked": 3.616486964171173,
+    "impulse_locked": 1.6942874367153884,
+    "falls": 0
+  },
+  {
+    "gait": "P204",
+    "operator": "old",
+    "cruise": 0.4369637948245978,
+    "normal": 4,
+    "tight": 4,
+    "safe": 0,
+    "false_power": 0,
+    "peak_locked": 23.712240788750073,
+    "peak_unlocked": 4.141492757514258,
+    "impulse_locked": 0.1366181832552088,
+    "falls": 0
+  },
+  {
+    "gait": "P204",
+    "operator": "new",
+    "cruise": 0.4369637948245978,
+    "normal": 4,
+    "tight": 4,
+    "safe": 4,
+    "false_power": 0,
+    "peak_locked": 8.125220520249329,
+    "peak_unlocked": 19.880545078494062,
+    "impulse_locked": 1.4263594831606792,
+    "falls": 0
+  }
+]

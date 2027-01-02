@@ -1,0 +1,13 @@
+{
+  "sources": {
+    "p115/run/teacher.npz": "806f74f98e8a8ace0aff6142a18108fb3c0dbeb91f38295a1a38c10cae596dd5",
+    "p18/rawhuman/16_33.npz": "0f20cb44b03db4f2d57f41e0a5dc39bb87581220661b04e5aed90a698e87b52f"
+  },
+  "train": [
+    "07_04",
+    "07_05"
+  ],
+  "stop": "16_33",
+  "reserved": "08_04",
+  "validation": "interleaved phase bins, not subjects"
+}

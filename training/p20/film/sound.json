@@ -1,0 +1,390 @@
+{
+  "title": "ASTERIA / FIRST LIGHT",
+  "rate": 48000,
+  "samples": 1296000,
+  "duration": 27.0,
+  "channels": 2,
+  "bits": 16,
+  "levels": {
+    "lufs": -21.8,
+    "peak_db": -2.8
+  },
+  "seed": 2087200105,
+  "source": "take.npz",
+  "take_sha256": "a845281a3b7845f018d5d08d70e3da4a0113cb80cc984132c81d98ac4043cb21",
+  "wav_sha256": "f3d497b2a0d632108c5566548cc5d4b6241f32264d6d4daa1f1c33b932395c27",
+  "ticks_2ms": {
+    "door_contact": 5180,
+    "door_open": 5474,
+    "lever_contact": 6725,
+    "lever_threshold": 6989,
+    "lever_stop": 7057,
+    "power_on": 7127
+  },
+  "landings": [
+    {
+      "tick_2ms": 368,
+      "seconds": 0.736,
+      "frame": 18.4,
+      "sample": 35328,
+      "side": 0,
+      "peak_N": 281.8445277051954,
+      "impulse_64ms_Ns": 11.04709519049304,
+      "tick_20ms": 37,
+      "pan": -0.234,
+      "gain": 0.075199
+    },
+    {
+      "tick_2ms": 645,
+      "seconds": 1.29,
+      "frame": 32.25,
+      "sample": 61920,
+      "side": 1,
+      "peak_N": 299.8879902156442,
+      "impulse_64ms_Ns": 12.057279412492699,
+      "tick_20ms": 65,
+      "pan": -0.083,
+      "gain": 0.082587
+    },
+    {
+      "tick_2ms": 865,
+      "seconds": 1.73,
+      "frame": 43.25,
+      "sample": 83040,
+      "side": 0,
+      "peak_N": 477.10519210183594,
+      "impulse_64ms_Ns": 17.695339751781187,
+      "tick_20ms": 87,
+      "pan": -0.19,
+      "gain": 0.114845
+    },
+    {
+      "tick_2ms": 1123,
+      "seconds": 2.246,
+      "frame": 56.15,
+      "sample": 107808,
+      "side": 1,
+      "peak_N": 277.7879191669656,
+      "impulse_64ms_Ns": 11.565516644831575,
+      "tick_20ms": 113,
+      "pan": -0.028,
+      "gain": 0.08586
+    },
+    {
+      "tick_2ms": 1370,
+      "seconds": 2.74,
+      "frame": 68.5,
+      "sample": 131520,
+      "side": 0,
+      "peak_N": 433.74896833022046,
+      "impulse_64ms_Ns": 17.924029199668617,
+      "tick_20ms": 137,
+      "pan": -0.123,
+      "gain": 0.122259
+    },
+    {
+      "tick_2ms": 1624,
+      "seconds": 3.248,
+      "frame": 81.2,
+      "sample": 155904,
+      "side": 1,
+      "peak_N": 373.98952315003226,
+      "impulse_64ms_Ns": 15.357756159313006,
+      "tick_20ms": 163,
+      "pan": 0.046,
+      "gain": 0.112755
+    },
+    {
+      "tick_2ms": 1882,
+      "seconds": 3.764,
+      "frame": 94.1,
+      "sample": 180672,
+      "side": 0,
+      "peak_N": 398.6941088573652,
+      "impulse_64ms_Ns": 16.89481993040676,
+      "tick_20ms": 189,
+      "pan": -0.045,
+      "gain": 0.121883
+    },
+    {
+      "tick_2ms": 2113,
+      "seconds": 4.226,
+      "frame": 105.65,
+      "sample": 202848,
+      "side": 1,
+      "peak_N": 225.59382785142446,
+      "impulse_64ms_Ns": 11.405255456283944,
+      "tick_20ms": 212,
+      "pan": 0.12,
+      "gain": 0.088369
+    },
+    {
+      "tick_2ms": 2274,
+      "seconds": 4.548,
+      "frame": 113.7,
+      "sample": 218304,
+      "side": 0,
+      "peak_N": 524.1709791708663,
+      "impulse_64ms_Ns": 20.598123541152177,
+      "tick_20ms": 228,
+      "pan": 0.013,
+      "gain": 0.14332
+    },
+    {
+      "tick_2ms": 2475,
+      "seconds": 4.95,
+      "frame": 123.75,
+      "sample": 237600,
+      "side": 1,
+      "peak_N": 409.79574293676944,
+      "impulse_64ms_Ns": 18.532257438006884,
+      "tick_20ms": 248,
+      "pan": 0.17,
+      "gain": 0.128597
+    },
+    {
+      "tick_2ms": 2709,
+      "seconds": 5.418,
+      "frame": 135.45,
+      "sample": 260064,
+      "side": 0,
+      "peak_N": 407.39584237564566,
+      "impulse_64ms_Ns": 16.880048772681356,
+      "tick_20ms": 271,
+      "pan": 0.068,
+      "gain": 0.122679
+    },
+    {
+      "tick_2ms": 2990,
+      "seconds": 5.98,
+      "frame": 149.5,
+      "sample": 287040,
+      "side": 1,
+      "peak_N": 111.76154284107679,
+      "impulse_64ms_Ns": 4.366427275770027,
+      "tick_20ms": 299,
+      "pan": 0.224,
+      "gain": 0.04697
+    },
+    {
+      "tick_2ms": 3221,
+      "seconds": 6.442,
+      "frame": 161.05,
+      "sample": 309216,
+      "side": 0,
+      "peak_N": 324.7054800176116,
+      "impulse_64ms_Ns": 15.891366498861471,
+      "tick_20ms": 322,
+      "pan": 0.109,
+      "gain": 0.113049
+    },
+    {
+      "tick_2ms": 3493,
+      "seconds": 6.986,
+      "frame": 174.65,
+      "sample": 335328,
+      "side": 1,
+      "peak_N": 333.60459874099416,
+      "impulse_64ms_Ns": 11.856992309736176,
+      "tick_20ms": 350,
+      "pan": 0.245,
+      "gain": 0.098547
+    },
+    {
+      "tick_2ms": 3631,
+      "seconds": 7.262,
+      "frame": 181.55,
+      "sample": 348576,
+      "side": 0,
+      "peak_N": 137.22712484580217,
+      "impulse_64ms_Ns": 6.141442292656259,
+      "tick_20ms": 364,
+      "pan": 0.115,
+      "gain": 0.058199
+    }
+  ],
+  "events": [
+    {
+      "kind": "door_contact",
+      "tick_2ms": 5180,
+      "seconds": 10.36,
+      "frame": 259.0,
+      "sample": 497280,
+      "delay_s": 0.0,
+      "amplitude": 0.185
+    },
+    {
+      "kind": "door_open",
+      "tick_2ms": 5474,
+      "seconds": 10.948,
+      "frame": 273.7,
+      "sample": 525504,
+      "delay_s": 0.0,
+      "amplitude": 0.109
+    },
+    {
+      "kind": "lever_contact",
+      "tick_2ms": 6725,
+      "seconds": 13.45,
+      "frame": 336.25,
+      "sample": 645600,
+      "delay_s": 0.0,
+      "amplitude": 0.157
+    },
+    {
+      "kind": "lever_stop",
+      "tick_2ms": 7057,
+      "seconds": 14.114,
+      "frame": 352.85,
+      "sample": 677472,
+      "delay_s": 0.0,
+      "amplitude": 0.166
+    },
+    {
+      "kind": "power_on",
+      "tick_2ms": 7127,
+      "seconds": 14.254,
+      "frame": 356.35,
+      "sample": 684192,
+      "delay_s": 0.0,
+      "amplitude": 0.213
+    },
+    {
+      "kind": "scenic_grid",
+      "zone": 1,
+      "delay_s": 0.8,
+      "seconds": 15.054,
+      "sample": 722592
+    },
+    {
+      "kind": "scenic_grid",
+      "zone": 2,
+      "delay_s": 1.8,
+      "seconds": 16.054,
+      "sample": 770592
+    },
+    {
+      "kind": "scenic_grid",
+      "zone": 3,
+      "delay_s": 2.9,
+      "seconds": 17.154,
+      "sample": 823392
+    },
+    {
+      "kind": "scenic_grid",
+      "zone": 4,
+      "delay_s": 4.1,
+      "seconds": 18.354,
+      "sample": 880992
+    },
+    {
+      "kind": "scenic_grid",
+      "zone": 5,
+      "delay_s": 5.5,
+      "seconds": 19.754,
+      "sample": 948192
+    },
+    {
+      "kind": "scenic_grid",
+      "zone": 6,
+      "delay_s": 6.9,
+      "seconds": 21.154,
+      "sample": 1015392
+    },
+    {
+      "kind": "scenic_grid",
+      "zone": 7,
+      "delay_s": 8.2,
+      "seconds": 22.454,
+      "sample": 1077792
+    },
+    {
+      "kind": "wipe",
+      "frames": [
+        293,
+        310
+      ],
+      "seconds": 11.72,
+      "sample": 562560,
+      "direction": "right to left"
+    },
+    {
+      "kind": "wipe",
+      "frames": [
+        360,
+        377
+      ],
+      "seconds": 14.4,
+      "sample": 691200,
+      "direction": "left to right"
+    }
+  ],
+  "device": {
+    "door_contact": {
+      "tick_2ms": 5180,
+      "seconds": 10.36,
+      "frame": 259.0,
+      "sample": 497280
+    },
+    "door_open": {
+      "tick_2ms": 5474,
+      "seconds": 10.948,
+      "frame": 273.7,
+      "sample": 525504
+    },
+    "lever_contact": {
+      "tick_2ms": 6725,
+      "seconds": 13.45,
+      "frame": 336.25,
+      "sample": 645600
+    },
+    "lever_threshold": {
+      "tick_2ms": 6989,
+      "seconds": 13.978,
+      "frame": 349.45,
+      "sample": 670944
+    },
+    "lever_stop": {
+      "tick_2ms": 7057,
+      "seconds": 14.114,
+      "frame": 352.85,
+      "sample": 677472
+    },
+    "power_on": {
+      "tick_2ms": 7127,
+      "seconds": 14.254,
+      "frame": 356.35,
+      "sample": 684192
+    }
+  },
+  "notes": "All sound is procedural. Initial hand hits use the first measured normal force >0.1 N. Monitor event names refer to later confirmation. The 70-step hold starts after the lever settles. The seven delayed light and power responses are scene design. Feet use 2 ms MuJoCo actuator replay, requiring the preceding 60 ms to be unloaded and at least 14 support samples in the next 40 ms.",
+  "rms_per_sec_dbfs": [
+    -29.196,
+    -23.738,
+    -22.978,
+    -23.138,
+    -20.681,
+    -21.429,
+    -24.614,
+    -26.461,
+    -34.194,
+    -36.703,
+    -21.885,
+    -25.978,
+    -33.618,
+    -24.361,
+    -17.967,
+    -21.766,
+    -21.702,
+    -21.959,
+    -23.816,
+    -24.69,
+    -25.159,
+    -23.068,
+    -25.017,
+    -27.185,
+    -34.702,
+    -55.973,
+    -200.0
+  ]
+}

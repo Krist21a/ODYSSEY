@@ -1,0 +1,52 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "2.2.6",
+  "mujoco": "3.3.7",
+  "device": "CPU, no CUDA training or GPU memory profiling",
+  "train": [
+    {
+      "seed": 61601,
+      "episodes": 50,
+      "updates": 5,
+      "ticks": 18775,
+      "time": 49.81197099999736,
+      "resume_4_to_5": true
+    },
+    {
+      "seed": 61602,
+      "episodes": 50,
+      "updates": 5,
+      "ticks": 18629,
+      "time": 19.461553200000708,
+      "resume_4_to_5": true
+    },
+    {
+      "seed": 61603,
+      "episodes": 50,
+      "updates": 5,
+      "ticks": 18716,
+      "time": 22.553745200002595,
+      "resume_4_to_5": true
+    }
+  ],
+  "contact_stride_train": 10,
+  "physics_dt": 0.002,
+  "control_dt": 0.02,
+  "gravity": 9.81,
+  "code": {
+    "p206\\base206.py": "1ceeda0ffe3d0376f5e8f2a94ef3aa836dc14125ffc98de8e6990e474efaf8bb",
+    "p206\\control206.py": "23a69d69fd12014f9d2a967b8dca684d9dfc9ba9d1080eaccbeb27b44527c093",
+    "p206\\train206.py": "90f54472962367c4dee20f2b9291be801843ce81a7a40009e8052b7124dd6071",
+    "p206\\choose206.py": "868b1fd0e4e9ba28f8c452e24e53ea0c21a4a64b44edce0a6da2c61fade77911",
+    "p206\\evaluate206.py": "2e8b4890635eeaf492f1a7b5f468686529af462802a7618a2e0bca4212665a63",
+    "p206\\endurance.py": "19d5f08a56dcbe176ef4ec6204058ebfb7cb2f36b1cdd0582336ec35055ebfb2",
+    "p206\\sweep206.py": "9309d95bbcde31f227b715b9f4ebc603c76496a8b08714a62c42a7bd76c57c1f",
+    "p206\\stop\\early.py": "7d14a9b7a78d23efa04783358ad76a0a0068a88893e521077a8abc1c4f34526e",
+    "p204\\teacher204.py": "e384d268ecefd3274ac1f460e2164f44a80a5ddc0f875ac9627a31d865e37bc6",
+    "p115\\run\\teacher.npz": "806f74f98e8a8ace0aff6142a18108fb3c0dbeb91f38295a1a38c10cae596dd5",
+    "p206\\run\\frozen.npz": "b90c6c3c6349840d59cc8f78bfc748bdcb886df34a8c1d608310778f1a58dd32",
+    "p206\\run\\protocol.json": "a75c780fe86b36bb0411ad8e38264044856de0ad09c4a4034cec69d4c9bff7f4",
+    "p206\\run\\choice.json": "4aca4e2710fe3b8392e981f50f29f7645f06d780e105be689437daf6717252a9"
+  }
+}
